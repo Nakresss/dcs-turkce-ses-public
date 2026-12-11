@@ -14,8 +14,8 @@ DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilot
 > - **Diğer roller ve Betty** (kanat adamları, uçuş üyeleri, tanker, JTAC, yer ekibi, F-16C sesli uyarıları): **Coqui XTTS-v2**'nin hazır (yerleşik) konuşmacıları, `language="tr"`. **Hiç kimsenin gerçek sesi klonlanmadı.** XTTS-v2 sesleri **Coqui Public Model License (CPML)** kapsamındadır: yalnızca **ticari olmayan** kullanım.
 > - Hiçbir seste ton/perde değişikliği yapılmadı. Betty dışındaki seslere telsiz efekti eklendi. Ses seviyesi -11 LUFS'e (tepe -1 dBTP) ayarlandı.
 > - Her XTTS kaydı Whisper large-v3 ile yazıya dökülüp hedef metinle karşılaştırıldı (özel isimlerde fonetik eşleştirmeyle). Geçemeyen kayıt farklı seed ile, gerekirse sadeleştirilmiş okunuşla yeniden üretildi. Hiçbir kayıt başka bir sese geçmez: yine geçemeyen kayıtta aynı konuşmacının en iyi denemesi kullanıldı.
-> - **Stres tonu (v0.6):** Acil telsiz çağrıları (vuruldum, savunmadayım, füze atışı, çekiliyorum, dönüş yakıtı, dost ateşi, iptal…) aynı konuşmacıyla daha hızlı ve daha gergin bir tonla, ünlemle üretildi. Birkaç deneme arasından en enerjik olanı (ses enerjisi, perde değişkenliği, tempo) seçildi. Kule ve AWACS'ta yalnızca konuşma hızı hafifçe artırıldı. Betty sakin kaldı; oyuncu pilotunun (RVC) sesi değişmedi.
-> - **Tekrar hissi (v0.6):** Oyun bazı çağrılarda birkaç dosya arasından kendisi rastgele seçer ("copy"/"roger", AWACS "hot" 1–4, "cannon"/"gun"). Bu dosyalar artık farklı Türkçe ifadelerle seslendirildi ("Anlaşıldı" / "Tamamdır", "sıcak" / "sıcak geliyor" / "burnu size dönük" / "üstünüze geliyor"). Başka dosyalara rastgele varyasyon eklenemez; nedeni "Bilinen sınırlar"da.
+> - **Stres tonu:** Acil telsiz çağrıları (vuruldum, savunmadayım, füze atışı, çekiliyorum, dönüş yakıtı, dost ateşi, iptal…) aynı konuşmacıyla daha hızlı ve daha gergin bir tonla, ünlemle üretildi. Birkaç deneme arasından en enerjik olanı (ses enerjisi, perde değişkenliği, tempo) seçildi. Kule ve AWACS'ta yalnızca konuşma hızı hafifçe artırıldı. Betty sakin, oyuncu pilotunun (RVC) sesi her durumda aynı tondadır.
+> - **Daha az tekrar:** Oyun bazı çağrılarda birkaç dosya arasından kendisi rastgele seçer ("copy"/"roger", AWACS "hot" 1–4, "cannon"/"gun"). Bu dosyalar farklı Türkçe ifadelerle seslendirildi ("Anlaşıldı" / "Tamamdır", "sıcak" / "sıcak geliyor" / "burnu size dönük" / "üstünüze geliyor"). Başka dosyalara rastgele varyasyon eklenemez; nedeni "Bilinen sınırlar"da.
 
 ### Kim konuşuyor?
 
@@ -245,7 +245,7 @@ Aynı tablo `telsiz_tr.csv` ile birlikte kaynak depoda [`satirlar/cagri_adlari.c
   - Ancak telsiz konuşmaları `.sdef` üzerinden çalınmaz. `Scripts\Speech\common.lua` dosya yolunu doğrudan üretir (`result.directory = 'Speech/'` + dil/rol/ses klasörü) ve oyun bu dosyaları sırayla çalar.
   - Bu yüzden yeni varyasyon eklemek oyunun Lua dosyalarını değiştirmeyi gerektirir; bu mod oyun dosyası değiştirmez.
   - Oyunun Lua'da kendisi rastgele seçtiği yerler (`PhraseRandom`) farklı ifadelerle seslendirildi.
-- Acil ton yalnızca XTTS rollerinde (kanat adamı, uçuş üyeleri, tanker, JTAC, yer ekibi) yeniden üretildi. Kule ve AWACS'ta yalnızca konuşma hızı artar. Oyuncu pilotu ve Betty değişmedi.
+- Acil ton yalnızca XTTS rollerinde (kanat adamı, uçuş üyeleri, tanker, JTAC, yer ekibi) uygulanır. Kule ve AWACS'ta yalnızca konuşma hızı artar. Oyuncu pilotu ve Betty'de acil ton yoktur.
 
 ## Lisans
 
