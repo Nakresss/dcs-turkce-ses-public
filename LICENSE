@@ -24,8 +24,15 @@ Telif hakkı / Copyright (c) 2026 Serkan Acar (Nakresss)
    and distribution only. https://coqui.ai/cpml
    These voices use XTTS-v2's built-in speakers; no real person's voice was cloned.
 
-   Kule (tr-TR-AhmetNeural) ve AWACS (tr-TR-EmelNeural) sesleri Microsoft Edge TTS ile üretilmiştir.
-   Tower and AWACS voices were synthesized with Microsoft Edge TTS.
+   Ses kaynakları / Voice sources:
+   - Oyuncu pilotu: kaynak metin okuma Microsoft Edge TTS (edge-tts), ses dönüşümü RVC
+     (geliştiricinin kendi sesi).
+     Player pilot: source text-to-speech Microsoft Edge TTS (edge-tts), voice conversion RVC
+     (the developer's own voice).
+   - Kule (ATC) ve AWACS: Microsoft Edge TTS (edge-tts; tr-TR-AhmetNeural, tr-TR-EmelNeural).
+     Tower (ATC) and AWACS: Microsoft Edge TTS (edge-tts; tr-TR-AhmetNeural, tr-TR-EmelNeural).
+   - Diğer roller ve Betty: Coqui XTTS-v2 hazır konuşmacıları (CPML, yalnızca ticari olmayan kullanım).
+     All other roles and Betty: Coqui XTTS-v2 built-in speakers (CPML, non-commercial use only).
 
 2) TurkceMenuYamasi.exe (yazılım / software) — MIT License
 
@@ -49,7 +56,9 @@ Telif hakkı / Copyright (c) 2026 Serkan Acar (Nakresss)
      yalnızca kullanıcının kendi kurulumundaki dosyaları yerinde değiştirir.
      DCS World is a trademark of Eagle Dynamics SA. This package contains no ED files.
    - TurkceMenuYamasi.exe, PyInstaller ve Python (PSF License) ile derlenmiştir.
-   - Oyuncu sesinin kaynak konuşmaları Microsoft Edge TTS (edge-tts) ile üretilmiş, ardından RVC ile
-     dönüştürülmüştür.
+   - Microsoft Edge TTS (edge-tts): oyuncu pilotunun kaynak konuşmaları ile kule ve AWACS sesleri.
+     Microsoft Edge TTS (edge-tts): player-pilot source speech, tower and AWACS voices.
+   - RVC (Retrieval-based Voice Conversion): oyuncu pilotu sesinin dönüşümü / player-pilot voice conversion.
+   - Kaynak kodu / Source code: https://github.com/Nakresss/dcs-turkce-ses-public
    - XTTS-v2 (Coqui, CPML), coqui-tts ile çalıştırılmıştır. Kalite kontrolünde OpenAI Whisper
      large-v3 (MIT) kullanılmıştır; Whisper pakete dahil değildir.

@@ -2,10 +2,10 @@
 
 DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilotun telsiz çağrıları, kanat adamı ve uçuş üyeleri, AWACS, tanker, JTAC, yer ekibi ve F-16C sesli uyarıları (Betty). İsteğe bağlı olarak oyun içi telsiz menüsünü (F1–F10) ve telsiz altyazılarını da Türkçe yapar.
 
-> **Sesler hakkında:**
-> - **Oyuncu pilotu:** geliştiricinin kendi sesiyle eğitilmiş bir RVC (Retrieval-based Voice Conversion) modeli. Türkçe kaynak konuşmalar önce Microsoft Edge TTS (`edge-tts`) ile seslendirildi, sonra RVC ile geliştiricinin sesine dönüştürüldü.
-> - **Kule ve AWACS:** Microsoft Edge TTS (`tr-TR-AhmetNeural`, `tr-TR-EmelNeural`).
-> - **Diğer roller:** Coqui XTTS-v2'nin hazır (yerleşik) konuşmacıları, `language="tr"`. **Hiç kimsenin gerçek sesi klonlanmadı.** XTTS-v2 sesleri **Coqui Public Model License (CPML)** kapsamındadır: yalnızca **ticari olmayan** kullanım.
+> **Ses kaynakları:**
+> - **Oyuncu pilotu:** kaynak metin okuma **Microsoft Edge TTS** (`edge-tts`), ses dönüşümü **RVC** (Retrieval-based Voice Conversion, geliştiricinin kendi sesiyle eğitilmiş model). Türkçe cümleler önce edge-tts ile okundu, sonra RVC ile geliştiricinin sesine dönüştürüldü.
+> - **Kule (ATC) ve AWACS:** **Microsoft Edge TTS** (`edge-tts`; `tr-TR-AhmetNeural`, `tr-TR-EmelNeural`). Dönüşüm yok.
+> - **Diğer roller ve Betty** (kanat adamları, uçuş üyeleri, tanker, JTAC, yer ekibi, F-16C sesli uyarıları): **Coqui XTTS-v2**'nin hazır (yerleşik) konuşmacıları, `language="tr"`. **Hiç kimsenin gerçek sesi klonlanmadı.** XTTS-v2 sesleri **Coqui Public Model License (CPML)** kapsamındadır: yalnızca **ticari olmayan** kullanım.
 > - Hiçbir seste ton/perde değişikliği yapılmadı. Betty dışındaki seslere telsiz efekti eklendi. Ses seviyesi -11 LUFS'e (tepe -1 dBTP) ayarlandı.
 > - Her XTTS kaydı Whisper large-v3 ile yazıya dökülüp hedef metinle karşılaştırıldı (özel isimlerde fonetik eşleştirmeyle). Geçemeyen kayıt farklı seed ile, gerekirse sadeleştirilmiş okunuşla yeniden üretildi. Hiçbir kayıt başka bir sese geçmez: yine geçemeyen kayıtta aynı konuşmacının en iyi denemesi kullanıldı.
 > - **Stres tonu (v0.6):** Acil telsiz çağrıları (vuruldum, savunmadayım, füze atışı, çekiliyorum, dönüş yakıtı, dost ateşi, iptal…) aynı konuşmacıyla daha hızlı ve daha gergin bir tonla, ünlemle üretildi. Birkaç deneme arasından en enerjik olanı (ses enerjisi, perde değişkenliği, tempo) seçildi. Kule ve AWACS'ta yalnızca konuşma hızı hafifçe artırıldı. Betty sakin kaldı; oyuncu pilotunun (RVC) sesi değişmedi.
@@ -26,6 +26,10 @@ DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilot
 | Yer ekibi | XTTS-v2 "Torcull Diarmuid" (erkek) |
 
 **Test edilen DCS sürümü:** 2.9.33.31054.1 (Windows 11).
+
+**Kaynak kodu:** https://github.com/Nakresss/dcs-turkce-ses-public
+
+**TurkceMenuYamasi.exe VirusTotal taraması:** <!-- VIRUSTOTAL_BAGLANTISI --> (bağlantı eklenecek)
 
 ## Paket içeriği
 
