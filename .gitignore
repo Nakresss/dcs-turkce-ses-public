@@ -1,0 +1,12 @@
+*.zip
+*.exe
+*.ogg
+*.wav
+*.pth
+*.index
+*.mo
+*.miz
+config.json
+__pycache__/
+build/
+dist/

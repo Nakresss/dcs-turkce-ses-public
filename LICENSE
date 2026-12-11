@@ -1,0 +1,55 @@
+Türkçe Ses Modu (DCS World) — Lisans / License
+Telif hakkı / Copyright (c) 2026 Serkan Acar (Nakresss)
+
+1) Ses dosyaları (.ogg), çeviriler (telsiz_tr.csv) ve belgeler
+   Creative Commons Atıf-GayriTicari-AynıLisanslaPaylaş 4.0 Uluslararası (CC BY-NC-SA 4.0)
+   https://creativecommons.org/licenses/by-nc-sa/4.0/deed.tr
+
+   Audio files (.ogg), translations (telsiz_tr.csv) and documentation are licensed under
+   Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+   Oyuncu pilotunun sesi geliştiricinin kendi sesinden RVC ile üretilmiştir. Bu ses, başka bir
+   kişiymiş gibi tanıtılamaz ve ses klonlama modeli eğitmek için kullanılamaz.
+   The player-pilot voice is derived from the developer's own voice via RVC. It may not be presented
+   as another person's voice and may not be used to train voice-cloning models.
+
+   ÖNEMLİ — XTTS-v2 ile üretilen sesler (Betty, tanker, JTAC, kanat adamları/uçuş üyeleri, yer ekibi)
+   ayrıca Coqui Public Model License 1.0.0 (CPML) koşullarına tabidir: yalnızca TİCARİ OLMAYAN
+   amaçlarla kullanılabilir ve dağıtılabilir. https://coqui.ai/cpml
+   Bu sesler XTTS-v2'nin hazır (yerleşik) konuşmacılarıyla üretilmiştir; hiçbir gerçek kişinin
+   sesi klonlanmamıştır.
+   IMPORTANT — Audio generated with XTTS-v2 (Betty, tanker, JTAC, wingmen/flight members, ground
+   crew) is additionally subject to the Coqui Public Model License 1.0.0 (CPML): NON-COMMERCIAL use
+   and distribution only. https://coqui.ai/cpml
+   These voices use XTTS-v2's built-in speakers; no real person's voice was cloned.
+
+   Kule (tr-TR-AhmetNeural) ve AWACS (tr-TR-EmelNeural) sesleri Microsoft Edge TTS ile üretilmiştir.
+   Tower and AWACS voices were synthesized with Microsoft Edge TTS.
+
+2) TurkceMenuYamasi.exe (yazılım / software) — MIT License
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+   and associated documentation files (the "Software"), to deal in the Software without
+   restriction, including without limitation the rights to use, copy, modify, merge, publish,
+   distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+   Software is furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all copies or
+   substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+   BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+3) Üçüncü taraflar / Third parties
+   - DCS World, Eagle Dynamics SA'nın ticari markasıdır. Bu paket ED'ye ait dosya içermez; menü yaması
+     yalnızca kullanıcının kendi kurulumundaki dosyaları yerinde değiştirir.
+     DCS World is a trademark of Eagle Dynamics SA. This package contains no ED files.
+   - TurkceMenuYamasi.exe, PyInstaller ve Python (PSF License) ile derlenmiştir.
+   - Oyuncu sesinin kaynak konuşmaları Microsoft Edge TTS (edge-tts) ile üretilmiş, ardından RVC ile
+     dönüştürülmüştür.
+   - XTTS-v2 (Coqui, CPML), coqui-tts ile çalıştırılmıştır. Kalite kontrolünde OpenAI Whisper
+     large-v3 (MIT) kullanılmıştır; Whisper pakete dahil değildir.
