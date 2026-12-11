@@ -1,0 +1,1121 @@
+﻿dcs_yolu;ingilizce;turkce;okunus
+Speech/ENG/Common/PLAYER/1 km.ogg;1 km;bir kilometre;bir kilometre
+Speech/ENG/Common/PLAYER/10 km.ogg;10 km;on kilometre;on kilometre
+Speech/ENG/Common/PLAYER/2 km.ogg;2 km;iki kilometre;iki kilometre
+Speech/ENG/Common/PLAYER/2-bright.ogg;2nd;İki;İki
+Speech/ENG/Common/PLAYER/2-calm.ogg;2nd;İki;İki
+Speech/ENG/Common/PLAYER/2-loud.ogg;2nd;İki;İki
+Speech/ENG/Common/PLAYER/3 km.ogg;3 km;üç kilometre;üç kilometre
+Speech/ENG/Common/PLAYER/3-bright.ogg;3rd;Üç;Üç
+Speech/ENG/Common/PLAYER/3-calm.ogg;3rd;Üç;Üç
+Speech/ENG/Common/PLAYER/3-loud.ogg;3rd;Üç;Üç
+Speech/ENG/Common/PLAYER/4-bright.ogg;4th;Dört;Dört
+Speech/ENG/Common/PLAYER/4-calm.ogg;4th;Dört;Dört
+Speech/ENG/Common/PLAYER/4-loud.ogg;4th;Dört;Dört
+Speech/ENG/Common/PLAYER/5 km.ogg;5 km;beş kilometre;beş kilometre
+Speech/ENG/Common/PLAYER/8 km.ogg;8 km;sekiz kilometre;sekiz kilometre
+Speech/ENG/Common/PLAYER/AH-1.ogg;AH-1;a ha bir;a ha bir
+Speech/ENG/Common/PLAYER/Additional group.ogg;Additional group;ek grup;ek grup
+Speech/ENG/Common/PLAYER/AirDefence/Avenger.ogg;Avenger;Avencır;Avencır
+Speech/ENG/Common/PLAYER/AirDefence/Chaparral.ogg;Chaparral;Çaparel;Çaparel
+Speech/ENG/Common/PLAYER/AirDefence/Gepard.ogg;Gepard;Gepard;Gepard
+Speech/ENG/Common/PLAYER/AirDefence/Hawk.ogg;Hawk;Hok;Hok
+Speech/ENG/Common/PLAYER/AirDefence/Linebacker.ogg;Linebacker;Laynbekır;Laynbekır
+Speech/ENG/Common/PLAYER/AirDefence/MANPADS.ogg;MANPADS;omuzdan atılan füze;omuzdan atılan füze
+Speech/ENG/Common/PLAYER/AirDefence/Patriot.ogg;Patriot;Petriyot;Petriyot
+Speech/ENG/Common/PLAYER/AirDefence/Rapier.ogg;Rapier;Reypiyır;Reypiyır
+Speech/ENG/Common/PLAYER/AirDefence/Roland.ogg;Roland;Roland;Roland
+Speech/ENG/Common/PLAYER/AirDefence/SA-10.ogg;SA-10;sam on;sam on
+Speech/ENG/Common/PLAYER/AirDefence/SA-11.ogg;SA-11;sam on bir;sam on bir
+Speech/ENG/Common/PLAYER/AirDefence/SA-13.ogg;SA-13;sam on üç;sam on üç
+Speech/ENG/Common/PLAYER/AirDefence/SA-15.ogg;SA-15;sam on beş;sam on beş
+Speech/ENG/Common/PLAYER/AirDefence/SA-19.ogg;SA-19;sam on dokuz;sam on dokuz
+Speech/ENG/Common/PLAYER/AirDefence/SA-2.ogg;SA-2;sam iki;sam iki
+Speech/ENG/Common/PLAYER/AirDefence/SA-3.ogg;SA-3;sam üç;sam üç
+Speech/ENG/Common/PLAYER/AirDefence/SA-6.ogg;SA-6;sam altı;sam altı
+Speech/ENG/Common/PLAYER/AirDefence/SA-8.ogg;SA-8;sam sekiz;sam sekiz
+Speech/ENG/Common/PLAYER/AirDefence/SA-9.ogg;SA-9;sam dokuz;sam dokuz
+Speech/ENG/Common/PLAYER/AirDefence/Vulcan.ogg;Vulcan;Valkın;Valkın
+Speech/ENG/Common/PLAYER/AirDefence/ZU-23.ogg;ZU-23;ze u yirmi üç;ze u yirmi üç
+Speech/ENG/Common/PLAYER/AirDefence/Zeus.ogg;Zeus;Zeus;Zeus
+Speech/ENG/Common/PLAYER/Alphabet/Alpha-begin.ogg;Alpha;Alfa;Alfa,
+Speech/ENG/Common/PLAYER/Alphabet/Alpha-continue.ogg;Alpha;Alfa;Alfa,
+Speech/ENG/Common/PLAYER/Alphabet/Alpha-end.ogg;Alpha;Alfa;Alfa.
+Speech/ENG/Common/PLAYER/Alphabet/Bravo-begin.ogg;Bravo;Bravo;Bravo,
+Speech/ENG/Common/PLAYER/Alphabet/Bravo-continue.ogg;Bravo;Bravo;Bravo,
+Speech/ENG/Common/PLAYER/Alphabet/Bravo-end.ogg;Bravo;Bravo;Bravo.
+Speech/ENG/Common/PLAYER/Alphabet/Charlie-begin.ogg;Charlie;Çarli;Çarli,
+Speech/ENG/Common/PLAYER/Alphabet/Charlie-continue.ogg;Charlie;Çarli;Çarli,
+Speech/ENG/Common/PLAYER/Alphabet/Charlie-end.ogg;Charlie;Çarli;Çarli.
+Speech/ENG/Common/PLAYER/Alphabet/Delta-begin.ogg;Delta;Delta;Delta,
+Speech/ENG/Common/PLAYER/Alphabet/Delta-continue.ogg;Delta;Delta;Delta,
+Speech/ENG/Common/PLAYER/Alphabet/Delta-end.ogg;Delta;Delta;Delta.
+Speech/ENG/Common/PLAYER/Alphabet/Echo-begin.ogg;Echo;Eko;Eko,
+Speech/ENG/Common/PLAYER/Alphabet/Echo-continue.ogg;Echo;Eko;Eko,
+Speech/ENG/Common/PLAYER/Alphabet/Echo-end.ogg;Echo;Eko;Eko.
+Speech/ENG/Common/PLAYER/Alphabet/Foxtrot-begin.ogg;Foxtrot;Fokstrot;Fokstrot,
+Speech/ENG/Common/PLAYER/Alphabet/Foxtrot-continue.ogg;Foxtrot;Fokstrot;Fokstrot,
+Speech/ENG/Common/PLAYER/Alphabet/Foxtrot-end.ogg;Foxtrot;Fokstrot;Fokstrot.
+Speech/ENG/Common/PLAYER/Alphabet/Golf-begin.ogg;Golf;Golf;Golf,
+Speech/ENG/Common/PLAYER/Alphabet/Golf-continue.ogg;Golf;Golf;Golf,
+Speech/ENG/Common/PLAYER/Alphabet/Golf-end.ogg;Golf;Golf;Golf.
+Speech/ENG/Common/PLAYER/Alphabet/Hotel-begin.ogg;Hotel;Hotel;Hotel,
+Speech/ENG/Common/PLAYER/Alphabet/Hotel-continue.ogg;Hotel;Hotel;Hotel,
+Speech/ENG/Common/PLAYER/Alphabet/Hotel-end.ogg;Hotel;Hotel;Hotel.
+Speech/ENG/Common/PLAYER/Alphabet/India-begin.ogg;India;İndiya;İndiya,
+Speech/ENG/Common/PLAYER/Alphabet/India-continue.ogg;India;İndiya;İndiya,
+Speech/ENG/Common/PLAYER/Alphabet/India-end.ogg;India;İndiya;İndiya.
+Speech/ENG/Common/PLAYER/Alphabet/Juliett-begin.ogg;Juliett;Culiyet;Culiyet,
+Speech/ENG/Common/PLAYER/Alphabet/Juliett-continue.ogg;Juliett;Culiyet;Culiyet,
+Speech/ENG/Common/PLAYER/Alphabet/Juliett-end.ogg;Juliett;Culiyet;Culiyet.
+Speech/ENG/Common/PLAYER/Alphabet/Kilo-begin.ogg;Kilo;Kilo;Kilo,
+Speech/ENG/Common/PLAYER/Alphabet/Kilo-continue.ogg;Kilo;Kilo;Kilo,
+Speech/ENG/Common/PLAYER/Alphabet/Kilo-end.ogg;Kilo;Kilo;Kilo.
+Speech/ENG/Common/PLAYER/Alphabet/Lima-begin.ogg;Lima;Lima;Lima,
+Speech/ENG/Common/PLAYER/Alphabet/Lima-continue.ogg;Lima;Lima;Lima,
+Speech/ENG/Common/PLAYER/Alphabet/Lima-end.ogg;Lima;Lima;Lima.
+Speech/ENG/Common/PLAYER/Alphabet/Mike-begin.ogg;Mike;Mayk;Mayk,
+Speech/ENG/Common/PLAYER/Alphabet/Mike-continue.ogg;Mike;Mayk;Mayk,
+Speech/ENG/Common/PLAYER/Alphabet/Mike-end.ogg;Mike;Mayk;Mayk.
+Speech/ENG/Common/PLAYER/Alphabet/November-begin.ogg;November;Novembır;Novembır,
+Speech/ENG/Common/PLAYER/Alphabet/November-continue.ogg;November;Novembır;Novembır,
+Speech/ENG/Common/PLAYER/Alphabet/November-end.ogg;November;Novembır;Novembır.
+Speech/ENG/Common/PLAYER/Alphabet/Oscar-begin.ogg;Oscar;Oskar;Oskar,
+Speech/ENG/Common/PLAYER/Alphabet/Oscar-continue.ogg;Oscar;Oskar;Oskar,
+Speech/ENG/Common/PLAYER/Alphabet/Oscar-end.ogg;Oscar;Oskar;Oskar.
+Speech/ENG/Common/PLAYER/Alphabet/Papa-begin.ogg;Papa;Papa;Papa,
+Speech/ENG/Common/PLAYER/Alphabet/Papa-continue.ogg;Papa;Papa;Papa,
+Speech/ENG/Common/PLAYER/Alphabet/Papa-end.ogg;Papa;Papa;Papa.
+Speech/ENG/Common/PLAYER/Alphabet/Quebec-begin.ogg;Quebec;Kebek;Kebek,
+Speech/ENG/Common/PLAYER/Alphabet/Quebec-continue.ogg;Quebec;Kebek;Kebek,
+Speech/ENG/Common/PLAYER/Alphabet/Quebec-end.ogg;Quebec;Kebek;Kebek.
+Speech/ENG/Common/PLAYER/Alphabet/Romeo-begin.ogg;Romeo;Romeo;Romeo,
+Speech/ENG/Common/PLAYER/Alphabet/Romeo-continue.ogg;Romeo;Romeo;Romeo,
+Speech/ENG/Common/PLAYER/Alphabet/Romeo-end.ogg;Romeo;Romeo;Romeo.
+Speech/ENG/Common/PLAYER/Alphabet/Sierra-begin.ogg;Sierra;Siyera;Siyera,
+Speech/ENG/Common/PLAYER/Alphabet/Sierra-continue.ogg;Sierra;Siyera;Siyera,
+Speech/ENG/Common/PLAYER/Alphabet/Sierra-end.ogg;Sierra;Siyera;Siyera.
+Speech/ENG/Common/PLAYER/Alphabet/Tango-begin.ogg;Tango;Tango;Tango,
+Speech/ENG/Common/PLAYER/Alphabet/Tango-continue.ogg;Tango;Tango;Tango,
+Speech/ENG/Common/PLAYER/Alphabet/Tango-end.ogg;Tango;Tango;Tango.
+Speech/ENG/Common/PLAYER/Alphabet/Uniform-begin.ogg;Uniform;Yuniform;Yuniform,
+Speech/ENG/Common/PLAYER/Alphabet/Uniform-continue.ogg;Uniform;Yuniform;Yuniform,
+Speech/ENG/Common/PLAYER/Alphabet/Uniform-end.ogg;Uniform;Yuniform;Yuniform.
+Speech/ENG/Common/PLAYER/Alphabet/Victor-begin.ogg;Victor;Viktır;Viktır,
+Speech/ENG/Common/PLAYER/Alphabet/Victor-continue.ogg;Victor;Viktır;Viktır,
+Speech/ENG/Common/PLAYER/Alphabet/Victor-end.ogg;Victor;Viktır;Viktır.
+Speech/ENG/Common/PLAYER/Alphabet/Whiskey-begin.ogg;Whiskey;Viski;Viski,
+Speech/ENG/Common/PLAYER/Alphabet/Whiskey-continue.ogg;Whiskey;Viski;Viski,
+Speech/ENG/Common/PLAYER/Alphabet/Whiskey-end.ogg;Whiskey;Viski;Viski.
+Speech/ENG/Common/PLAYER/Alphabet/X-ray-begin.ogg;X-ray;Eksrey;Eksrey,
+Speech/ENG/Common/PLAYER/Alphabet/X-ray-continue.ogg;X-ray;Eksrey;Eksrey,
+Speech/ENG/Common/PLAYER/Alphabet/X-ray-end.ogg;X-ray;Eksrey;Eksrey.
+Speech/ENG/Common/PLAYER/Alphabet/Yankee-begin.ogg;Yankee;Yenki;Yenki,
+Speech/ENG/Common/PLAYER/Alphabet/Yankee-continue.ogg;Yankee;Yenki;Yenki,
+Speech/ENG/Common/PLAYER/Alphabet/Yankee-end.ogg;Yankee;Yenki;Yenki.
+Speech/ENG/Common/PLAYER/Alphabet/Zulu-begin.ogg;Zulu;Zulu;Zulu,
+Speech/ENG/Common/PLAYER/Alphabet/Zulu-continue.ogg;Zulu;Zulu;Zulu,
+Speech/ENG/Common/PLAYER/Alphabet/Zulu-end.ogg;Zulu;Zulu;Zulu.
+Speech/ENG/Common/PLAYER/Armed with.ogg;Armed with;silahı;silahı
+Speech/ENG/Common/PLAYER/Available for tasking.ogg;Available for tasking. What do you have for us?;Görev için hazırız. Elinizde ne var?;Görev için hazırız. Elinizde ne var?
+Speech/ENG/Common/PLAYER/BLU-107.ogg;BLU-107;be le u yüz yedi;be le u yüz yedi
+Speech/ENG/Common/PLAYER/BLUE ON BLUE BLUE ON BLUE.ogg;BLUE ON BLUE BLUE ON BLUE!;Dost ateşi, dost ateşi.;Dost ateşi, dost ateşi.
+Speech/ENG/Common/PLAYER/CBU-103.ogg;CBU-103;se be u yüz üç;se be u yüz üç
+Speech/ENG/Common/PLAYER/CBU-105.ogg;CBU-105;se be u yüz beş;se be u yüz beş
+Speech/ENG/Common/PLAYER/CBU-52B.ogg;CBU-52B;se be u elli iki be;se be u elli iki be
+Speech/ENG/Common/PLAYER/CBU-87.ogg;CBU-87;se be u seksen yedi;se be u seksen yedi
+Speech/ENG/Common/PLAYER/CBU-89.ogg;CBU-89;se be u seksen dokuz;se be u seksen dokuz
+Speech/ENG/Common/PLAYER/CBU-97.ogg;CBU-97;se be u doksan yedi;se be u doksan yedi
+Speech/ENG/Common/PLAYER/CR.ogg;request gun sight installation;Teçhizat değişikliği istiyorum.;Teçhizat değişikliği istiyorum.
+Speech/ENG/Common/PLAYER/Callsign/Abu Ad Duhur.ogg;Abu Ad Duhur;Ebu ed Duhur;Ebu ed Duhur
+Speech/ENG/Common/PLAYER/Callsign/Adana.ogg;Adana;Adana;Adana
+Speech/ENG/Common/PLAYER/Callsign/Adiyaman.ogg;Adiyaman;Adıyaman;Adıyaman
+Speech/ENG/Common/PLAYER/Callsign/Akrotiri.ogg;Akrotiri;Akrotiri;Akrotiri
+Speech/ENG/Common/PLAYER/Callsign/Al Qusayr.ogg;Al Qusayr;El Kuseyr;El Kuseyr
+Speech/ENG/Common/PLAYER/Callsign/Aleppo.ogg;Aleppo;Halep;Halep
+Speech/ENG/Common/PLAYER/Callsign/Amman.ogg;Amman;Amman;Amman
+Speech/ENG/Common/PLAYER/Callsign/An Nasiriyah.ogg;An Nasiriyah;En Nasiriye;En Nasiriye
+Speech/ENG/Common/PLAYER/Callsign/Anapa.ogg;Anapa;Anapa;Anapa
+Speech/ENG/Common/PLAYER/Callsign/Anvil.ogg;Anvil;Anvil;Envil
+Speech/ENG/Common/PLAYER/Callsign/Arco.ogg;Arco;Arco;Arko
+Speech/ENG/Common/PLAYER/Callsign/As Suwayda.ogg;As Suwayda;Süveyda;Süveyda
+Speech/ENG/Common/PLAYER/Callsign/At-Tanf.ogg;At-Tanf;Et Tanf;Et Tanf
+Speech/ENG/Common/PLAYER/Callsign/Axeman.ogg;Axeman;Axeman;Eksmen
+Speech/ENG/Common/PLAYER/Callsign/Badger.ogg;Badger;Badger;Becır
+Speech/ENG/Common/PLAYER/Callsign/Batumi.ogg;Batumi;Batumi;Batumi
+Speech/ENG/Common/PLAYER/Callsign/BenGurion.ogg;BenGurion;Ben Gurion;Ben Gurion
+Speech/ENG/Common/PLAYER/Callsign/Beslan.ogg;Beslan;Beslan;Beslan
+Speech/ENG/Common/PLAYER/Callsign/Boar.ogg;Boar;Boar;Bor
+Speech/ENG/Common/PLAYER/Callsign/Check.ogg;Check;Check;Çek
+Speech/ENG/Common/PLAYER/Callsign/Chevy.ogg;Chevy;Chevy;Şevi
+Speech/ENG/Common/PLAYER/Callsign/Chukurova.ogg;Chukurova;Çukurova;Çukurova
+Speech/ENG/Common/PLAYER/Callsign/Colt.ogg;Colt;Colt;Kolt
+Speech/ENG/Common/PLAYER/Callsign/Cowboy.ogg;Cowboy;Cowboy;Kauboy
+Speech/ENG/Common/PLAYER/Callsign/Damascus.ogg;Damascus;Şam;Şam
+Speech/ENG/Common/PLAYER/Callsign/Darknight.ogg;Darknight;Darknight;Darknayt
+Speech/ENG/Common/PLAYER/Callsign/Darkstar.ogg;Darkstar;Darkstar;Darkstar
+Speech/ENG/Common/PLAYER/Callsign/Deathstar.ogg;Deathstar;Deathstar;Destar
+Speech/ENG/Common/PLAYER/Callsign/Deirez-Zor.ogg;Deirez-Zor;Deyrizor;Deyrizor
+Speech/ENG/Common/PLAYER/Callsign/Der Salman.ogg;Der Salman;Der Salman;Der Salman
+Speech/ENG/Common/PLAYER/Callsign/Devil.ogg;Devil;Devil;Devıl
+Speech/ENG/Common/PLAYER/Callsign/Diyarbakir.ogg;Diyarbakir;Diyarbakır;Diyarbakır
+Speech/ENG/Common/PLAYER/Callsign/Dodge.ogg;Dodge;Dodge;Dac
+Speech/ENG/Common/PLAYER/Callsign/Dumayr.ogg;Dumayr;Dumeyr;Dumeyr
+Speech/ENG/Common/PLAYER/Callsign/Enfield.ogg;Enfield;Enfield;Enfild
+Speech/ENG/Common/PLAYER/Callsign/Ercan.ogg;Ercan;Ercan;Ercan
+Speech/ENG/Common/PLAYER/Callsign/Eyeball.ogg;Eyeball;Eyeball;Aybol
+Speech/ENG/Common/PLAYER/Callsign/Eyn Shemer.ogg;Eyn Shemer;Eyn Şemer;Eyn Şemer
+Speech/ENG/Common/PLAYER/Callsign/Ferret.ogg;Ferret;Ferret;Ferit
+Speech/ENG/Common/PLAYER/Callsign/Finger.ogg;Finger;Finger;Fingır
+Speech/ENG/Common/PLAYER/Callsign/Firefly.ogg;Firefly;Firefly;Fayırflay
+Speech/ENG/Common/PLAYER/Callsign/Focus.ogg;Focus;Focus;Fokus
+Speech/ENG/Common/PLAYER/Callsign/Ford.ogg;Ford;Ford;Ford
+Speech/ENG/Common/PLAYER/Callsign/Gaziantep.ogg;Gaziantep;Gaziantep;Gaziantep
+Speech/ENG/Common/PLAYER/Callsign/Gazipasa.ogg;Gazipasa;Gazipaşa;Gazipaşa
+Speech/ENG/Common/PLAYER/Callsign/Gecitkale.ogg;Gecitkale;Geçitkale;Geçitkale
+Speech/ENG/Common/PLAYER/Callsign/Gelendzhik.ogg;Gelendzhik;Gelencik;Gelencik
+Speech/ENG/Common/PLAYER/Callsign/Gudauta.ogg;Gudauta;Gudauta;Gudauta
+Speech/ENG/Common/PLAYER/Callsign/H3 Northwest.ogg;H3 Northwest;Ha üç kuzeybatı;Ha üç kuzeybatı
+Speech/ENG/Common/PLAYER/Callsign/H3 Southwest.ogg;H3 Southwest;Ha üç güneybatı;Ha üç güneybatı
+Speech/ENG/Common/PLAYER/Callsign/H3.ogg;H3;Ha üç;Ha üç
+Speech/ENG/Common/PLAYER/Callsign/H4 Emergency.ogg;H4 Emergency;Ha dört acil;Ha dört acil
+Speech/ENG/Common/PLAYER/Callsign/H4.ogg;H4;Ha dört;Ha dört
+Speech/ENG/Common/PLAYER/Callsign/Haifa.ogg;Haifa;Hayfa;Hayfa
+Speech/ENG/Common/PLAYER/Callsign/Hama.ogg;Hama;Hama;Hama
+Speech/ENG/Common/PLAYER/Callsign/Hamat.ogg;Hamat;Hamat;Hamat
+Speech/ENG/Common/PLAYER/Callsign/Hammer.ogg;Hammer;Hammer;Hemır
+Speech/ENG/Common/PLAYER/Callsign/Hariri.ogg;Hariri;Hariri;Hariri
+Speech/ENG/Common/PLAYER/Callsign/Hatay.ogg;Hatay;Hatay;Hatay
+Speech/ENG/Common/PLAYER/Callsign/Hatzerim.ogg;Hatzerim;Hatserim;Hatserim
+Speech/ENG/Common/PLAYER/Callsign/Hatzor.ogg;Hatzor;Hatsor;Hatsor
+Speech/ENG/Common/PLAYER/Callsign/Hawg.ogg;Hawg;Hawg;Hog
+Speech/ENG/Common/PLAYER/Callsign/Hawk.ogg;Hawk;Hawk;Hok
+Speech/ENG/Common/PLAYER/Callsign/Herzliya.ogg;Herzliya;Herzliya;Herzliya
+Speech/ENG/Common/PLAYER/Callsign/Hornet.ogg;Hornet;Hornet;Hornet
+Speech/ENG/Common/PLAYER/Callsign/Incirlik.ogg;Incirlik;İncirlik;İncirlik
+Speech/ENG/Common/PLAYER/Callsign/Jaguar.ogg;Jaguar;Jaguar;Jaguar
+Speech/ENG/Common/PLAYER/Callsign/Jedi.ogg;Jedi;Jedi;Cedi
+Speech/ENG/Common/PLAYER/Callsign/Jirah.ogg;Jirah;Cirah;Cirah
+Speech/ENG/Common/PLAYER/Callsign/Jokey.ogg;Jokey;Jokey;Coki
+Speech/ENG/Common/PLAYER/Callsign/Jury.ogg;Jury;Jury;Curi
+Speech/ENG/Common/PLAYER/Callsign/Kahramanmaras.ogg;Kahramanmaras;Kahramanmaraş;Kahramanmaraş
+Speech/ENG/Common/PLAYER/Callsign/Kedem.ogg;Kedem;Kedem;Kedem
+Speech/ENG/Common/PLAYER/Callsign/Khalkhalah.ogg;Khalkhalah;Halhale;Halhale
+Speech/ENG/Common/PLAYER/Callsign/Khanskaya.ogg;Khanskaya;Hanskaya;Hanskaya
+Speech/ENG/Common/PLAYER/Callsign/Kharab Ishk.ogg;Kharab Ishk;Harab İşk;Harab İşk
+Speech/ENG/Common/PLAYER/Callsign/King Abdullah.ogg;King Abdullah;Kral Abdullah;Kral Abdullah
+Speech/ENG/Common/PLAYER/Callsign/Kingsfield.ogg;Kingsfield;Kingsfild;Kingsfild
+Speech/ENG/Common/PLAYER/Callsign/Kiryat.ogg;Kiryat;Kiryat;Kiryat
+Speech/ENG/Common/PLAYER/Callsign/Kobuleti.ogg;Kobuleti;Kobuleti;Kobuleti
+Speech/ENG/Common/PLAYER/Callsign/Kolkhi.ogg;Kolkhi;Kolhi;Kolhi
+Speech/ENG/Common/PLAYER/Callsign/Konya.ogg;Konya;Konya;Konya
+Speech/ENG/Common/PLAYER/Callsign/Krasnodar.ogg;Krasnodar;Krasnodar;Krasnodar
+Speech/ENG/Common/PLAYER/Callsign/Krymsk.ogg;Krymsk;Kırımsk;Kırımsk
+Speech/ENG/Common/PLAYER/Callsign/Kutaisi.ogg;Kutaisi;Kutaisi;Kutaisi
+Speech/ENG/Common/PLAYER/Callsign/Lakatamia.ogg;Lakatamia;Lakatamya;Lakatamya
+Speech/ENG/Common/PLAYER/Callsign/Larnaca.ogg;Larnaca;Larnaka;Larnaka
+Speech/ENG/Common/PLAYER/Callsign/Latakia.ogg;Latakia;Lazkiye;Lazkiye
+Speech/ENG/Common/PLAYER/Callsign/Lobo.ogg;Lobo;Lobo;Lobo
+Speech/ENG/Common/PLAYER/Callsign/Lochini.ogg;Lochini;Loçini;Loçini
+Speech/ENG/Common/PLAYER/Callsign/Mafraq.ogg;Mafraq;Mafrak;Mafrak
+Speech/ENG/Common/PLAYER/Callsign/Magic.ogg;Magic;Magic;Meycik
+Speech/ENG/Common/PLAYER/Callsign/Mantis.ogg;Mantis;Mantis;Mentis
+Speech/ENG/Common/PLAYER/Callsign/Marj Al Sultan.ogg;Marj Al Sultan;Merc es Sultan;Merc es Sultan
+Speech/ENG/Common/PLAYER/Callsign/Marj Ruhayyil.ogg;Marj Ruhayyil;Merc Ruhayyil;Merc Ruhayyil
+Speech/ENG/Common/PLAYER/Callsign/Meggido.ogg;Meggido;Megido;Megido
+Speech/ENG/Common/PLAYER/Callsign/Mezzeh.ogg;Mezzeh;Mezze;Mezze
+Speech/ENG/Common/PLAYER/Callsign/Minakh.ogg;Minakh;Minah;Minah
+Speech/ENG/Common/PLAYER/Callsign/Minvody.ogg;Minvody;Minvodı;Minvodı
+Speech/ENG/Common/PLAYER/Callsign/Moonbeam.ogg;Moonbeam;Moonbeam;Munbim
+Speech/ENG/Common/PLAYER/Callsign/Mozdok.ogg;Mozdok;Mozdok;Mozdok
+Speech/ENG/Common/PLAYER/Callsign/Nalchik.ogg;Nalchik;Nalçik;Nalçik
+Speech/ENG/Common/PLAYER/Callsign/Naqoura.ogg;Naqoura;Nakura;Nakura
+Speech/ENG/Common/PLAYER/Callsign/Nevatim.ogg;Nevatim;Nevatim;Nevatim
+Speech/ENG/Common/PLAYER/Callsign/Ninja.ogg;Ninja;Ninja;Ninca
+Speech/ENG/Common/PLAYER/Callsign/Novorossiysk.ogg;Novorossiysk;Novorossiysk;Novorossiysk
+Speech/ENG/Common/PLAYER/Callsign/Overlord.ogg;Overlord;Overlord;Ovırlord
+Speech/ENG/Common/PLAYER/Callsign/Pafos.ogg;Pafos;Baf;Baf
+Speech/ENG/Common/PLAYER/Callsign/Palmahim.ogg;Palmahim;Palmahim;Palmahim
+Speech/ENG/Common/PLAYER/Callsign/Palmyra.ogg;Palmyra;Palmira;Palmira
+Speech/ENG/Common/PLAYER/Callsign/Panther.ogg;Panther;Panther;Penter
+Speech/ENG/Common/PLAYER/Callsign/Pashkovsky.ogg;Pashkovsky;Paşkovski;Paşkovski
+Speech/ENG/Common/PLAYER/Callsign/Pig.ogg;Pig;Pig;Pig
+Speech/ENG/Common/PLAYER/Callsign/Pinarbashi.ogg;Pinarbashi;Pınarbaşı;Pınarbaşı
+Speech/ENG/Common/PLAYER/Callsign/Pinpoint.ogg;Pinpoint;Pinpoint;Pinpoynt
+Speech/ENG/Common/PLAYER/Callsign/Playboy.ogg;Playboy;Playboy;Pleyboy
+Speech/ENG/Common/PLAYER/Callsign/Pointer.ogg;Pointer;Pointer;Poyntır
+Speech/ENG/Common/PLAYER/Callsign/Pontiac.ogg;Pontiac;Pontiac;Pontiyak
+Speech/ENG/Common/PLAYER/Callsign/PrinceHassan.ogg;PrinceHassan;Prens Hasan;Prens Hasan
+Speech/ENG/Common/PLAYER/Callsign/Python.ogg;Python;Python;Paytın
+Speech/ENG/Common/PLAYER/Callsign/Qabr as Sitt.ogg;Qabr as Sitt;Kabr es Sitt;Kabr es Sitt
+Speech/ENG/Common/PLAYER/Callsign/Ragin.ogg;Ragin;Ragin;Reycin
+Speech/ENG/Common/PLAYER/Callsign/Ram.ogg;Ram;Ram;Rem
+Speech/ENG/Common/PLAYER/Callsign/Ramat David.ogg;Ramat David;Ramat Davit;Ramat Davit
+Speech/ENG/Common/PLAYER/Callsign/Rasin.ogg;Rasin;Rasin;Rasin
+Speech/ENG/Common/PLAYER/Callsign/Rattler.ogg;Rattler;Rattler;Retlır
+Speech/ENG/Common/PLAYER/Callsign/ReneMouaward.ogg;ReneMouaward;Rene Muavad;Rene Muavad
+Speech/ENG/Common/PLAYER/Callsign/Riyaq.ogg;Riyaq;Riyak;Riyak
+Speech/ENG/Common/PLAYER/Callsign/Roman.ogg;Roman;Roman;Romın
+Speech/ENG/Common/PLAYER/Callsign/RoshPina.ogg;RoshPina;Roş Pina;Roş Pina
+Speech/ENG/Common/PLAYER/Callsign/Ruwayshid.ogg;Ruwayshid;Ruveyşid;Ruveyşid
+Speech/ENG/Common/PLAYER/Callsign/Salti.ogg;Salti;Salti;Salti
+Speech/ENG/Common/PLAYER/Callsign/Sanliurfa.ogg;Sanliurfa;Şanlıurfa;Şanlıurfa
+Speech/ENG/Common/PLAYER/Callsign/Sayqal.ogg;Sayqal;Saykal;Saykal
+Speech/ENG/Common/PLAYER/Callsign/Shaba.ogg;Shaba;Shaba;Şaba
+Speech/ENG/Common/PLAYER/Callsign/Shayrat.ogg;Shayrat;Şayrat;Şayrat
+Speech/ENG/Common/PLAYER/Callsign/Shell.ogg;Shell;Shell;Şel
+Speech/ENG/Common/PLAYER/Callsign/Snake.ogg;Snake;Snake;Sneyk
+Speech/ENG/Common/PLAYER/Callsign/Sochi.ogg;Sochi;Soçi;Soçi
+Speech/ENG/Common/PLAYER/Callsign/Soganlug.ogg;Soganlug;Soganlug;Soganlug
+Speech/ENG/Common/PLAYER/Callsign/Springfield.ogg;Springfield;Springfield;Springfild
+Speech/ENG/Common/PLAYER/Callsign/Squid.ogg;Squid;Squid;Skuid
+Speech/ENG/Common/PLAYER/Callsign/Sting.ogg;Sting;Sting;Sting
+Speech/ENG/Common/PLAYER/Callsign/Sukhumi.ogg;Sukhumi;Suhumi;Suhumi
+Speech/ENG/Common/PLAYER/Callsign/T2.ogg;T2;Te iki;Te iki
+Speech/ENG/Common/PLAYER/Callsign/T3.ogg;T3;Te üç;Te üç
+Speech/ENG/Common/PLAYER/Callsign/Tabqa.ogg;Tabqa;Tabka;Tabka
+Speech/ENG/Common/PLAYER/Callsign/Taftanaz.ogg;Taftanaz;Taftanaz;Taftanaz
+Speech/ENG/Common/PLAYER/Callsign/Tal Siman.ogg;Tal Siman;Tel Siman;Tel Siman
+Speech/ENG/Common/PLAYER/Callsign/Tel Nof.ogg;Tel Nof;Tel Nof;Tel Nof
+Speech/ENG/Common/PLAYER/Callsign/Texaco.ogg;Texaco;Texaco;Teksako
+Speech/ENG/Common/PLAYER/Callsign/Teyman.ogg;Teyman;Teyman;Teyman
+Speech/ENG/Common/PLAYER/Callsign/Tiyas.ogg;Tiyas;Tiyas;Tiyas
+Speech/ENG/Common/PLAYER/Callsign/Tusk.ogg;Tusk;Tusk;Task
+Speech/ENG/Common/PLAYER/Callsign/Uzi.ogg;Uzi;Uzi;Uzi
+Speech/ENG/Common/PLAYER/Callsign/Vaziani.ogg;Vaziani;Vaziani;Vaziani
+Speech/ENG/Common/PLAYER/Callsign/Venom.ogg;Venom;Venom;Venım
+Speech/ENG/Common/PLAYER/Callsign/Viper.ogg;Viper;Viper;Vayper
+Speech/ENG/Common/PLAYER/Callsign/Warrior.ogg;Warrior;Warrior;Voriyır
+Speech/ENG/Common/PLAYER/Callsign/Weasel.ogg;Weasel;Weasel;Vizıl
+Speech/ENG/Common/PLAYER/Callsign/Whiplash.ogg;Whiplash;Whiplash;Viplaş
+Speech/ENG/Common/PLAYER/Callsign/Wild.ogg;Wild;Wild;Vayld
+Speech/ENG/Common/PLAYER/Callsign/Wizard.ogg;Wizard;Wizard;Vizırd
+Speech/ENG/Common/PLAYER/Callsign/Wolf.ogg;Wolf;Wolf;Vulf
+Speech/ENG/Common/PLAYER/Callsign/Zarqa.ogg;Zarqa;Zerka;Zerka
+Speech/ENG/Common/PLAYER/Digits/0-begin.ogg;0;sıfır;sıfır,
+Speech/ENG/Common/PLAYER/Digits/0-continue.ogg;0;sıfır;sıfır,
+Speech/ENG/Common/PLAYER/Digits/0-end.ogg;0;sıfır;sıfır.
+Speech/ENG/Common/PLAYER/Digits/1-begin.ogg;1;bir;bir,
+Speech/ENG/Common/PLAYER/Digits/1-continue.ogg;1;bir;bir,
+Speech/ENG/Common/PLAYER/Digits/1-end.ogg;1;bir;bir.
+Speech/ENG/Common/PLAYER/Digits/2-begin.ogg;2;iki;iki,
+Speech/ENG/Common/PLAYER/Digits/2-continue.ogg;2;iki;iki,
+Speech/ENG/Common/PLAYER/Digits/2-end.ogg;2;iki;iki.
+Speech/ENG/Common/PLAYER/Digits/3-begin.ogg;3;üç;üç,
+Speech/ENG/Common/PLAYER/Digits/3-continue.ogg;3;üç;üç,
+Speech/ENG/Common/PLAYER/Digits/3-end.ogg;3;üç;üç.
+Speech/ENG/Common/PLAYER/Digits/4-begin.ogg;4;dört;dört,
+Speech/ENG/Common/PLAYER/Digits/4-continue.ogg;4;dört;dört,
+Speech/ENG/Common/PLAYER/Digits/4-end.ogg;4;dört;dört.
+Speech/ENG/Common/PLAYER/Digits/5-begin.ogg;5;beş;beş,
+Speech/ENG/Common/PLAYER/Digits/5-continue.ogg;5;beş;beş,
+Speech/ENG/Common/PLAYER/Digits/5-end.ogg;5;beş;beş.
+Speech/ENG/Common/PLAYER/Digits/6-begin.ogg;6;altı;altı,
+Speech/ENG/Common/PLAYER/Digits/6-continue.ogg;6;altı;altı,
+Speech/ENG/Common/PLAYER/Digits/6-end.ogg;6;altı;altı.
+Speech/ENG/Common/PLAYER/Digits/7-begin.ogg;7;yedi;yedi,
+Speech/ENG/Common/PLAYER/Digits/7-continue.ogg;7;yedi;yedi,
+Speech/ENG/Common/PLAYER/Digits/7-end.ogg;7;yedi;yedi.
+Speech/ENG/Common/PLAYER/Digits/8-begin.ogg;8;sekiz;sekiz,
+Speech/ENG/Common/PLAYER/Digits/8-continue.ogg;8;sekiz;sekiz,
+Speech/ENG/Common/PLAYER/Digits/8-end.ogg;8;sekiz;sekiz.
+Speech/ENG/Common/PLAYER/Digits/9-begin.ogg;9;dokuz;dokuz,
+Speech/ENG/Common/PLAYER/Digits/9-continue.ogg;9;dokuz;dokuz,
+Speech/ENG/Common/PLAYER/Digits/9-end.ogg;9;dokuz;dokuz.
+Speech/ENG/Common/PLAYER/Digits/point-begin.ogg;point;virgül;virgül,
+Speech/ENG/Common/PLAYER/Digits/point-continue.ogg;point;virgül;virgül,
+Speech/ENG/Common/PLAYER/Digits/point-end.ogg;point;virgül;virgül,
+Speech/ENG/Common/PLAYER/E.ogg;east;doğu;doğu
+Speech/ENG/Common/PLAYER/Egress.ogg;Egress;çıkış;çıkış
+Speech/ENG/Common/PLAYER/FAB-100.ogg;FAB-100;fab yüz;fab yüz
+Speech/ENG/Common/PLAYER/FAB-250.ogg;FAB-250;fab iki yüz elli;fab iki yüz elli
+Speech/ENG/Common/PLAYER/Final attack heading.ogg;Final attack heading;son taarruz istikameti;son taarruz istikameti
+Speech/ENG/Common/PLAYER/First group.ogg;First group;birinci grup;birinci grup
+Speech/ENG/Common/PLAYER/GBU-10.ogg;GBU-10;ge be u on;ge be u on
+Speech/ENG/Common/PLAYER/GBU-11.ogg;GBU-11;ge be u on bir;ge be u on bir
+Speech/ENG/Common/PLAYER/GBU-12.ogg;GBU-12;ge be u on iki;ge be u on iki
+Speech/ENG/Common/PLAYER/GBU-15.ogg;GBU-15;ge be u on beş;ge be u on beş
+Speech/ENG/Common/PLAYER/GBU-16.ogg;GBU-16;ge be u on altı;ge be u on altı
+Speech/ENG/Common/PLAYER/GBU-17.ogg;GBU-17;ge be u on yedi;ge be u on yedi
+Speech/ENG/Common/PLAYER/GBU-22.ogg;GBU-22;ge be u yirmi iki;ge be u yirmi iki
+Speech/ENG/Common/PLAYER/GBU-24.ogg;GBU-24;ge be u yirmi dört;ge be u yirmi dört
+Speech/ENG/Common/PLAYER/GBU-27.ogg;GBU-27;ge be u yirmi yedi;ge be u yirmi yedi
+Speech/ENG/Common/PLAYER/GBU-28.ogg;GBU-28;ge be u yirmi sekiz;ge be u yirmi sekiz
+Speech/ENG/Common/PLAYER/GBU-29.ogg;GBU-29;ge be u yirmi dokuz;ge be u yirmi dokuz
+Speech/ENG/Common/PLAYER/GBU-30.ogg;GBU-30;ge be u otuz;ge be u otuz
+Speech/ENG/Common/PLAYER/GBU-31.ogg;GBU-31;ge be u otuz bir;ge be u otuz bir
+Speech/ENG/Common/PLAYER/GBU-38.ogg;GBU-38;ge be u otuz sekiz;ge be u otuz sekiz
+Speech/ENG/Common/PLAYER/GTL.ogg;GTL;silah-hedef hattı;silah-hedef hattı
+Speech/ENG/Common/PLAYER/HACK.ogg;READY, READY, HACK;Hazır, hazır, şimdi.;Hazır, hazır, şimdi.
+Speech/ENG/Common/PLAYER/I have.ogg;I have;elimde;elimde
+Speech/ENG/Common/PLAYER/Ka-50.ogg;Ka-50;ka elli;ka elli
+Speech/ENG/Common/PLAYER/LTL.ogg;Laser-to-target line: ;lazer-hedef hattı;lazer-hedef hattı
+Speech/ENG/Common/PLAYER/M-117.ogg;M-117;em yüz on yedi;em yüz on yedi
+Speech/ENG/Common/PLAYER/MSL.ogg;MSL;deniz seviyesinden;deniz seviyesinden
+Speech/ENG/Common/PLAYER/Marked by IR.ogg;Marked by IR;kızılötesiyle işaretli;kızılötesiyle işaretli
+Speech/ENG/Common/PLAYER/Marked by WP and laser.ogg;Marked by WP and Laser;fosfor ve lazerle işaretli;fosfor ve lazerle işaretli
+Speech/ENG/Common/PLAYER/Marked by WP.ogg;Marked by WP;fosforla işaretli;fosforla işaretli
+Speech/ENG/Common/PLAYER/Marked by laser.ogg;Marked by laser;lazerle işaretli;lazerle işaretli
+Speech/ENG/Common/PLAYER/Messages/abort rejoin.ogg;abort rejoin;Katılma iptal.;Katılma iptal.
+Speech/ENG/Common/PLAYER/Messages/ready pre-contact.ogg;ready pre-contact;Ön temasa hazırım.;Ön temasa hazırım.
+Speech/ENG/Common/PLAYER/Messages/request rejoin.ogg;request rejoin;Katılma isteği.;Katılma isteği.
+Speech/ENG/Common/PLAYER/Mi-24.ogg;Mi-24;mi yirmi dört;mi yirmi dört
+Speech/ENG/Common/PLAYER/Mi-8.ogg;Mi-8;mi sekiz;mi sekiz
+Speech/ENG/Common/PLAYER/Mk-20.ogg;Mk-20;mark yirmi;mark yirmi
+Speech/ENG/Common/PLAYER/Mk-81.ogg;Mk-81;mark seksen bir;mark seksen bir
+Speech/ENG/Common/PLAYER/Mk-82 Air.ogg;Mk-82 Air;Mark seksen iki Eyr;Mark seksen iki Eyr
+Speech/ENG/Common/PLAYER/Mk-82 Snakeye.ogg;Mk-82 Snakeye;Mark seksen iki Sneykay;Mark seksen iki Sneykay
+Speech/ENG/Common/PLAYER/Mk-82.ogg;Mk-82;mark seksen iki;mark seksen iki
+Speech/ENG/Common/PLAYER/Mk-83.ogg;Mk-83;mark seksen üç;mark seksen üç
+Speech/ENG/Common/PLAYER/Mk-84.ogg;Mk-84;mark seksen dört;mark seksen dört
+Speech/ENG/Common/PLAYER/N.ogg;north;kuzey;kuzey
+Speech/ENG/Common/PLAYER/NA.ogg;N/A;yok;yok
+Speech/ENG/Common/PLAYER/NE.ogg;northeast;kuzeydoğu;kuzeydoğu
+Speech/ENG/Common/PLAYER/NW.ogg;northwest;kuzeybatı;kuzeybatı
+Speech/ENG/Common/PLAYER/No mark.ogg;No mark;İşaret yok.;İşaret yok.
+Speech/ENG/Common/PLAYER/Numbers/10-begin.ogg;10;on;on,
+Speech/ENG/Common/PLAYER/Numbers/10-continue.ogg;10;on;on,
+Speech/ENG/Common/PLAYER/Numbers/10-end.ogg;10;on;on.
+Speech/ENG/Common/PLAYER/Numbers/100-begin.ogg;100;yüz;yüz,
+Speech/ENG/Common/PLAYER/Numbers/100-continue.ogg;100;yüz;yüz,
+Speech/ENG/Common/PLAYER/Numbers/100-end.ogg;100;yüz;yüz.
+Speech/ENG/Common/PLAYER/Numbers/1000-begin.ogg;1000;bin;bin,
+Speech/ENG/Common/PLAYER/Numbers/1000-continue.ogg;1000;bin;bin,
+Speech/ENG/Common/PLAYER/Numbers/1000-end.ogg;1000;bin;bin.
+Speech/ENG/Common/PLAYER/Numbers/1000s-begin.ogg;thousand;bin;bin,
+Speech/ENG/Common/PLAYER/Numbers/1000s-continue.ogg;thousand;bin;bin,
+Speech/ENG/Common/PLAYER/Numbers/1000s-end.ogg;thousand;bin;bin.
+Speech/ENG/Common/PLAYER/Numbers/11-begin.ogg;11;on bir;on bir,
+Speech/ENG/Common/PLAYER/Numbers/11-continue.ogg;11;on bir;on bir,
+Speech/ENG/Common/PLAYER/Numbers/11-end.ogg;11;on bir;on bir.
+Speech/ENG/Common/PLAYER/Numbers/12-begin.ogg;12;on iki;on iki,
+Speech/ENG/Common/PLAYER/Numbers/12-continue.ogg;12;on iki;on iki,
+Speech/ENG/Common/PLAYER/Numbers/12-end.ogg;12;on iki;on iki.
+Speech/ENG/Common/PLAYER/Numbers/13-begin.ogg;13;on üç;on üç,
+Speech/ENG/Common/PLAYER/Numbers/13-continue.ogg;13;on üç;on üç,
+Speech/ENG/Common/PLAYER/Numbers/13-end.ogg;13;on üç;on üç.
+Speech/ENG/Common/PLAYER/Numbers/14-begin.ogg;14;on dört;on dört,
+Speech/ENG/Common/PLAYER/Numbers/14-continue.ogg;14;on dört;on dört,
+Speech/ENG/Common/PLAYER/Numbers/14-end.ogg;14;on dört;on dört.
+Speech/ENG/Common/PLAYER/Numbers/15-begin.ogg;15;on beş;on beş,
+Speech/ENG/Common/PLAYER/Numbers/15-continue.ogg;15;on beş;on beş,
+Speech/ENG/Common/PLAYER/Numbers/15-end.ogg;15;on beş;on beş.
+Speech/ENG/Common/PLAYER/Numbers/16-begin.ogg;16;on altı;on altı,
+Speech/ENG/Common/PLAYER/Numbers/16-continue.ogg;16;on altı;on altı,
+Speech/ENG/Common/PLAYER/Numbers/16-end.ogg;16;on altı;on altı.
+Speech/ENG/Common/PLAYER/Numbers/17-begin.ogg;17;on yedi;on yedi,
+Speech/ENG/Common/PLAYER/Numbers/17-continue.ogg;17;on yedi;on yedi,
+Speech/ENG/Common/PLAYER/Numbers/17-end.ogg;17;on yedi;on yedi.
+Speech/ENG/Common/PLAYER/Numbers/18-begin.ogg;18;on sekiz;on sekiz,
+Speech/ENG/Common/PLAYER/Numbers/18-continue.ogg;18;on sekiz;on sekiz,
+Speech/ENG/Common/PLAYER/Numbers/18-end.ogg;18;on sekiz;on sekiz.
+Speech/ENG/Common/PLAYER/Numbers/19-begin.ogg;19;on dokuz;on dokuz,
+Speech/ENG/Common/PLAYER/Numbers/19-continue.ogg;19;on dokuz;on dokuz,
+Speech/ENG/Common/PLAYER/Numbers/19-end.ogg;19;on dokuz;on dokuz.
+Speech/ENG/Common/PLAYER/Numbers/20-begin.ogg;20;yirmi;yirmi,
+Speech/ENG/Common/PLAYER/Numbers/20-continue.ogg;20;yirmi;yirmi,
+Speech/ENG/Common/PLAYER/Numbers/20-end.ogg;20;yirmi;yirmi.
+Speech/ENG/Common/PLAYER/Numbers/200-begin.ogg;200;iki yüz;iki yüz,
+Speech/ENG/Common/PLAYER/Numbers/200-continue.ogg;200;iki yüz;iki yüz,
+Speech/ENG/Common/PLAYER/Numbers/200-end.ogg;200;iki yüz;iki yüz.
+Speech/ENG/Common/PLAYER/Numbers/2000-begin.ogg;2000;iki bin;iki bin,
+Speech/ENG/Common/PLAYER/Numbers/2000-continue.ogg;2000;iki bin;iki bin,
+Speech/ENG/Common/PLAYER/Numbers/2000-end.ogg;2000;iki bin;iki bin.
+Speech/ENG/Common/PLAYER/Numbers/30-begin.ogg;30;otuz;otuz,
+Speech/ENG/Common/PLAYER/Numbers/30-continue.ogg;30;otuz;otuz,
+Speech/ENG/Common/PLAYER/Numbers/30-end.ogg;30;otuz;otuz.
+Speech/ENG/Common/PLAYER/Numbers/300-begin.ogg;300;üç yüz;üç yüz,
+Speech/ENG/Common/PLAYER/Numbers/300-continue.ogg;300;üç yüz;üç yüz,
+Speech/ENG/Common/PLAYER/Numbers/300-end.ogg;300;üç yüz;üç yüz.
+Speech/ENG/Common/PLAYER/Numbers/3000-begin.ogg;3000;üç bin;üç bin,
+Speech/ENG/Common/PLAYER/Numbers/3000-continue.ogg;3000;üç bin;üç bin,
+Speech/ENG/Common/PLAYER/Numbers/3000-end.ogg;3000;üç bin;üç bin.
+Speech/ENG/Common/PLAYER/Numbers/40-begin.ogg;40;kırk;kırk,
+Speech/ENG/Common/PLAYER/Numbers/40-continue.ogg;40;kırk;kırk,
+Speech/ENG/Common/PLAYER/Numbers/40-end.ogg;40;kırk;kırk.
+Speech/ENG/Common/PLAYER/Numbers/400-begin.ogg;400;dört yüz;dört yüz,
+Speech/ENG/Common/PLAYER/Numbers/400-continue.ogg;400;dört yüz;dört yüz,
+Speech/ENG/Common/PLAYER/Numbers/400-end.ogg;400;dört yüz;dört yüz.
+Speech/ENG/Common/PLAYER/Numbers/4000-begin.ogg;4000;dört bin;dört bin,
+Speech/ENG/Common/PLAYER/Numbers/4000-continue.ogg;4000;dört bin;dört bin,
+Speech/ENG/Common/PLAYER/Numbers/4000-end.ogg;4000;dört bin;dört bin.
+Speech/ENG/Common/PLAYER/Numbers/50-begin.ogg;50;elli;elli,
+Speech/ENG/Common/PLAYER/Numbers/50-continue.ogg;50;elli;elli,
+Speech/ENG/Common/PLAYER/Numbers/50-end.ogg;50;elli;elli.
+Speech/ENG/Common/PLAYER/Numbers/500-begin.ogg;500;beş yüz;beş yüz,
+Speech/ENG/Common/PLAYER/Numbers/500-continue.ogg;500;beş yüz;beş yüz,
+Speech/ENG/Common/PLAYER/Numbers/500-end.ogg;500;beş yüz;beş yüz.
+Speech/ENG/Common/PLAYER/Numbers/5000-begin.ogg;5000;beş bin;beş bin,
+Speech/ENG/Common/PLAYER/Numbers/5000-continue.ogg;5000;beş bin;beş bin,
+Speech/ENG/Common/PLAYER/Numbers/5000-end.ogg;5000;beş bin;beş bin.
+Speech/ENG/Common/PLAYER/Numbers/60-begin.ogg;60;altmış;altmış,
+Speech/ENG/Common/PLAYER/Numbers/60-continue.ogg;60;altmış;altmış,
+Speech/ENG/Common/PLAYER/Numbers/60-end.ogg;60;altmış;altmış.
+Speech/ENG/Common/PLAYER/Numbers/600-begin.ogg;600;altı yüz;altı yüz,
+Speech/ENG/Common/PLAYER/Numbers/600-continue.ogg;600;altı yüz;altı yüz,
+Speech/ENG/Common/PLAYER/Numbers/600-end.ogg;600;altı yüz;altı yüz.
+Speech/ENG/Common/PLAYER/Numbers/6000-begin.ogg;6000;altı bin;altı bin,
+Speech/ENG/Common/PLAYER/Numbers/6000-continue.ogg;6000;altı bin;altı bin,
+Speech/ENG/Common/PLAYER/Numbers/6000-end.ogg;6000;altı bin;altı bin.
+Speech/ENG/Common/PLAYER/Numbers/70-begin.ogg;70;yetmiş;yetmiş,
+Speech/ENG/Common/PLAYER/Numbers/70-continue.ogg;70;yetmiş;yetmiş,
+Speech/ENG/Common/PLAYER/Numbers/70-end.ogg;70;yetmiş;yetmiş.
+Speech/ENG/Common/PLAYER/Numbers/700-begin.ogg;700;yedi yüz;yedi yüz,
+Speech/ENG/Common/PLAYER/Numbers/700-continue.ogg;700;yedi yüz;yedi yüz,
+Speech/ENG/Common/PLAYER/Numbers/700-end.ogg;700;yedi yüz;yedi yüz.
+Speech/ENG/Common/PLAYER/Numbers/7000-begin.ogg;7000;yedi bin;yedi bin,
+Speech/ENG/Common/PLAYER/Numbers/7000-continue.ogg;7000;yedi bin;yedi bin,
+Speech/ENG/Common/PLAYER/Numbers/7000-end.ogg;7000;yedi bin;yedi bin.
+Speech/ENG/Common/PLAYER/Numbers/80-begin.ogg;80;seksen;seksen,
+Speech/ENG/Common/PLAYER/Numbers/80-continue.ogg;80;seksen;seksen,
+Speech/ENG/Common/PLAYER/Numbers/80-end.ogg;80;seksen;seksen.
+Speech/ENG/Common/PLAYER/Numbers/800-begin.ogg;800;sekiz yüz;sekiz yüz,
+Speech/ENG/Common/PLAYER/Numbers/800-continue.ogg;800;sekiz yüz;sekiz yüz,
+Speech/ENG/Common/PLAYER/Numbers/800-end.ogg;800;sekiz yüz;sekiz yüz.
+Speech/ENG/Common/PLAYER/Numbers/8000-begin.ogg;8000;sekiz bin;sekiz bin,
+Speech/ENG/Common/PLAYER/Numbers/8000-continue.ogg;8000;sekiz bin;sekiz bin,
+Speech/ENG/Common/PLAYER/Numbers/8000-end.ogg;8000;sekiz bin;sekiz bin.
+Speech/ENG/Common/PLAYER/Numbers/90-begin.ogg;90;doksan;doksan,
+Speech/ENG/Common/PLAYER/Numbers/90-continue.ogg;90;doksan;doksan,
+Speech/ENG/Common/PLAYER/Numbers/90-end.ogg;90;doksan;doksan.
+Speech/ENG/Common/PLAYER/Numbers/900-begin.ogg;900;dokuz yüz;dokuz yüz,
+Speech/ENG/Common/PLAYER/Numbers/900-continue.ogg;900;dokuz yüz;dokuz yüz,
+Speech/ENG/Common/PLAYER/Numbers/900-end.ogg;900;dokuz yüz;dokuz yüz.
+Speech/ENG/Common/PLAYER/Numbers/9000-begin.ogg;9000;dokuz bin;dokuz bin,
+Speech/ENG/Common/PLAYER/Numbers/9000-continue.ogg;9000;dokuz bin;dokuz bin,
+Speech/ENG/Common/PLAYER/Numbers/9000-end.ogg;9000;dokuz bin;dokuz bin.
+Speech/ENG/Common/PLAYER/Play time is.ogg;Play time is;kalış süresi;kalış süresi
+Speech/ENG/Common/PLAYER/R.ogg;L;sağ;sağ
+Speech/ENG/Common/PLAYER/Re-attack is authorized.ogg;Re-attack is authorized;tekrar taarruz serbest;tekrar taarruz serbest
+Speech/ENG/Common/PLAYER/Run the starter.ogg;run inertial starter;Marşı çalıştırın.;Marşı çalıştırın.
+Speech/ENG/Common/PLAYER/S.ogg;south;güney;güney
+Speech/ENG/Common/PLAYER/SE.ogg;southeast;güneydoğu;güneydoğu
+Speech/ENG/Common/PLAYER/SW.ogg;southwest;güneybatı;güneybatı
+Speech/ENG/Common/PLAYER/TOT.ogg;Time-on-Target: ;hedefte olma zamanı;hedefte olma zamanı
+Speech/ENG/Common/PLAYER/TTT.ogg;Time-to-Target: ;hedefe kalan süre;hedefe kalan süre
+Speech/ENG/Common/PLAYER/Thanks for the support.ogg;Thanks for the support.;Destek için teşekkürler.;Destek için teşekkürler.
+Speech/ENG/Common/PLAYER/Time on station is.ogg;Time on station is;bölgede kalış süresi;bölgede kalış süresi
+Speech/ENG/Common/PLAYER/UTC.ogg;UTC;u te se;u te se
+Speech/ENG/Common/PLAYER/W.ogg;west;batı;batı
+Speech/ENG/Common/PLAYER/Weapon/AGM-12A.ogg;AGM-12A;Bulpap a;Bulpap a
+Speech/ENG/Common/PLAYER/Weapon/AGM-12B.ogg;AGM-12B;Bulpap be;Bulpap be
+Speech/ENG/Common/PLAYER/Weapon/AGM-12C.ogg;AGM-12C;Bulpap se;Bulpap se
+Speech/ENG/Common/PLAYER/Weapon/AGM-130.ogg;AGM-130;a ge me yüz otuz;a ge me yüz otuz
+Speech/ENG/Common/PLAYER/Weapon/AGM-154A.ogg;AGM-154A;Ceysov a;Ceysov a
+Speech/ENG/Common/PLAYER/Weapon/AGM-45A.ogg;AGM-45A;Şrayk a;Şrayk a
+Speech/ENG/Common/PLAYER/Weapon/AGM-62.ogg;AGM-62;Volay;Volay
+Speech/ENG/Common/PLAYER/Weapon/AGM-65A.ogg;AGM-65A;Maverik a;Maverik a
+Speech/ENG/Common/PLAYER/Weapon/AGM-65B.ogg;AGM-65B;Maverik be;Maverik be
+Speech/ENG/Common/PLAYER/Weapon/AGM-65D.ogg;AGM-65D;Maverik de;Maverik de
+Speech/ENG/Common/PLAYER/Weapon/AGM-65E.ogg;AGM-65E;Maverik e;Maverik e
+Speech/ENG/Common/PLAYER/Weapon/AGM-65F.ogg;AGM-65F;Maverik fe;Maverik fe
+Speech/ENG/Common/PLAYER/Weapon/AGM-65G.ogg;AGM-65G;Maverik ge;Maverik ge
+Speech/ENG/Common/PLAYER/Weapon/AGM-65H.ogg;AGM-65H;Maverik ha;Maverik ha
+Speech/ENG/Common/PLAYER/Weapon/AGM-65K.ogg;AGM-65K;Maverik ke;Maverik ke
+Speech/ENG/Common/PLAYER/Weapon/AGM-65L.ogg;AGM-65L;Maverik le;Maverik le
+Speech/ENG/Common/PLAYER/Weapon/AGM-84A.ogg;AGM-84A;Harpun;Harpun
+Speech/ENG/Common/PLAYER/Weapon/AGM-84D.ogg;AGM-84D;Harpun;Harpun
+Speech/ENG/Common/PLAYER/Weapon/AGM-84E.ogg;AGM-84E;Slem;Slem
+Speech/ENG/Common/PLAYER/Weapon/AGM-84H.ogg;AGM-84H;Slem-ER;Slem-ER
+Speech/ENG/Common/PLAYER/Weapon/ARF8M3 API.ogg;ARF/8M3 API;a re fe sekiz em üç a pe ı;a re fe sekiz em üç a pe ı
+Speech/ENG/Common/PLAYER/Weapon/ARF8M3 HEI.ogg;ARF/8M3 HEI;a re fe sekiz em üç ha e ı;a re fe sekiz em üç ha e ı
+Speech/ENG/Common/PLAYER/Weapon/ARF8M3 TP-SM.ogg;ARF/8M3 TP-SM;a re fe sekiz em üç te pe se me;a re fe sekiz em üç te pe se me
+Speech/ENG/Common/PLAYER/Weapon/Alarm.ogg;Alarm;Alarm;Alarm
+Speech/ENG/Common/PLAYER/Weapon/BAP-100.ogg;BAP-100;bap yüz;bap yüz
+Speech/ENG/Common/PLAYER/Weapon/BAT-120.ogg;BAT-120;bat yüz yirmi;bat yüz yirmi
+Speech/ENG/Common/PLAYER/Weapon/BDU-33.ogg;BDU-33;be de u otuz üç;be de u otuz üç
+Speech/ENG/Common/PLAYER/Weapon/BDU-45.ogg;BDU-45;be de u kırk beş;be de u kırk beş
+Speech/ENG/Common/PLAYER/Weapon/BDU-45B.ogg;BDU-45B;be de u kırk beş be;be de u kırk beş be
+Speech/ENG/Common/PLAYER/Weapon/BDU-45LGB.ogg;BDU-45LGB;be de u kırk beş le ge be;be de u kırk beş le ge be
+Speech/ENG/Common/PLAYER/Weapon/BDU-50HD.ogg;BDU-50HD;be de u elli ha de;be de u elli ha de
+Speech/ENG/Common/PLAYER/Weapon/BDU-50LD.ogg;BDU-50LD;be de u elli le de;be de u elli le de
+Speech/ENG/Common/PLAYER/Weapon/BDU-50LGB.ogg;BDU-50LGB;be de u elli le ge be;be de u elli le ge be
+Speech/ENG/Common/PLAYER/Weapon/BIN-200.ogg;BIN-200;be ı ne iki yüz;be ı ne iki yüz
+Speech/ENG/Common/PLAYER/Weapon/BL-755.ogg;BL-755;be le yedi yüz elli beş;be le yedi yüz elli beş
+Speech/ENG/Common/PLAYER/Weapon/BLG-66.ogg;BLG-66;be le ge altmış altı;be le ge altmış altı
+Speech/ENG/Common/PLAYER/Weapon/BR-250.ogg;BR-250;be re iki yüz elli;be re iki yüz elli
+Speech/ENG/Common/PLAYER/Weapon/BR-500.ogg;BR-500;be re beş yüz;be re beş yüz
+Speech/ENG/Common/PLAYER/Weapon/BRM.ogg;BRM-1;be re me;be re me
+Speech/ENG/Common/PLAYER/Weapon/C-701IR.ogg;C-701IR;se yedi yüz bir ı re;se yedi yüz bir ı re
+Speech/ENG/Common/PLAYER/Weapon/C-701TV.ogg;C-701TV;se yedi yüz bir te ve;se yedi yüz bir te ve
+Speech/ENG/Common/PLAYER/Weapon/C-802AK.ogg;C-802AK;se sekiz yüz iki a ke;se sekiz yüz iki a ke
+Speech/ENG/Common/PLAYER/Weapon/CBU-105.ogg;CBU-105;se be u yüz beş;se be u yüz beş
+Speech/ENG/Common/PLAYER/Weapon/CBU-99.ogg;CBU-99;se be u doksan dokuz;se be u doksan dokuz
+Speech/ENG/Common/PLAYER/Weapon/CM-802AKG.ogg;CM-802AKG;se me sekiz yüz iki a ke ge;se me sekiz yüz iki a ke ge
+Speech/ENG/Common/PLAYER/Weapon/FAB-100.ogg;FAB-100;fab yüz;fab yüz
+Speech/ENG/Common/PLAYER/Weapon/FAB-250.ogg;FAB-250;fab iki yüz elli;fab iki yüz elli
+Speech/ENG/Common/PLAYER/Weapon/FAB-50.ogg;FAB-50;fab elli;fab elli
+Speech/ENG/Common/PLAYER/Weapon/GB-6-HE.ogg;GB-6-HE;ge be altı ha e;ge be altı ha e
+Speech/ENG/Common/PLAYER/Weapon/GB-6-SFW.ogg;GB-6-SFW;ge be altı se fe dabılyu;ge be altı se fe dabılyu
+Speech/ENG/Common/PLAYER/Weapon/GB-6.ogg;GB-6;ge be altı;ge be altı
+Speech/ENG/Common/PLAYER/Weapon/GBU-31.ogg;GBU-31;ge be u otuz bir;ge be u otuz bir
+Speech/ENG/Common/PLAYER/Weapon/GBU-32.ogg;GBU-32;ge be u otuz iki;ge be u otuz iki
+Speech/ENG/Common/PLAYER/Weapon/GBU-54.ogg;GBU-54;ge be u elli dört;ge be u elli dört
+Speech/ENG/Common/PLAYER/Weapon/HARM.ogg;HARM;Harm;Harm
+Speech/ENG/Common/PLAYER/Weapon/HOT-3.ogg;HOT-3;ha o te üç;ha o te üç
+Speech/ENG/Common/PLAYER/Weapon/JSOW.ogg;JSOW;Ceysov;Ceysov
+Speech/ENG/Common/PLAYER/Weapon/Kormoran.ogg;Kormoran;Kormoran;Kormoran
+Speech/ENG/Common/PLAYER/Weapon/LD-10.ogg;LD-10;le de on;le de on
+Speech/ENG/Common/PLAYER/Weapon/LS-6-100.ogg;LS-6-100;le se altı, yüz;le se altı, yüz
+Speech/ENG/Common/PLAYER/Weapon/LS-6-250.ogg;LS-6-250;le se altı, iki yüz elli;le se altı, iki yüz elli
+Speech/ENG/Common/PLAYER/Weapon/LS-6-500.ogg;LS-6-500;le se altı, beş yüz;le se altı, beş yüz
+Speech/ENG/Common/PLAYER/Weapon/Laser Hellfire.ogg;Laser Hellfire;Lazer Helfayr;Lazer Helfayr
+Speech/ENG/Common/PLAYER/Weapon/M-151.ogg;M-151;em yüz elli bir;em yüz elli bir
+Speech/ENG/Common/PLAYER/Weapon/M-156.ogg;M-156;em yüz elli altı;em yüz elli altı
+Speech/ENG/Common/PLAYER/Weapon/M-229.ogg;M-229;em iki yüz yirmi dokuz;em iki yüz yirmi dokuz
+Speech/ENG/Common/PLAYER/Weapon/M-257.ogg;M-257;em iki yüz elli yedi;em iki yüz elli yedi
+Speech/ENG/Common/PLAYER/Weapon/M-259.ogg;M-259;em iki yüz elli dokuz;em iki yüz elli dokuz
+Speech/ENG/Common/PLAYER/Weapon/M-274.ogg;M-274;em iki yüz yetmiş dört;em iki yüz yetmiş dört
+Speech/ENG/Common/PLAYER/Weapon/M-278.ogg;M-278;em iki yüz yetmiş sekiz;em iki yüz yetmiş sekiz
+Speech/ENG/Common/PLAYER/Weapon/M-282.ogg;M-282;em iki yüz seksen iki;em iki yüz seksen iki
+Speech/ENG/Common/PLAYER/Weapon/MK-1.ogg;MK-1;mark bir;mark bir
+Speech/ENG/Common/PLAYER/Weapon/MK-5.ogg;MK-5;mark beş;mark beş
+Speech/ENG/Common/PLAYER/Weapon/MK-61.ogg;MK-61;mark altmış bir;mark altmış bir
+Speech/ENG/Common/PLAYER/Weapon/Mk-82Y.ogg;Mk-82Y;mark seksen iki ye;mark seksen iki ye
+Speech/ENG/Common/PLAYER/Weapon/Mk-83 Air.ogg;Mk-83 Air;Mark seksen üç Eyr;Mark seksen üç Eyr
+Speech/ENG/Common/PLAYER/Weapon/Mk-84.ogg;Mk-84;mark seksen dört;mark seksen dört
+Speech/ENG/Common/PLAYER/Weapon/Radar Hellfire.ogg;Radar Hellfire;Radar Helfayr;Radar Helfayr
+Speech/ENG/Common/PLAYER/Weapon/SAMP-125.ogg;SAMP-125;samp yüz yirmi beş;samp yüz yirmi beş
+Speech/ENG/Common/PLAYER/Weapon/SAMP-250-HD.ogg;SAMP-250-HD;samp iki yüz elli ha de;samp iki yüz elli ha de
+Speech/ENG/Common/PLAYER/Weapon/SAMP-250-LD.ogg;SAMP-250-LD;samp iki yüz elli le de;samp iki yüz elli le de
+Speech/ENG/Common/PLAYER/Weapon/SAMP-400-HD.ogg;SAMP-400-HD;samp dört yüz ha de;samp dört yüz ha de
+Speech/ENG/Common/PLAYER/Weapon/SAMP-400-LD.ogg;SAMP-400-LD;samp dört yüz le de;samp dört yüz le de
+Speech/ENG/Common/PLAYER/Weapon/Sea Eagle.ogg;Sea Eagle;Si İgıl;Si İgıl
+Speech/ENG/Common/PLAYER/Weapon/Shrike.ogg;Shrike;Şrayk;Şrayk
+Speech/ENG/Common/PLAYER/Weapon/Shturm.ogg;Shturm;Şturm;Şturm
+Speech/ENG/Common/PLAYER/Weapon/Sidearm.ogg;Sidearm;Saydarm;Saydarm
+Speech/ENG/Common/PLAYER/Weapon/TGP.ogg;TGP;hedefleme podu;hedefleme podu
+Speech/ENG/Common/PLAYER/Weapon/Type-200.ogg;TYPE-200;Tayp iki yüz;Tayp iki yüz
+Speech/ENG/Common/PLAYER/Weapon/UG.ogg;UG 90MM;u ge;u ge
+Speech/ENG/Common/PLAYER/Weapon/Vikhr.ogg;Vikhr;Vikır;Vikır
+Speech/ENG/Common/PLAYER/Weapon/WTU-1B.ogg;WTU-1B;dabılyu te u bir be;dabılyu te u bir be
+Speech/ENG/Common/PLAYER/Weapon/cannon.ogg;cannon;top;top
+Speech/ENG/Common/PLAYER/Weapon/gun.ogg;gun;top;top
+Speech/ENG/Common/PLAYER/Weapon/with guided bombs.ogg;with guided bombs;güdümlü bombalarla;güdümlü bombalarla
+Speech/ENG/Common/PLAYER/Weapon/with guns.ogg;with guns;topla;topla
+Speech/ENG/Common/PLAYER/Weapon/with markers.ogg;with markers;işaretleyicilerle;işaretleyicilerle
+Speech/ENG/Common/PLAYER/Weapon/with missiles.ogg;with missiles;füzelerle;füzelerle
+Speech/ENG/Common/PLAYER/Weapon/with rockets.ogg;with rockets;roketlerle;roketlerle
+Speech/ENG/Common/PLAYER/Weapon/with unguided bombs.ogg;with unguided bombs;güdümsüz bombalarla;güdümsüz bombalarla
+Speech/ENG/Common/PLAYER/You are attacking a wrong target.ogg;You are attacking a wrong target!;Yanlış hedefe saldırıyorsunuz.;Yanlış hedefe saldırıyorsunuz.
+Speech/ENG/Common/PLAYER/You have no permission.ogg;You have no permission!;İzniniz yok.;İzniniz yok.
+Speech/ENG/Common/PLAYER/You may depart.ogg;You may depart;Ayrılabilirsiniz.;Ayrılabilirsiniz.
+Speech/ENG/Common/PLAYER/Zulu.ogg;Zulu;zulu;zulu
+Speech/ENG/Common/PLAYER/Zuni.ogg;Zuni;Zuni;Zuni
+Speech/ENG/Common/PLAYER/above.ogg;above;yukarıda;yukarıda
+Speech/ENG/Common/PLAYER/and.ogg;and;ve;ve
+Speech/ENG/Common/PLAYER/artillery.ogg;artillery;topçu;topçu
+Speech/ENG/Common/PLAYER/at bulls.ogg;at bulls;bulls'a göre;bulls'a göre
+Speech/ENG/Common/PLAYER/at bullseye.ogg;at bullseye;bulsay'e göre;bulsay'e göre
+Speech/ENG/Common/PLAYER/at my SPI.ogg;at my SPI;işaret noktamda;işaret noktamda
+Speech/ENG/Common/PLAYER/at.ogg;at wind;derece,;derece,
+Speech/ENG/Common/PLAYER/bearing.ogg;bearing;kerteriz;kerteriz
+Speech/ENG/Common/PLAYER/below.ogg;below;aşağıda;aşağıda
+Speech/ENG/Common/PLAYER/bombs.ogg;bombs;bombalar;bombalar
+Speech/ENG/Common/PLAYER/bulls.ogg;bulls;bulls;bulls
+Speech/ENG/Common/PLAYER/bullseye.ogg;bullseye;bulsay;bulsay
+Speech/ENG/Common/PLAYER/checking in as fragged.ogg;checking in as fragged;plana göre katılıyoruz;plana göre katılıyoruz
+Speech/ENG/Common/PLAYER/clear sky.ogg;clear sky;açık hava;açık hava
+Speech/ENG/Common/PLAYER/close the canopy.ogg;request to close canopy;Kanopiyi kapatın.;Kanopiyi kapatın.
+Speech/ENG/Common/PLAYER/cloud base.ogg;cloud base;bulut tabanı;bulut tabanı
+Speech/ENG/Common/PLAYER/cloudy sky.ogg;cloudy sky;bulutlu hava;bulutlu hava
+Speech/ENG/Common/PLAYER/destroyed.ogg;destroyed;imha edildi;imha edildi
+Speech/ENG/Common/PLAYER/feet.ogg;feet;fit;fit
+Speech/ENG/Common/PLAYER/final attack heading.ogg;final attack heading;son taarruz istikameti;son taarruz istikameti
+Speech/ENG/Common/PLAYER/fired.ogg;fired;atıldı;atıldı
+Speech/ENG/Common/PLAYER/fog.ogg;fog;sis;sis
+Speech/ENG/Common/PLAYER/for.ogg;for;mesafe;mesafe
+Speech/ENG/Common/PLAYER/from the E.ogg;from the east;doğudan;doğudan
+Speech/ENG/Common/PLAYER/from the N.ogg;from the north;kuzeyden;kuzeyden
+Speech/ENG/Common/PLAYER/from the NE.ogg;from the northeast;kuzeydoğudan;kuzeydoğudan
+Speech/ENG/Common/PLAYER/from the NW.ogg;from the northwest;kuzeybatıdan;kuzeybatıdan
+Speech/ENG/Common/PLAYER/from the S.ogg;from the south;güneyden;güneyden
+Speech/ENG/Common/PLAYER/from the SE.ogg;from the southeast;güneydoğudan;güneydoğudan
+Speech/ENG/Common/PLAYER/from the SW.ogg;from the southwest;güneybatıdan;güneybatıdan
+Speech/ENG/Common/PLAYER/from the W.ogg;from the west;batıdan;batıdan
+Speech/ENG/Common/PLAYER/good job.ogg;Good job!;İyi iş.;İyi iş.
+Speech/ENG/Common/PLAYER/groups.ogg;groups;grup;grup
+Speech/ENG/Common/PLAYER/left.ogg;left;sol;sol
+Speech/ENG/Common/PLAYER/make your attack heading.ogg;make your attack heading;taarruz istikametiniz;taarruz istikametiniz
+Speech/ENG/Common/PLAYER/meters per second.ogg;meters per second;metre saniye;metre saniye
+Speech/ENG/Common/PLAYER/meters.ogg;meters;metre;metre
+Speech/ENG/Common/PLAYER/mission number.ogg;mission number;görev numarası;görev numarası
+Speech/ENG/Common/PLAYER/moving.ogg;moving;hareketli;hareketli
+Speech/ENG/Common/PLAYER/nautical.ogg;nautical;deniz mili;deniz mili
+Speech/ENG/Common/PLAYER/nice work.ogg;Nice work!;Güzel iş.;Güzel iş.
+Speech/ENG/Common/PLAYER/no factor.ogg;no factor;tehdit değil;tehdit değil
+Speech/ENG/Common/PLAYER/of IP.ogg;of IP;giriş noktasından;giriş noktasından
+Speech/ENG/Common/PLAYER/of grid line.ogg;of grid line;grid hattının;grid hattının
+Speech/ENG/Common/PLAYER/of the burning vehicle.ogg;of the burning vehicle;yanan aracın;yanan aracın
+Speech/ENG/Common/PLAYER/of the burning vehicles.ogg;of the burning vehicles;yanan araçların;yanan araçların
+Speech/ENG/Common/PLAYER/on a road.ogg;on a road;yol üzerinde;yol üzerinde
+Speech/ENG/Common/PLAYER/open the canopy.ogg;request to open canopy;Kanopiyi açın.;Kanopiyi açın.
+Speech/ENG/Common/PLAYER/overcast sky.ogg;overcast sky;kapalı hava;kapalı hava
+Speech/ENG/Common/PLAYER/partly cloudy sky.ogg;partly cloudy sky;parçalı bulutlu;parçalı bulutlu
+Speech/ENG/Common/PLAYER/plus.ogg;+;artı;artı
+Speech/ENG/Common/PLAYER/released.ogg;released;bırakıldı;bırakıldı
+Speech/ENG/Common/PLAYER/remain.ogg;remain;kalan;kalan
+Speech/ENG/Common/PLAYER/request HMD installation.ogg;request HMD installation;Kask nişangâhını takın.;Kask nişangâhını takın.
+Speech/ENG/Common/PLAYER/request NVG installation.ogg;request NVG installation;Gece görüş gözlüğünü takın.;Gece görüş gözlüğünü takın.
+Speech/ENG/Common/PLAYER/request to apply air.ogg;request to apply air;Hava verin.;Hava verin.
+Speech/ENG/Common/PLAYER/request to connect ground air supply.ogg;request to connect ground air supply;Yer hava beslemesini bağlayın.;Yer hava beslemesini bağlayın.
+Speech/ENG/Common/PLAYER/request to disconnect ground air supply.ogg;request to disconnect ground air supply;Yer hava beslemesini sökün.;Yer hava beslemesini sökün.
+Speech/ENG/Common/PLAYER/request to place the exhaust screen.ogg;request to place exhaust screen;Egzoz kalkanını yerleştirin.;Egzoz kalkanını yerleştirin.
+Speech/ENG/Common/PLAYER/request to place the wheel chocks.ogg;request to place wheel chocks;Takozları koyun.;Takozları koyun.
+Speech/ENG/Common/PLAYER/request to remove exhaust screen.ogg;request to remove exhaust screen;Egzoz kalkanını kaldırın.;Egzoz kalkanını kaldırın.
+Speech/ENG/Common/PLAYER/request to remove wheel chocks.ogg;request to remove wheel chocks;Takozları alın.;Takozları alın.
+Speech/ENG/Common/PLAYER/request to stow boarding ladder.ogg;request to stow boarding ladder;Merdiveni toplayın.;Merdiveni toplayın.
+Speech/ENG/Common/PLAYER/request to turn off EPPU.ogg;request to turn off EPPU;E pe pe u kapatın.;E pe pe u kapatın.
+Speech/ENG/Common/PLAYER/request to turn off ground power.ogg;request to turn off ground power;Yer gücünü kesin.;Yer gücünü kesin.
+Speech/ENG/Common/PLAYER/request to turn off turbo-gear.ogg;request to turn off turbo-gear;Turbo dişliyi kapatın.;Turbo dişliyi kapatın.
+Speech/ENG/Common/PLAYER/request to turn on EPPU.ogg;request to turn on EPPU;E pe pe u açın.;E pe pe u açın.
+Speech/ENG/Common/PLAYER/request to turn on ground power.ogg;request to turn on ground power;Yer gücü verin.;Yer gücü verin.
+Speech/ENG/Common/PLAYER/request to turn on turbo-gear.ogg;request to turn on turbo-gear;Turbo dişliyi açın.;Turbo dişliyi açın.
+Speech/ENG/Common/PLAYER/request.ogg;request;talep;talep
+Speech/ENG/Common/PLAYER/right.ogg;right;sağ;sağ
+Speech/ENG/Common/PLAYER/rockets.ogg;rockets;roketler;roketler
+Speech/ENG/Common/PLAYER/runway.ogg;runway;pist;pist
+Speech/ENG/Common/PLAYER/single group.ogg;single group;tek grup;tek grup
+Speech/ENG/Common/PLAYER/stay.ogg;stay;kal;kal
+Speech/ENG/Common/PLAYER/target is engaged by our.ogg;target is engaged by our;hedef, dost birlikle çatışmada,;hedef, dost birlikle çatışmada,
+Speech/ENG/Common/PLAYER/target is fighting with our.ogg;target is fighting with our;hedef, dost birlikle çarpışıyor,;hedef, dost birlikle çarpışıyor,
+Speech/ENG/Common/PLAYER/target is firing on our.ogg;target is firing on our;hedef, dost birliğe ateş ediyor,;hedef, dost birliğe ateş ediyor,
+Speech/ENG/Common/PLAYER/target is taking fire from our.ogg;target is taking fire from our;hedef, dost ateşi altında,;hedef, dost ateşi altında,
+Speech/ENG/Common/PLAYER/this is.ogg;this is;burası;burası
+Speech/ENG/Common/PLAYER/to 2.ogg;to 2;İki;İki
+Speech/ENG/Common/PLAYER/to 3.ogg;to 3;Üç;Üç
+Speech/ENG/Common/PLAYER/to 4.ogg;to 4;Dört;Dört
+Speech/ENG/Common/PLAYER/to flight.ogg;to flight;Kol;Kol
+Speech/ENG/Common/PLAYER/to.ogg;to;yönü;yönü
+Speech/ENG/Common/PLAYER/troops in contact.ogg;troops in contact;dost birlikler temasta;dost birlikler temasta
+Speech/ENG/Common/PLAYER/unit.ogg;unit;birlik;birlik
+Speech/ENG/Common/PLAYER/units.ogg;units;birlik;birlik
+Speech/ENG/Common/PLAYER/use.ogg;use;kullan;kullan
+Speech/ENG/Common/PLAYER/visibility.ogg;visibility;görüş;görüş
+Speech/ENG/Common/PLAYER/wind.ogg;wind;rüzgâr;rüzgâr
+Speech/ENG/Common/TANKER/AH-1.ogg;AH-1;a ha bir;a ha bir
+Speech/ENG/Common/TANKER/Callsign/Abu Ad Duhur.ogg;Abu Ad Duhur;Ebu ed Duhur;Ebu ed Duhur
+Speech/ENG/Common/TANKER/Callsign/Adana.ogg;Adana;Adana;Adana
+Speech/ENG/Common/TANKER/Callsign/Adiyaman.ogg;Adiyaman;Adıyaman;Adıyaman
+Speech/ENG/Common/TANKER/Callsign/Akrotiri.ogg;Akrotiri;Akrotiri;Akrotiri
+Speech/ENG/Common/TANKER/Callsign/Al Qusayr.ogg;Al Qusayr;El Kuseyr;El Kuseyr
+Speech/ENG/Common/TANKER/Callsign/Aleppo.ogg;Aleppo;Halep;Halep
+Speech/ENG/Common/TANKER/Callsign/Amman.ogg;Amman;Amman;Amman
+Speech/ENG/Common/TANKER/Callsign/An Nasiriyah.ogg;An Nasiriyah;En Nasiriye;En Nasiriye
+Speech/ENG/Common/TANKER/Callsign/Anapa.ogg;Anapa;Anapa;Anapa
+Speech/ENG/Common/TANKER/Callsign/Anvil.ogg;Anvil;Anvil;Envil
+Speech/ENG/Common/TANKER/Callsign/Arco.ogg;Arco;Arco;Arko
+Speech/ENG/Common/TANKER/Callsign/As Suwayda.ogg;As Suwayda;Süveyda;Süveyda
+Speech/ENG/Common/TANKER/Callsign/At-Tanf.ogg;At-Tanf;Et Tanf;Et Tanf
+Speech/ENG/Common/TANKER/Callsign/Axeman.ogg;Axeman;Axeman;Eksmen
+Speech/ENG/Common/TANKER/Callsign/Badger.ogg;Badger;Badger;Becır
+Speech/ENG/Common/TANKER/Callsign/Batumi.ogg;Batumi;Batumi;Batumi
+Speech/ENG/Common/TANKER/Callsign/BenGurion.ogg;BenGurion;Ben Gurion;Ben Gurion
+Speech/ENG/Common/TANKER/Callsign/Beslan.ogg;Beslan;Beslan;Beslan
+Speech/ENG/Common/TANKER/Callsign/Boar.ogg;Boar;Boar;Bor
+Speech/ENG/Common/TANKER/Callsign/Check.ogg;Check;Check;Çek
+Speech/ENG/Common/TANKER/Callsign/Chevy.ogg;Chevy;Chevy;Şevi
+Speech/ENG/Common/TANKER/Callsign/Chukurova.ogg;Chukurova;Çukurova;Çukurova
+Speech/ENG/Common/TANKER/Callsign/Colt.ogg;Colt;Colt;Kolt
+Speech/ENG/Common/TANKER/Callsign/Cowboy.ogg;Cowboy;Cowboy;Kauboy
+Speech/ENG/Common/TANKER/Callsign/Damascus.ogg;Damascus;Şam;Şam
+Speech/ENG/Common/TANKER/Callsign/Darknight.ogg;Darknight;Darknight;Darknayt
+Speech/ENG/Common/TANKER/Callsign/Darkstar.ogg;Darkstar;Darkstar;Darkstar
+Speech/ENG/Common/TANKER/Callsign/Deathstar.ogg;Deathstar;Deathstar;Destar
+Speech/ENG/Common/TANKER/Callsign/Deirez-Zor.ogg;Deirez-Zor;Deyrizor;Deyrizor
+Speech/ENG/Common/TANKER/Callsign/Der Salman.ogg;Der Salman;Der Salman;Der Salman
+Speech/ENG/Common/TANKER/Callsign/Devil.ogg;Devil;Devil;Devıl
+Speech/ENG/Common/TANKER/Callsign/Diyarbakir.ogg;Diyarbakir;Diyarbakır;Diyarbakır
+Speech/ENG/Common/TANKER/Callsign/Dodge.ogg;Dodge;Dodge;Dac
+Speech/ENG/Common/TANKER/Callsign/Dumayr.ogg;Dumayr;Dumeyr;Dumeyr
+Speech/ENG/Common/TANKER/Callsign/Enfield.ogg;Enfield;Enfield;Enfild
+Speech/ENG/Common/TANKER/Callsign/Ercan.ogg;Ercan;Ercan;Ercan
+Speech/ENG/Common/TANKER/Callsign/Eyeball.ogg;Eyeball;Eyeball;Aybol
+Speech/ENG/Common/TANKER/Callsign/Eyn Shemer.ogg;Eyn Shemer;Eyn Şemer;Eyn Şemer
+Speech/ENG/Common/TANKER/Callsign/Ferret.ogg;Ferret;Ferret;Ferit
+Speech/ENG/Common/TANKER/Callsign/Finger.ogg;Finger;Finger;Fingır
+Speech/ENG/Common/TANKER/Callsign/Firefly.ogg;Firefly;Firefly;Fayırflay
+Speech/ENG/Common/TANKER/Callsign/Focus.ogg;Focus;Focus;Fokus
+Speech/ENG/Common/TANKER/Callsign/Ford.ogg;Ford;Ford;Ford
+Speech/ENG/Common/TANKER/Callsign/Gaziantep.ogg;Gaziantep;Gaziantep;Gaziantep
+Speech/ENG/Common/TANKER/Callsign/Gazipasa.ogg;Gazipasa;Gazipaşa;Gazipaşa
+Speech/ENG/Common/TANKER/Callsign/Gecitkale.ogg;Gecitkale;Geçitkale;Geçitkale
+Speech/ENG/Common/TANKER/Callsign/Gelendzhik.ogg;Gelendzhik;Gelencik;Gelencik
+Speech/ENG/Common/TANKER/Callsign/Gudauta.ogg;Gudauta;Gudauta;Gudauta
+Speech/ENG/Common/TANKER/Callsign/H3 Northwest.ogg;H3 Northwest;Ha üç kuzeybatı;Ha üç kuzeybatı
+Speech/ENG/Common/TANKER/Callsign/H3 Southwest.ogg;H3 Southwest;Ha üç güneybatı;Ha üç güneybatı
+Speech/ENG/Common/TANKER/Callsign/H3.ogg;H3;Ha üç;Ha üç
+Speech/ENG/Common/TANKER/Callsign/H4 Emergency.ogg;H4 Emergency;Ha dört acil;Ha dört acil
+Speech/ENG/Common/TANKER/Callsign/H4.ogg;H4;Ha dört;Ha dört
+Speech/ENG/Common/TANKER/Callsign/Haifa.ogg;Haifa;Hayfa;Hayfa
+Speech/ENG/Common/TANKER/Callsign/Hama.ogg;Hama;Hama;Hama
+Speech/ENG/Common/TANKER/Callsign/Hamat.ogg;Hamat;Hamat;Hamat
+Speech/ENG/Common/TANKER/Callsign/Hammer.ogg;Hammer;Hammer;Hemır
+Speech/ENG/Common/TANKER/Callsign/Hariri.ogg;Hariri;Hariri;Hariri
+Speech/ENG/Common/TANKER/Callsign/Hatay.ogg;Hatay;Hatay;Hatay
+Speech/ENG/Common/TANKER/Callsign/Hatzerim.ogg;Hatzerim;Hatserim;Hatserim
+Speech/ENG/Common/TANKER/Callsign/Hatzor.ogg;Hatzor;Hatsor;Hatsor
+Speech/ENG/Common/TANKER/Callsign/Hawg.ogg;Hawg;Hawg;Hog
+Speech/ENG/Common/TANKER/Callsign/Hawk.ogg;Hawk;Hawk;Hok
+Speech/ENG/Common/TANKER/Callsign/Herzliya.ogg;Herzliya;Herzliya;Herzliya
+Speech/ENG/Common/TANKER/Callsign/Hornet.ogg;Hornet;Hornet;Hornet
+Speech/ENG/Common/TANKER/Callsign/Incirlik.ogg;Incirlik;İncirlik;İncirlik
+Speech/ENG/Common/TANKER/Callsign/Jaguar.ogg;Jaguar;Jaguar;Jaguar
+Speech/ENG/Common/TANKER/Callsign/Jedi.ogg;Jedi;Jedi;Cedi
+Speech/ENG/Common/TANKER/Callsign/Jirah.ogg;Jirah;Cirah;Cirah
+Speech/ENG/Common/TANKER/Callsign/Jokey.ogg;Jokey;Jokey;Coki
+Speech/ENG/Common/TANKER/Callsign/Jury.ogg;Jury;Jury;Curi
+Speech/ENG/Common/TANKER/Callsign/Kahramanmaras.ogg;Kahramanmaras;Kahramanmaraş;Kahramanmaraş
+Speech/ENG/Common/TANKER/Callsign/Kedem.ogg;Kedem;Kedem;Kedem
+Speech/ENG/Common/TANKER/Callsign/Khalkhalah.ogg;Khalkhalah;Halhale;Halhale
+Speech/ENG/Common/TANKER/Callsign/Khanskaya.ogg;Khanskaya;Hanskaya;Hanskaya
+Speech/ENG/Common/TANKER/Callsign/Kharab Ishk.ogg;Kharab Ishk;Harab İşk;Harab İşk
+Speech/ENG/Common/TANKER/Callsign/King Abdullah.ogg;King Abdullah;Kral Abdullah;Kral Abdullah
+Speech/ENG/Common/TANKER/Callsign/Kingsfield.ogg;Kingsfield;Kingsfild;Kingsfild
+Speech/ENG/Common/TANKER/Callsign/Kiryat.ogg;Kiryat;Kiryat;Kiryat
+Speech/ENG/Common/TANKER/Callsign/Kobuleti.ogg;Kobuleti;Kobuleti;Kobuleti
+Speech/ENG/Common/TANKER/Callsign/Kolkhi.ogg;Kolkhi;Kolhi;Kolhi
+Speech/ENG/Common/TANKER/Callsign/Konya.ogg;Konya;Konya;Konya
+Speech/ENG/Common/TANKER/Callsign/Krasnodar.ogg;Krasnodar;Krasnodar;Krasnodar
+Speech/ENG/Common/TANKER/Callsign/Krymsk.ogg;Krymsk;Kırımsk;Kırımsk
+Speech/ENG/Common/TANKER/Callsign/Kutaisi.ogg;Kutaisi;Kutaisi;Kutaisi
+Speech/ENG/Common/TANKER/Callsign/Lakatamia.ogg;Lakatamia;Lakatamya;Lakatamya
+Speech/ENG/Common/TANKER/Callsign/Larnaca.ogg;Larnaca;Larnaka;Larnaka
+Speech/ENG/Common/TANKER/Callsign/Latakia.ogg;Latakia;Lazkiye;Lazkiye
+Speech/ENG/Common/TANKER/Callsign/Lobo.ogg;Lobo;Lobo;Lobo
+Speech/ENG/Common/TANKER/Callsign/Lochini.ogg;Lochini;Loçini;Loçini
+Speech/ENG/Common/TANKER/Callsign/Mafraq.ogg;Mafraq;Mafrak;Mafrak
+Speech/ENG/Common/TANKER/Callsign/Magic.ogg;Magic;Magic;Meycik
+Speech/ENG/Common/TANKER/Callsign/Mantis.ogg;Mantis;Mantis;Mentis
+Speech/ENG/Common/TANKER/Callsign/Marj Al Sultan.ogg;Marj Al Sultan;Merc es Sultan;Merc es Sultan
+Speech/ENG/Common/TANKER/Callsign/Marj Ruhayyil.ogg;Marj Ruhayyil;Merc Ruhayyil;Merc Ruhayyil
+Speech/ENG/Common/TANKER/Callsign/Meggido.ogg;Meggido;Megido;Megido
+Speech/ENG/Common/TANKER/Callsign/Mezzeh.ogg;Mezzeh;Mezze;Mezze
+Speech/ENG/Common/TANKER/Callsign/Minakh.ogg;Minakh;Minah;Minah
+Speech/ENG/Common/TANKER/Callsign/Minvody.ogg;Minvody;Minvodı;Minvodı
+Speech/ENG/Common/TANKER/Callsign/Moonbeam.ogg;Moonbeam;Moonbeam;Munbim
+Speech/ENG/Common/TANKER/Callsign/Mozdok.ogg;Mozdok;Mozdok;Mozdok
+Speech/ENG/Common/TANKER/Callsign/Nalchik.ogg;Nalchik;Nalçik;Nalçik
+Speech/ENG/Common/TANKER/Callsign/Naqoura.ogg;Naqoura;Nakura;Nakura
+Speech/ENG/Common/TANKER/Callsign/Nevatim.ogg;Nevatim;Nevatim;Nevatim
+Speech/ENG/Common/TANKER/Callsign/Ninja.ogg;Ninja;Ninja;Ninca
+Speech/ENG/Common/TANKER/Callsign/Novorossiysk.ogg;Novorossiysk;Novorossiysk;Novorossiysk
+Speech/ENG/Common/TANKER/Callsign/Overlord.ogg;Overlord;Overlord;Ovırlord
+Speech/ENG/Common/TANKER/Callsign/Pafos.ogg;Pafos;Baf;Baf
+Speech/ENG/Common/TANKER/Callsign/Palmahim.ogg;Palmahim;Palmahim;Palmahim
+Speech/ENG/Common/TANKER/Callsign/Palmyra.ogg;Palmyra;Palmira;Palmira
+Speech/ENG/Common/TANKER/Callsign/Panther.ogg;Panther;Panther;Penter
+Speech/ENG/Common/TANKER/Callsign/Pashkovsky.ogg;Pashkovsky;Paşkovski;Paşkovski
+Speech/ENG/Common/TANKER/Callsign/Pig.ogg;Pig;Pig;Pig
+Speech/ENG/Common/TANKER/Callsign/Pinarbashi.ogg;Pinarbashi;Pınarbaşı;Pınarbaşı
+Speech/ENG/Common/TANKER/Callsign/Pinpoint.ogg;Pinpoint;Pinpoint;Pinpoynt
+Speech/ENG/Common/TANKER/Callsign/Playboy.ogg;Playboy;Playboy;Pleyboy
+Speech/ENG/Common/TANKER/Callsign/Pointer.ogg;Pointer;Pointer;Poyntır
+Speech/ENG/Common/TANKER/Callsign/Pontiac.ogg;Pontiac;Pontiac;Pontiyak
+Speech/ENG/Common/TANKER/Callsign/PrinceHassan.ogg;PrinceHassan;Prens Hasan;Prens Hasan
+Speech/ENG/Common/TANKER/Callsign/Python.ogg;Python;Python;Paytın
+Speech/ENG/Common/TANKER/Callsign/Qabr as Sitt.ogg;Qabr as Sitt;Kabr es Sitt;Kabr es Sitt
+Speech/ENG/Common/TANKER/Callsign/Ragin.ogg;Ragin;Ragin;Reycin
+Speech/ENG/Common/TANKER/Callsign/Ram.ogg;Ram;Ram;Rem
+Speech/ENG/Common/TANKER/Callsign/Ramat David.ogg;Ramat David;Ramat Davit;Ramat Davit
+Speech/ENG/Common/TANKER/Callsign/Rasin.ogg;Rasin;Rasin;Rasin
+Speech/ENG/Common/TANKER/Callsign/Rattler.ogg;Rattler;Rattler;Retlır
+Speech/ENG/Common/TANKER/Callsign/ReneMouaward.ogg;ReneMouaward;Rene Muavad;Rene Muavad
+Speech/ENG/Common/TANKER/Callsign/Riyaq.ogg;Riyaq;Riyak;Riyak
+Speech/ENG/Common/TANKER/Callsign/Roman.ogg;Roman;Roman;Romın
+Speech/ENG/Common/TANKER/Callsign/RoshPina.ogg;RoshPina;Roş Pina;Roş Pina
+Speech/ENG/Common/TANKER/Callsign/Ruwayshid.ogg;Ruwayshid;Ruveyşid;Ruveyşid
+Speech/ENG/Common/TANKER/Callsign/Salti.ogg;Salti;Salti;Salti
+Speech/ENG/Common/TANKER/Callsign/Sanliurfa.ogg;Sanliurfa;Şanlıurfa;Şanlıurfa
+Speech/ENG/Common/TANKER/Callsign/Sayqal.ogg;Sayqal;Saykal;Saykal
+Speech/ENG/Common/TANKER/Callsign/Shaba.ogg;Shaba;Shaba;Şaba
+Speech/ENG/Common/TANKER/Callsign/Shayrat.ogg;Shayrat;Şayrat;Şayrat
+Speech/ENG/Common/TANKER/Callsign/Shell.ogg;Shell;Shell;Şel
+Speech/ENG/Common/TANKER/Callsign/Snake.ogg;Snake;Snake;Sneyk
+Speech/ENG/Common/TANKER/Callsign/Sochi.ogg;Sochi;Soçi;Soçi
+Speech/ENG/Common/TANKER/Callsign/Soganlug.ogg;Soganlug;Soganlug;Soganlug
+Speech/ENG/Common/TANKER/Callsign/Springfield.ogg;Springfield;Springfield;Springfild
+Speech/ENG/Common/TANKER/Callsign/Squid.ogg;Squid;Squid;Skuid
+Speech/ENG/Common/TANKER/Callsign/Sting.ogg;Sting;Sting;Sting
+Speech/ENG/Common/TANKER/Callsign/Sukhumi.ogg;Sukhumi;Suhumi;Suhumi
+Speech/ENG/Common/TANKER/Callsign/T2.ogg;T2;Te iki;Te iki
+Speech/ENG/Common/TANKER/Callsign/T3.ogg;T3;Te üç;Te üç
+Speech/ENG/Common/TANKER/Callsign/Tabqa.ogg;Tabqa;Tabka;Tabka
+Speech/ENG/Common/TANKER/Callsign/Taftanaz.ogg;Taftanaz;Taftanaz;Taftanaz
+Speech/ENG/Common/TANKER/Callsign/Tal Siman.ogg;Tal Siman;Tel Siman;Tel Siman
+Speech/ENG/Common/TANKER/Callsign/Tel Nof.ogg;Tel Nof;Tel Nof;Tel Nof
+Speech/ENG/Common/TANKER/Callsign/Texaco.ogg;Texaco;Texaco;Teksako
+Speech/ENG/Common/TANKER/Callsign/Teyman.ogg;Teyman;Teyman;Teyman
+Speech/ENG/Common/TANKER/Callsign/Tiyas.ogg;Tiyas;Tiyas;Tiyas
+Speech/ENG/Common/TANKER/Callsign/Tusk.ogg;Tusk;Tusk;Task
+Speech/ENG/Common/TANKER/Callsign/Uzi.ogg;Uzi;Uzi;Uzi
+Speech/ENG/Common/TANKER/Callsign/Vaziani.ogg;Vaziani;Vaziani;Vaziani
+Speech/ENG/Common/TANKER/Callsign/Venom.ogg;Venom;Venom;Venım
+Speech/ENG/Common/TANKER/Callsign/Viper.ogg;Viper;Viper;Vayper
+Speech/ENG/Common/TANKER/Callsign/Warrior.ogg;Warrior;Warrior;Voriyır
+Speech/ENG/Common/TANKER/Callsign/Weasel.ogg;Weasel;Weasel;Vizıl
+Speech/ENG/Common/TANKER/Callsign/Whiplash.ogg;Whiplash;Whiplash;Viplaş
+Speech/ENG/Common/TANKER/Callsign/Wild.ogg;Wild;Wild;Vayld
+Speech/ENG/Common/TANKER/Callsign/Wizard.ogg;Wizard;Wizard;Vizırd
+Speech/ENG/Common/TANKER/Callsign/Wolf.ogg;Wolf;Wolf;Vulf
+Speech/ENG/Common/TANKER/Callsign/Zarqa.ogg;Zarqa;Zerka;Zerka
+Speech/ENG/Common/TANKER/Digits/0-begin.ogg;0;sıfır;sıfır,
+Speech/ENG/Common/TANKER/Digits/0-continue.ogg;0;sıfır;sıfır,
+Speech/ENG/Common/TANKER/Digits/0-end.ogg;0;sıfır;sıfır.
+Speech/ENG/Common/TANKER/Digits/1-begin.ogg;1;bir;bir,
+Speech/ENG/Common/TANKER/Digits/1-continue.ogg;1;bir;bir,
+Speech/ENG/Common/TANKER/Digits/1-end.ogg;1;bir;bir.
+Speech/ENG/Common/TANKER/Digits/2-begin.ogg;2;iki;iki,
+Speech/ENG/Common/TANKER/Digits/2-continue.ogg;2;iki;iki,
+Speech/ENG/Common/TANKER/Digits/2-end.ogg;2;iki;iki.
+Speech/ENG/Common/TANKER/Digits/3-begin.ogg;3;üç;üç,
+Speech/ENG/Common/TANKER/Digits/3-continue.ogg;3;üç;üç,
+Speech/ENG/Common/TANKER/Digits/3-end.ogg;3;üç;üç.
+Speech/ENG/Common/TANKER/Digits/4-begin.ogg;4;dört;dört,
+Speech/ENG/Common/TANKER/Digits/4-continue.ogg;4;dört;dört,
+Speech/ENG/Common/TANKER/Digits/4-end.ogg;4;dört;dört.
+Speech/ENG/Common/TANKER/Digits/5-begin.ogg;5;beş;beş,
+Speech/ENG/Common/TANKER/Digits/5-continue.ogg;5;beş;beş,
+Speech/ENG/Common/TANKER/Digits/5-end.ogg;5;beş;beş.
+Speech/ENG/Common/TANKER/Digits/6-begin.ogg;6;altı;altı,
+Speech/ENG/Common/TANKER/Digits/6-continue.ogg;6;altı;altı,
+Speech/ENG/Common/TANKER/Digits/6-end.ogg;6;altı;altı.
+Speech/ENG/Common/TANKER/Digits/7-begin.ogg;7;yedi;yedi,
+Speech/ENG/Common/TANKER/Digits/7-continue.ogg;7;yedi;yedi,
+Speech/ENG/Common/TANKER/Digits/7-end.ogg;7;yedi;yedi.
+Speech/ENG/Common/TANKER/Digits/8-begin.ogg;8;sekiz;sekiz,
+Speech/ENG/Common/TANKER/Digits/8-continue.ogg;8;sekiz;sekiz,
+Speech/ENG/Common/TANKER/Digits/8-end.ogg;8;sekiz;sekiz.
+Speech/ENG/Common/TANKER/Digits/9-begin.ogg;9;dokuz;dokuz,
+Speech/ENG/Common/TANKER/Digits/9-continue.ogg;9;dokuz;dokuz,
+Speech/ENG/Common/TANKER/Digits/9-end.ogg;9;dokuz;dokuz.
+Speech/ENG/Common/TANKER/Digits/point-begin.ogg;point;virgül;virgül,
+Speech/ENG/Common/TANKER/Digits/point-continue.ogg;point;virgül;virgül,
+Speech/ENG/Common/TANKER/Digits/point-end.ogg;point;virgül;virgül,
+Speech/ENG/Common/TANKER/E.ogg;east;doğu;doğu
+Speech/ENG/Common/TANKER/Ka-50.ogg;Ka-50;ka elli;ka elli
+Speech/ENG/Common/TANKER/Messages/breakaway.ogg;breakaway, breakaway!;Ayrıl, ayrıl.;Ayrıl, ayrıl.
+Speech/ENG/Common/TANKER/Messages/chiks in tow.ogg;chiks in tow, 1 mile trail;Kol arkamda, bir mil geride.;Kol arkamda, bir mil geride.
+Speech/ENG/Common/TANKER/Messages/cleared contact.ogg;cleared contact;Temasa izin verildi.;Temasa izin verildi.
+Speech/ENG/Common/TANKER/Messages/contact.ogg;contact;Temas,;Temas,
+Speech/ENG/Common/TANKER/Messages/disconnect.ogg;disconnect;Ayrılın.;Ayrılın.
+Speech/ENG/Common/TANKER/Messages/proceed to pre-contact.ogg;proceed to pre-contact;Ön temas noktasına geçin.;Ön temas noktasına geçin.
+Speech/ENG/Common/TANKER/Messages/return pre-contact.ogg;return pre-contact;Ön temasa dönün.;Ön temasa dönün.
+Speech/ENG/Common/TANKER/Messages/transfer complete.ogg;transfer complete;Aktarım tamamlandı.;Aktarım tamamlandı.
+Speech/ENG/Common/TANKER/Messages/you are taking fuel.ogg;you are taking fuel;Yakıt alıyorsunuz.;Yakıt alıyorsunuz.
+Speech/ENG/Common/TANKER/Mi-24.ogg;Mi-24;mi yirmi dört;mi yirmi dört
+Speech/ENG/Common/TANKER/Mi-8.ogg;Mi-8;mi sekiz;mi sekiz
+Speech/ENG/Common/TANKER/N.ogg;north;kuzey;kuzey
+Speech/ENG/Common/TANKER/NE.ogg;northeast;kuzeydoğu;kuzeydoğu
+Speech/ENG/Common/TANKER/NW.ogg;northwest;kuzeybatı;kuzeybatı
+Speech/ENG/Common/TANKER/Numbers/10-begin.ogg;10;on;on,
+Speech/ENG/Common/TANKER/Numbers/10-continue.ogg;10;on;on,
+Speech/ENG/Common/TANKER/Numbers/10-end.ogg;10;on;on.
+Speech/ENG/Common/TANKER/Numbers/100-begin.ogg;100;yüz;yüz,
+Speech/ENG/Common/TANKER/Numbers/100-continue.ogg;100;yüz;yüz,
+Speech/ENG/Common/TANKER/Numbers/100-end.ogg;100;yüz;yüz.
+Speech/ENG/Common/TANKER/Numbers/1000-begin.ogg;1000;bin;bin,
+Speech/ENG/Common/TANKER/Numbers/1000-continue.ogg;1000;bin;bin,
+Speech/ENG/Common/TANKER/Numbers/1000-end.ogg;1000;bin;bin.
+Speech/ENG/Common/TANKER/Numbers/1000s-begin.ogg;thousand;bin;bin,
+Speech/ENG/Common/TANKER/Numbers/1000s-continue.ogg;thousand;bin;bin,
+Speech/ENG/Common/TANKER/Numbers/1000s-end.ogg;thousand;bin;bin.
+Speech/ENG/Common/TANKER/Numbers/11-begin.ogg;11;on bir;on bir,
+Speech/ENG/Common/TANKER/Numbers/11-continue.ogg;11;on bir;on bir,
+Speech/ENG/Common/TANKER/Numbers/11-end.ogg;11;on bir;on bir.
+Speech/ENG/Common/TANKER/Numbers/12-begin.ogg;12;on iki;on iki,
+Speech/ENG/Common/TANKER/Numbers/12-continue.ogg;12;on iki;on iki,
+Speech/ENG/Common/TANKER/Numbers/12-end.ogg;12;on iki;on iki.
+Speech/ENG/Common/TANKER/Numbers/13-begin.ogg;13;on üç;on üç,
+Speech/ENG/Common/TANKER/Numbers/13-continue.ogg;13;on üç;on üç,
+Speech/ENG/Common/TANKER/Numbers/13-end.ogg;13;on üç;on üç.
+Speech/ENG/Common/TANKER/Numbers/14-begin.ogg;14;on dört;on dört,
+Speech/ENG/Common/TANKER/Numbers/14-continue.ogg;14;on dört;on dört,
+Speech/ENG/Common/TANKER/Numbers/14-end.ogg;14;on dört;on dört.
+Speech/ENG/Common/TANKER/Numbers/15-begin.ogg;15;on beş;on beş,
+Speech/ENG/Common/TANKER/Numbers/15-continue.ogg;15;on beş;on beş,
+Speech/ENG/Common/TANKER/Numbers/15-end.ogg;15;on beş;on beş.
+Speech/ENG/Common/TANKER/Numbers/16-begin.ogg;16;on altı;on altı,
+Speech/ENG/Common/TANKER/Numbers/16-continue.ogg;16;on altı;on altı,
+Speech/ENG/Common/TANKER/Numbers/16-end.ogg;16;on altı;on altı.
+Speech/ENG/Common/TANKER/Numbers/17-begin.ogg;17;on yedi;on yedi,
+Speech/ENG/Common/TANKER/Numbers/17-continue.ogg;17;on yedi;on yedi,
+Speech/ENG/Common/TANKER/Numbers/17-end.ogg;17;on yedi;on yedi.
+Speech/ENG/Common/TANKER/Numbers/18-begin.ogg;18;on sekiz;on sekiz,
+Speech/ENG/Common/TANKER/Numbers/18-continue.ogg;18;on sekiz;on sekiz,
+Speech/ENG/Common/TANKER/Numbers/18-end.ogg;18;on sekiz;on sekiz.
+Speech/ENG/Common/TANKER/Numbers/19-begin.ogg;19;on dokuz;on dokuz,
+Speech/ENG/Common/TANKER/Numbers/19-continue.ogg;19;on dokuz;on dokuz,
+Speech/ENG/Common/TANKER/Numbers/19-end.ogg;19;on dokuz;on dokuz.
+Speech/ENG/Common/TANKER/Numbers/20-begin.ogg;20;yirmi;yirmi,
+Speech/ENG/Common/TANKER/Numbers/20-continue.ogg;20;yirmi;yirmi,
+Speech/ENG/Common/TANKER/Numbers/20-end.ogg;20;yirmi;yirmi.
+Speech/ENG/Common/TANKER/Numbers/200-begin.ogg;200;iki yüz;iki yüz,
+Speech/ENG/Common/TANKER/Numbers/200-continue.ogg;200;iki yüz;iki yüz,
+Speech/ENG/Common/TANKER/Numbers/200-end.ogg;200;iki yüz;iki yüz.
+Speech/ENG/Common/TANKER/Numbers/2000-begin.ogg;2000;iki bin;iki bin,
+Speech/ENG/Common/TANKER/Numbers/2000-continue.ogg;2000;iki bin;iki bin,
+Speech/ENG/Common/TANKER/Numbers/2000-end.ogg;2000;iki bin;iki bin.
+Speech/ENG/Common/TANKER/Numbers/30-begin.ogg;30;otuz;otuz,
+Speech/ENG/Common/TANKER/Numbers/30-continue.ogg;30;otuz;otuz,
+Speech/ENG/Common/TANKER/Numbers/30-end.ogg;30;otuz;otuz.
+Speech/ENG/Common/TANKER/Numbers/300-begin.ogg;300;üç yüz;üç yüz,
+Speech/ENG/Common/TANKER/Numbers/300-continue.ogg;300;üç yüz;üç yüz,
+Speech/ENG/Common/TANKER/Numbers/300-end.ogg;300;üç yüz;üç yüz.
+Speech/ENG/Common/TANKER/Numbers/3000-begin.ogg;3000;üç bin;üç bin,
+Speech/ENG/Common/TANKER/Numbers/3000-continue.ogg;3000;üç bin;üç bin,
+Speech/ENG/Common/TANKER/Numbers/3000-end.ogg;3000;üç bin;üç bin.
+Speech/ENG/Common/TANKER/Numbers/40-begin.ogg;40;kırk;kırk,
+Speech/ENG/Common/TANKER/Numbers/40-continue.ogg;40;kırk;kırk,
+Speech/ENG/Common/TANKER/Numbers/40-end.ogg;40;kırk;kırk.
+Speech/ENG/Common/TANKER/Numbers/400-begin.ogg;400;dört yüz;dört yüz,
+Speech/ENG/Common/TANKER/Numbers/400-continue.ogg;400;dört yüz;dört yüz,
+Speech/ENG/Common/TANKER/Numbers/400-end.ogg;400;dört yüz;dört yüz.
+Speech/ENG/Common/TANKER/Numbers/4000-begin.ogg;4000;dört bin;dört bin,
+Speech/ENG/Common/TANKER/Numbers/4000-continue.ogg;4000;dört bin;dört bin,
+Speech/ENG/Common/TANKER/Numbers/4000-end.ogg;4000;dört bin;dört bin.
+Speech/ENG/Common/TANKER/Numbers/50-begin.ogg;50;elli;elli,
+Speech/ENG/Common/TANKER/Numbers/50-continue.ogg;50;elli;elli,
+Speech/ENG/Common/TANKER/Numbers/50-end.ogg;50;elli;elli.
+Speech/ENG/Common/TANKER/Numbers/500-begin.ogg;500;beş yüz;beş yüz,
+Speech/ENG/Common/TANKER/Numbers/500-continue.ogg;500;beş yüz;beş yüz,
+Speech/ENG/Common/TANKER/Numbers/500-end.ogg;500;beş yüz;beş yüz.
+Speech/ENG/Common/TANKER/Numbers/5000-begin.ogg;5000;beş bin;beş bin,
+Speech/ENG/Common/TANKER/Numbers/5000-continue.ogg;5000;beş bin;beş bin,
+Speech/ENG/Common/TANKER/Numbers/5000-end.ogg;5000;beş bin;beş bin.
+Speech/ENG/Common/TANKER/Numbers/60-begin.ogg;60;altmış;altmış,
+Speech/ENG/Common/TANKER/Numbers/60-continue.ogg;60;altmış;altmış,
+Speech/ENG/Common/TANKER/Numbers/60-end.ogg;60;altmış;altmış.
+Speech/ENG/Common/TANKER/Numbers/600-begin.ogg;600;altı yüz;altı yüz,
+Speech/ENG/Common/TANKER/Numbers/600-continue.ogg;600;altı yüz;altı yüz,
+Speech/ENG/Common/TANKER/Numbers/600-end.ogg;600;altı yüz;altı yüz.
+Speech/ENG/Common/TANKER/Numbers/6000-begin.ogg;6000;altı bin;altı bin,
+Speech/ENG/Common/TANKER/Numbers/6000-continue.ogg;6000;altı bin;altı bin,
+Speech/ENG/Common/TANKER/Numbers/6000-end.ogg;6000;altı bin;altı bin.
+Speech/ENG/Common/TANKER/Numbers/70-begin.ogg;70;yetmiş;yetmiş,
+Speech/ENG/Common/TANKER/Numbers/70-continue.ogg;70;yetmiş;yetmiş,
+Speech/ENG/Common/TANKER/Numbers/70-end.ogg;70;yetmiş;yetmiş.
+Speech/ENG/Common/TANKER/Numbers/700-begin.ogg;700;yedi yüz;yedi yüz,
+Speech/ENG/Common/TANKER/Numbers/700-continue.ogg;700;yedi yüz;yedi yüz,
+Speech/ENG/Common/TANKER/Numbers/700-end.ogg;700;yedi yüz;yedi yüz.
+Speech/ENG/Common/TANKER/Numbers/7000-begin.ogg;7000;yedi bin;yedi bin,
+Speech/ENG/Common/TANKER/Numbers/7000-continue.ogg;7000;yedi bin;yedi bin,
+Speech/ENG/Common/TANKER/Numbers/7000-end.ogg;7000;yedi bin;yedi bin.
+Speech/ENG/Common/TANKER/Numbers/80-begin.ogg;80;seksen;seksen,
+Speech/ENG/Common/TANKER/Numbers/80-continue.ogg;80;seksen;seksen,
+Speech/ENG/Common/TANKER/Numbers/80-end.ogg;80;seksen;seksen.
+Speech/ENG/Common/TANKER/Numbers/800-begin.ogg;800;sekiz yüz;sekiz yüz,
+Speech/ENG/Common/TANKER/Numbers/800-continue.ogg;800;sekiz yüz;sekiz yüz,
+Speech/ENG/Common/TANKER/Numbers/800-end.ogg;800;sekiz yüz;sekiz yüz.
+Speech/ENG/Common/TANKER/Numbers/8000-begin.ogg;8000;sekiz bin;sekiz bin,
+Speech/ENG/Common/TANKER/Numbers/8000-continue.ogg;8000;sekiz bin;sekiz bin,
+Speech/ENG/Common/TANKER/Numbers/8000-end.ogg;8000;sekiz bin;sekiz bin.
+Speech/ENG/Common/TANKER/Numbers/90-begin.ogg;90;doksan;doksan,
+Speech/ENG/Common/TANKER/Numbers/90-continue.ogg;90;doksan;doksan,
+Speech/ENG/Common/TANKER/Numbers/90-end.ogg;90;doksan;doksan.
+Speech/ENG/Common/TANKER/Numbers/900-begin.ogg;900;dokuz yüz;dokuz yüz,
+Speech/ENG/Common/TANKER/Numbers/900-continue.ogg;900;dokuz yüz;dokuz yüz,
+Speech/ENG/Common/TANKER/Numbers/900-end.ogg;900;dokuz yüz;dokuz yüz.
+Speech/ENG/Common/TANKER/Numbers/9000-begin.ogg;9000;dokuz bin;dokuz bin,
+Speech/ENG/Common/TANKER/Numbers/9000-continue.ogg;9000;dokuz bin;dokuz bin,
+Speech/ENG/Common/TANKER/Numbers/9000-end.ogg;9000;dokuz bin;dokuz bin.
+Speech/ENG/Common/TANKER/R.ogg;L;sağ;sağ
+Speech/ENG/Common/TANKER/S.ogg;south;güney;güney
+Speech/ENG/Common/TANKER/SE.ogg;southeast;güneydoğu;güneydoğu
+Speech/ENG/Common/TANKER/SW.ogg;southwest;güneybatı;güneybatı
+Speech/ENG/Common/TANKER/W.ogg;west;batı;batı
+Speech/ENG/Common/TANKER/Weapon/AGM-12A.ogg;AGM-12A;Bulpap a;Bulpap a
+Speech/ENG/Common/TANKER/Weapon/AGM-12B.ogg;AGM-12B;Bulpap be;Bulpap be
+Speech/ENG/Common/TANKER/Weapon/AGM-12C.ogg;AGM-12C;Bulpap se;Bulpap se
+Speech/ENG/Common/TANKER/Weapon/AGM-154A.ogg;AGM-154A;Ceysov a;Ceysov a
+Speech/ENG/Common/TANKER/Weapon/AGM-45A.ogg;AGM-45A;Şrayk a;Şrayk a
+Speech/ENG/Common/TANKER/Weapon/AGM-62.ogg;AGM-62;Volay;Volay
+Speech/ENG/Common/TANKER/Weapon/AGM-65A.ogg;AGM-65A;Maverik a;Maverik a
+Speech/ENG/Common/TANKER/Weapon/AGM-65B.ogg;AGM-65B;Maverik be;Maverik be
+Speech/ENG/Common/TANKER/Weapon/AGM-65F.ogg;AGM-65F;Maverik fe;Maverik fe
+Speech/ENG/Common/TANKER/Weapon/AGM-65H.ogg;AGM-65H;Maverik ha;Maverik ha
+Speech/ENG/Common/TANKER/Weapon/AGM-65L.ogg;AGM-65L;Maverik le;Maverik le
+Speech/ENG/Common/TANKER/Weapon/AGM-84D.ogg;AGM-84D;Harpun;Harpun
+Speech/ENG/Common/TANKER/Weapon/AGM-84H.ogg;AGM-84H;Slem-ER;Slem-ER
+Speech/ENG/Common/TANKER/Weapon/ARF8M3 API.ogg;ARF/8M3 API;a re fe sekiz em üç a pe ı;a re fe sekiz em üç a pe ı
+Speech/ENG/Common/TANKER/Weapon/ARF8M3 HEI.ogg;ARF/8M3 HEI;a re fe sekiz em üç ha e ı;a re fe sekiz em üç ha e ı
+Speech/ENG/Common/TANKER/Weapon/ARF8M3 TP-SM.ogg;ARF/8M3 TP-SM;a re fe sekiz em üç te pe se me;a re fe sekiz em üç te pe se me
+Speech/ENG/Common/TANKER/Weapon/BAP-100.ogg;BAP-100;bap yüz;bap yüz
+Speech/ENG/Common/TANKER/Weapon/BAT-120.ogg;BAT-120;bat yüz yirmi;bat yüz yirmi
+Speech/ENG/Common/TANKER/Weapon/BDU-33.ogg;BDU-33;be de u otuz üç;be de u otuz üç
+Speech/ENG/Common/TANKER/Weapon/BDU-45.ogg;BDU-45;be de u kırk beş;be de u kırk beş
+Speech/ENG/Common/TANKER/Weapon/BDU-45B.ogg;BDU-45B;be de u kırk beş be;be de u kırk beş be
+Speech/ENG/Common/TANKER/Weapon/BDU-45LGB.ogg;BDU-45LGB;be de u kırk beş le ge be;be de u kırk beş le ge be
+Speech/ENG/Common/TANKER/Weapon/BDU-50HD.ogg;BDU-50HD;be de u elli ha de;be de u elli ha de
+Speech/ENG/Common/TANKER/Weapon/BDU-50LD.ogg;BDU-50LD;be de u elli le de;be de u elli le de
+Speech/ENG/Common/TANKER/Weapon/BDU-50LGB.ogg;BDU-50LGB;be de u elli le ge be;be de u elli le ge be
+Speech/ENG/Common/TANKER/Weapon/BIN-200.ogg;BIN-200;be ı ne iki yüz;be ı ne iki yüz
+Speech/ENG/Common/TANKER/Weapon/BL-755.ogg;BL-755;be le yedi yüz elli beş;be le yedi yüz elli beş
+Speech/ENG/Common/TANKER/Weapon/BLG-66.ogg;BLG-66;be le ge altmış altı;be le ge altmış altı
+Speech/ENG/Common/TANKER/Weapon/BR-250.ogg;BR-250;be re iki yüz elli;be re iki yüz elli
+Speech/ENG/Common/TANKER/Weapon/BR-500.ogg;BR-500;be re beş yüz;be re beş yüz
+Speech/ENG/Common/TANKER/Weapon/BRM.ogg;BRM-1;be re me;be re me
+Speech/ENG/Common/TANKER/Weapon/C-701IR.ogg;C-701IR;se yedi yüz bir ı re;se yedi yüz bir ı re
+Speech/ENG/Common/TANKER/Weapon/C-701TV.ogg;C-701TV;se yedi yüz bir te ve;se yedi yüz bir te ve
+Speech/ENG/Common/TANKER/Weapon/C-802AK.ogg;C-802AK;se sekiz yüz iki a ke;se sekiz yüz iki a ke
+Speech/ENG/Common/TANKER/Weapon/CBU-105.ogg;CBU-105;se be u yüz beş;se be u yüz beş
+Speech/ENG/Common/TANKER/Weapon/CBU-99.ogg;CBU-99;se be u doksan dokuz;se be u doksan dokuz
+Speech/ENG/Common/TANKER/Weapon/CM-802AKG.ogg;CM-802AKG;se me sekiz yüz iki a ke ge;se me sekiz yüz iki a ke ge
+Speech/ENG/Common/TANKER/Weapon/FAB-100.ogg;FAB-100;fab yüz;fab yüz
+Speech/ENG/Common/TANKER/Weapon/FAB-250.ogg;FAB-250;fab iki yüz elli;fab iki yüz elli
+Speech/ENG/Common/TANKER/Weapon/FAB-50.ogg;FAB-50;fab elli;fab elli
+Speech/ENG/Common/TANKER/Weapon/GB-6-HE.ogg;GB-6-HE;ge be altı ha e;ge be altı ha e
+Speech/ENG/Common/TANKER/Weapon/GB-6-SFW.ogg;GB-6-SFW;ge be altı se fe dabılyu;ge be altı se fe dabılyu
+Speech/ENG/Common/TANKER/Weapon/GB-6.ogg;GB-6;ge be altı;ge be altı
+Speech/ENG/Common/TANKER/Weapon/GBU-31.ogg;GBU-31;ge be u otuz bir;ge be u otuz bir
+Speech/ENG/Common/TANKER/Weapon/GBU-32.ogg;GBU-32;ge be u otuz iki;ge be u otuz iki
+Speech/ENG/Common/TANKER/Weapon/GBU-54.ogg;GBU-54;ge be u elli dört;ge be u elli dört
+Speech/ENG/Common/TANKER/Weapon/HOT-3.ogg;HOT-3;ha o te üç;ha o te üç
+Speech/ENG/Common/TANKER/Weapon/LD-10.ogg;LD-10;le de on;le de on
+Speech/ENG/Common/TANKER/Weapon/LS-6-100.ogg;LS-6-100;le se altı, yüz;le se altı, yüz
+Speech/ENG/Common/TANKER/Weapon/LS-6-250.ogg;LS-6-250;le se altı, iki yüz elli;le se altı, iki yüz elli
+Speech/ENG/Common/TANKER/Weapon/LS-6-500.ogg;LS-6-500;le se altı, beş yüz;le se altı, beş yüz
+Speech/ENG/Common/TANKER/Weapon/M-151.ogg;M-151;em yüz elli bir;em yüz elli bir
+Speech/ENG/Common/TANKER/Weapon/M-156.ogg;M-156;em yüz elli altı;em yüz elli altı
+Speech/ENG/Common/TANKER/Weapon/M-229.ogg;M-229;em iki yüz yirmi dokuz;em iki yüz yirmi dokuz
+Speech/ENG/Common/TANKER/Weapon/M-257.ogg;M-257;em iki yüz elli yedi;em iki yüz elli yedi
+Speech/ENG/Common/TANKER/Weapon/M-259.ogg;M-259;em iki yüz elli dokuz;em iki yüz elli dokuz
+Speech/ENG/Common/TANKER/Weapon/M-274.ogg;M-274;em iki yüz yetmiş dört;em iki yüz yetmiş dört
+Speech/ENG/Common/TANKER/Weapon/M-278.ogg;M-278;em iki yüz yetmiş sekiz;em iki yüz yetmiş sekiz
+Speech/ENG/Common/TANKER/Weapon/M-282.ogg;M-282;em iki yüz seksen iki;em iki yüz seksen iki
+Speech/ENG/Common/TANKER/Weapon/MK-1.ogg;MK-1;mark bir;mark bir
+Speech/ENG/Common/TANKER/Weapon/MK-5.ogg;MK-5;mark beş;mark beş
+Speech/ENG/Common/TANKER/Weapon/MK-61.ogg;MK-61;mark altmış bir;mark altmış bir
+Speech/ENG/Common/TANKER/Weapon/Mk-82Y.ogg;Mk-82Y;mark seksen iki ye;mark seksen iki ye
+Speech/ENG/Common/TANKER/Weapon/Mk-83 Air.ogg;Mk-83 Air;Mark seksen üç Eyr;Mark seksen üç Eyr
+Speech/ENG/Common/TANKER/Weapon/Mk-84.ogg;Mk-84;mark seksen dört;mark seksen dört
+Speech/ENG/Common/TANKER/Weapon/SAMP-125.ogg;SAMP-125;samp yüz yirmi beş;samp yüz yirmi beş
+Speech/ENG/Common/TANKER/Weapon/SAMP-250-HD.ogg;SAMP-250-HD;samp iki yüz elli ha de;samp iki yüz elli ha de
+Speech/ENG/Common/TANKER/Weapon/SAMP-250-LD.ogg;SAMP-250-LD;samp iki yüz elli le de;samp iki yüz elli le de
+Speech/ENG/Common/TANKER/Weapon/SAMP-400-HD.ogg;SAMP-400-HD;samp dört yüz ha de;samp dört yüz ha de
+Speech/ENG/Common/TANKER/Weapon/SAMP-400-LD.ogg;SAMP-400-LD;samp dört yüz le de;samp dört yüz le de
+Speech/ENG/Common/TANKER/Weapon/Type-200.ogg;TYPE-200;Tayp iki yüz;Tayp iki yüz
+Speech/ENG/Common/TANKER/Weapon/UG.ogg;UG 90MM;u ge;u ge
+Speech/ENG/Common/TANKER/Weapon/WTU-1B.ogg;WTU-1B;dabılyu te u bir be;dabılyu te u bir be
+Speech/ENG/Common/TANKER/Weapon/with guided bombs.ogg;with guided bombs;güdümlü bombalarla;güdümlü bombalarla
+Speech/ENG/Common/TANKER/Weapon/with guns.ogg;with guns;topla;topla
+Speech/ENG/Common/TANKER/Weapon/with markers.ogg;with markers;işaretleyicilerle;işaretleyicilerle
+Speech/ENG/Common/TANKER/Weapon/with missiles.ogg;with missiles;füzelerle;füzelerle
+Speech/ENG/Common/TANKER/Weapon/with rockets.ogg;with rockets;roketlerle;roketlerle
+Speech/ENG/Common/TANKER/Weapon/with unguided bombs.ogg;with unguided bombs;güdümsüz bombalarla;güdümsüz bombalarla
+Speech/ENG/Common/TANKER/at bulls.ogg;at bulls;bulls'a göre;bulls'a göre
+Speech/ENG/Common/TANKER/at bullseye.ogg;at bullseye;bulsay'e göre;bulsay'e göre
+Speech/ENG/Common/TANKER/at my SPI.ogg;at my SPI;işaret noktamda;işaret noktamda
+Speech/ENG/Common/TANKER/at.ogg;at wind;derece,;derece,
+Speech/ENG/Common/TANKER/for.ogg;for;mesafe;mesafe
+Speech/ENG/Common/TANKER/from the E.ogg;from the east;doğudan;doğudan
+Speech/ENG/Common/TANKER/from the N.ogg;from the north;kuzeyden;kuzeyden
+Speech/ENG/Common/TANKER/from the NE.ogg;from the northeast;kuzeydoğudan;kuzeydoğudan
+Speech/ENG/Common/TANKER/from the NW.ogg;from the northwest;kuzeybatıdan;kuzeybatıdan
+Speech/ENG/Common/TANKER/from the S.ogg;from the south;güneyden;güneyden
+Speech/ENG/Common/TANKER/from the SE.ogg;from the southeast;güneydoğudan;güneydoğudan
+Speech/ENG/Common/TANKER/from the SW.ogg;from the southwest;güneybatıdan;güneybatıdan
+Speech/ENG/Common/TANKER/from the W.ogg;from the west;batıdan;batıdan
+Speech/ENG/Common/TANKER/meters per second.ogg;meters per second;metre saniye;metre saniye
+Speech/ENG/Common/TANKER/runway.ogg;runway;pist;pist
+Speech/ENG/Common/TANKER/wind.ogg;wind;rüzgâr;rüzgâr

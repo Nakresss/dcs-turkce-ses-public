@@ -1,0 +1,98 @@
+{
+ "_aciklama": "Rol -> ses. tip: rvc (benim.pth) | edge (Microsoft edge-tts) | xtts (XTTS-v2 hazır konuşmacı). Ton/pitch değişikliği yok. Betty dışında hepsine telsiz filtresi uygulanır.",
+ "PLAYER": {
+  "tip": "rvc",
+  "model": "benim.pth",
+  "telsiz": true
+ },
+ "ATC": {
+  "tip": "edge",
+  "ses": "tr-TR-AhmetNeural",
+  "telsiz": true
+ },
+ "AWACS": {
+  "tip": "edge",
+  "ses": "tr-TR-EmelNeural",
+  "telsiz": true
+ },
+ "BETTY": {
+  "tip": "xtts",
+  "konusmaci": "Suad Qasim",
+  "cinsiyet": "K",
+  "aciklama": "F-16C sesli uyarı (Betty)",
+  "telsiz": false,
+  "yedek_edge": "tr-TR-EmelNeural"
+ },
+ "TANKER": {
+  "tip": "xtts",
+  "konusmaci": "Damien Black",
+  "cinsiyet": "E",
+  "aciklama": "Tanker",
+  "telsiz": true,
+  "yedek_edge": "tr-TR-AhmetNeural"
+ },
+ "JTAC": {
+  "tip": "xtts",
+  "konusmaci": "Eugenio Mataracı",
+  "cinsiyet": "E",
+  "aciklama": "JTAC",
+  "telsiz": true,
+  "yedek_edge": "tr-TR-AhmetNeural"
+ },
+ "W2": {
+  "tip": "xtts",
+  "konusmaci": "Daisy Studious",
+  "cinsiyet": "K",
+  "aciklama": "Kanat adamı 2",
+  "telsiz": true,
+  "yedek_edge": "tr-TR-EmelNeural"
+ },
+ "A2": {
+  "tip": "xtts",
+  "konusmaci": "Henriette Usha",
+  "cinsiyet": "K",
+  "aciklama": "Uçuş üyesi 2 (Allied Flight USA/2)",
+  "telsiz": true,
+  "yedek_edge": "tr-TR-EmelNeural"
+ },
+ "W1": {
+  "tip": "xtts",
+  "konusmaci": "Kumar Dahl",
+  "cinsiyet": "E",
+  "aciklama": "Kanat adamı 1",
+  "telsiz": true,
+  "yedek_edge": "tr-TR-AhmetNeural"
+ },
+ "W3": {
+  "tip": "xtts",
+  "konusmaci": "Luis Moray",
+  "cinsiyet": "E",
+  "aciklama": "Kanat adamı 3",
+  "telsiz": true,
+  "yedek_edge": "tr-TR-AhmetNeural"
+ },
+ "A1": {
+  "tip": "xtts",
+  "konusmaci": "Ferran Simen",
+  "cinsiyet": "E",
+  "aciklama": "Uçuş üyesi 1 (Allied Flight USA/1)",
+  "telsiz": true,
+  "yedek_edge": "tr-TR-AhmetNeural"
+ },
+ "A3": {
+  "tip": "xtts",
+  "konusmaci": "Zacharie Aimilios",
+  "cinsiyet": "E",
+  "aciklama": "Uçuş üyesi 3 (Allied Flight USA/3)",
+  "telsiz": true,
+  "yedek_edge": "tr-TR-AhmetNeural"
+ },
+ "GROUND": {
+  "tip": "xtts",
+  "konusmaci": "Torcull Diarmuid",
+  "cinsiyet": "E",
+  "aciklama": "Yer ekibi",
+  "telsiz": true,
+  "yedek_edge": "tr-TR-AhmetNeural"
+ }
+}

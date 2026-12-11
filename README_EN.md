@@ -1,5 +1,9 @@
 # Turkish Voice Mod v1.0 (DCS World)
 
+## ⬇️ Download: [TurkceSesModu_v1.0.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest)
+
+Latest release: **https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest** → `TurkceSesModu_v1.0.zip`
+
 This mod replaces DCS World radio communications with Turkish. It covers the tower (ATC), the player's radio calls, wingman and flight members, AWACS, tanker, JTAC, ground crew and the F-16C voice warnings (Betty). An optional tool also translates the in-game radio menu (F1–F10) and the radio subtitles into Turkish.
 
 > **This mod and its voices are free; they may not be used commercially, sold, or tied to donations or advertising revenue.**
@@ -29,8 +33,6 @@ This mod replaces DCS World radio communications with Turkish. It covers the tow
 
 **Source code:** https://github.com/Nakresss/dcs-turkce-ses-public
 
-**TurkceMenuYamasi.exe VirusTotal scan:** <!-- VIRUSTOTAL_BAGLANTISI --> (link to be added)
-
 ## Contents
 
 | Folder | Contents |
@@ -52,6 +54,8 @@ This mod replaces DCS World radio communications with Turkish. It covers the tow
 Each mod works on its own, so you can install only the ones you want.
 
 ## Installation
+
+**⬇️ Download:** [TurkceSesModu_v1.0.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest)
 
 ### 1. Voices (game files are not touched)
 
@@ -102,6 +106,33 @@ Every run is logged to `C:\ProgramData\TurkceMenuYamasi\otomatik.log`.
 - Open the tool and press **Otomatik yama: Kapat** (Auto patch: Off). The task and the program copy are deleted.
 - **Geri al** (Restore) also deletes the task.
 - Manually: Task Scheduler → `TurkceMenuYamasi_Otomatik` → Delete.
+
+## Antivirus warning
+
+`TurkceMenuYamasi.exe` is packaged with PyInstaller, asks for administrator rights and modifies game files, so some AI-based antivirus engines may raise a false alarm.
+
+- The source code is open: [`menu_yamasi/yamala.py`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/menu_yamasi/yamala.py).
+- You can build the exe yourself from source ([`menu_yamasi/README.md`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/menu_yamasi/README.md)) or run it with Python instead: `python yamala.py`.
+- SHA-256 of the exe in this release:
+  `40593c0ef38540a9a9c2980444ec9db53ca48d982316d814412afe975bd6d350`
+
+To check on Windows: `Get-FileHash .\TurkceMenuYamasi.exe -Algorithm SHA256`
+
+## Voice samples
+
+| Role | Line | Listen |
+|---|---|---|
+| Betty (F-16C warning) | Burnu kaldır! Burnu kaldır! | [betty_burnu_kaldir.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/betty_burnu_kaldir.ogg) |
+| Tower | İnişe izinlisiniz. | [kule_inise_izinlisiniz.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/kule_inise_izinlisiniz.ogg) |
+| AWACS | Durum raporu. | [awacs_durum_raporu.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/awacs_durum_raporu.ogg) |
+| Wingman 1 (male) | Hedefe saldırıyorum. | [kanat_adami_erkek.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/kanat_adami_erkek.ogg) |
+| Wingman 2 (female) | Üsse dön. | [kanat_adami_kadin.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/kanat_adami_kadin.ogg) |
+| Tanker | Temasa izin verildi. | [tanker_temasa_izin.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/tanker_temasa_izin.ogg) |
+| JTAC | Atışa serbest. | [jtac_atisa_serbest.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/jtac_atisa_serbest.ogg) |
+| Urgent call (wingman 1) | Füze atışı! | [acil_fuze_atisi.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/acil_fuze_atisi.ogg) |
+| Player pilot (RVC) | Kalkış izni istiyorum. | [oyuncu_kalkis_izni.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/oyuncu_kalkis_izni.ogg) |
+
+<!-- Screenshot: the Turkish radio menu will be added here. -->
 
 ## Uninstall
 
@@ -192,6 +223,8 @@ For example, a flight named "Enfield" in the editor is called "Yıldırım" on t
 | Ateşböceği | Firefly | JTAC |
 | Avcı | Mantis | JTAC |
 | Porsuk | Badger | JTAC |
+
+The same table is in the source repository as [`satirlar/cagri_adlari.csv`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/satirlar/cagri_adlari.csv).
 
 ## Known limitations
 

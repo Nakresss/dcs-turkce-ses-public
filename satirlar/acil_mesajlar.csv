@@ -1,0 +1,85 @@
+﻿dcs_yolu;ses;ingilizce;okunus_normal;okunus_acil;neden
+Speech/ENG/Common/Allied Flight/USA/1/Messages/break turn.ogg;A1;break turn!;Kır.;Kır!;kaçış dönüşü
+Speech/ENG/Common/Allied Flight/USA/1/Messages/defending.ogg;A1;defending;Savunmadayım.;Savunmadayım!;savunmadayım
+Speech/ENG/Common/Allied Flight/USA/1/Messages/engaging bandit.ogg;A1;engaging bandit;Düşmanla çatışıyorum.;Düşmanla çatışıyorum!;çatışma
+Speech/ENG/Common/Allied Flight/USA/1/Messages/member down.ogg;A1;mayday, mayday, mayday, member down!;İmdat, imdat, imdat. Kol üyesi düştü.;İmdat, imdat, imdat! Kol üyesi düştü!;imdat / kol üyesi düştü
+Speech/ENG/Common/Allied Flight/USA/1/Messages/tally bandit.ogg;A1;tally bandit;Düşman gözümde.;Düşman gözümde!;temas
+Speech/ENG/Common/Allied Flight/USA/1/Request CSAR.ogg;A1;Request CSAR;Arama kurtarma istiyorum.;Arama kurtarma istiyorum!;arama kurtarma
+Speech/ENG/Common/Allied Flight/USA/2/Messages/break turn.ogg;A2;break turn!;Kır.;Kır!;kaçış dönüşü
+Speech/ENG/Common/Allied Flight/USA/2/Messages/defending.ogg;A2;defending;Savunmadayım.;Savunmadayım!;savunmadayım
+Speech/ENG/Common/Allied Flight/USA/2/Messages/engaging bandit.ogg;A2;engaging bandit;Düşmanla çatışıyorum.;Düşmanla çatışıyorum!;çatışma
+Speech/ENG/Common/Allied Flight/USA/2/Messages/member down.ogg;A2;mayday, mayday, mayday, member down!;İmdat, imdat, imdat. Kol üyesi düştü.;İmdat, imdat, imdat! Kol üyesi düştü!;imdat / kol üyesi düştü
+Speech/ENG/Common/Allied Flight/USA/2/Messages/tally bandit.ogg;A2;tally bandit;Düşman gözümde.;Düşman gözümde!;temas
+Speech/ENG/Common/Allied Flight/USA/2/Request CSAR.ogg;A2;Request CSAR;Arama kurtarma istiyorum.;Arama kurtarma istiyorum!;arama kurtarma
+Speech/ENG/Common/Allied Flight/USA/3/Messages/break turn.ogg;A3;break turn!;Kır.;Kır!;kaçış dönüşü
+Speech/ENG/Common/Allied Flight/USA/3/Messages/defending.ogg;A3;defending;Savunmadayım.;Savunmadayım!;savunmadayım
+Speech/ENG/Common/Allied Flight/USA/3/Messages/engaging bandit.ogg;A3;engaging bandit;Düşmanla çatışıyorum.;Düşmanla çatışıyorum!;çatışma
+Speech/ENG/Common/Allied Flight/USA/3/Messages/member down.ogg;A3;mayday, mayday, mayday, member down!;İmdat, imdat, imdat. Kol üyesi düştü.;İmdat, imdat, imdat! Kol üyesi düştü!;imdat / kol üyesi düştü
+Speech/ENG/Common/Allied Flight/USA/3/Messages/tally bandit.ogg;A3;tally bandit;Düşman gözümde.;Düşman gözümde!;temas
+Speech/ENG/Common/Allied Flight/USA/3/Request CSAR.ogg;A3;Request CSAR;Arama kurtarma istiyorum.;Arama kurtarma istiyorum!;arama kurtarma
+Speech/ENG/Common/ATC/Messages/go around runway occupied.ogg;ATC;go around runway occupied;Pas geçin, pist dolu.;Pas geçin, pist dolu!;pas geç, pist dolu
+Speech/ENG/Common/AWACS/Messages/MERGED.ogg;AWACS;MERGED;Kesiştik.;Kesiştik!;kesişme
+Speech/ENG/Common/AWACS/Messages/pop-up group.ogg;AWACS;pop-up group;ani grup;ani grup;ani tehdit
+Speech/ENG/Common/Ground Crew/Messages/Hey What are you doing.ogg;GROUND;Hey! What are you doing!;Hey, ne yapıyorsun?;Hey, ne yapıyorsun!;yer ekibi tehlikede
+Speech/ENG/Common/JTAC/BLUE ON BLUE BLUE ON BLUE.ogg;JTAC;BLUE ON BLUE BLUE ON BLUE!;Dost ateşi, dost ateşi.;Dost ateşi, dost ateşi!;dost ateşi
+Speech/ENG/Common/JTAC/Messages/ABORT.ogg;JTAC;ABORT! ABORT! ABORT!;İptal, iptal, iptal.;İptal, iptal, iptal!;iptal
+Speech/ENG/Common/JTAC/Messages/SAM launch.ogg;JTAC;SAM launch;Sam atışı.;Sam atışı!;füze geliyor
+Speech/ENG/Common/JTAC/Messages/that is not your target.ogg;JTAC;that is not your target!;O sizin hedefiniz değil.;O sizin hedefiniz değil!;yanlış hedef
+Speech/ENG/Common/JTAC/You are attacking a wrong target.ogg;JTAC;You are attacking a wrong target!;Yanlış hedefe saldırıyorsunuz.;Yanlış hedefe saldırıyorsunuz!;yanlış hedef
+Speech/ENG/Common/JTAC/target is firing on our.ogg;JTAC;target is firing on our;hedef, dost birliğe ateş ediyor,;hedef, dost birliğe ateş ediyor,;ateş altındaki dost birlik
+Speech/ENG/Common/JTAC/troops in contact.ogg;JTAC;troops in contact;dost birlikler temasta;dost birlikler temasta;dost birlikler temasta
+Speech/ENG/Common/TANKER/Messages/breakaway.ogg;TANKER;breakaway, breakaway!;Ayrıl, ayrıl.;Ayrıl, ayrıl!;acil ayrılma
+Speech/ENG/Common/WINGMAN/1/Messages/I am hit.ogg;W1;I'm hit!;Vuruldum.;Vuruldum!;vuruldum
+Speech/ENG/Common/WINGMAN/1/Messages/MUD SPIKE.ogg;W1;MUD SPIKE;Yer radarı kilidi.;Yer radarı kilidi!;radar kilidi (tehdit)
+Speech/ENG/Common/WINGMAN/1/Messages/SAM launch.ogg;W1;SAM launch!;Sam atışı.;Sam atışı!;füze geliyor
+Speech/ENG/Common/WINGMAN/1/Messages/SPIKE.ogg;W1;SPIKE;Radar kilidi.;Radar kilidi!;radar kilidi (tehdit)
+Speech/ENG/Common/WINGMAN/1/Messages/bail out.ogg;W1;bail out!;Atla.;Atla!;atla
+Speech/ENG/Common/WINGMAN/1/Messages/bingo fuel.ogg;W1;bingo fuel;Dönüş yakıtı.;Dönüş yakıtı!;yakıt kritik
+Speech/ENG/Common/WINGMAN/1/Messages/bug out.ogg;W1;bug out;Çekiliyorum.;Çekiliyorum!;kaçıyorum
+Speech/ENG/Common/WINGMAN/1/Messages/check six.ogg;W1;check six!;Arkanı kontrol et.;Arkanı kontrol et!;arkada tehdit
+Speech/ENG/Common/WINGMAN/1/Messages/contact.ogg;W1;contact;Temas,;Temas,;temas
+Speech/ENG/Common/WINGMAN/1/Messages/ejecting.ogg;W1;ejecting!;Atlıyorum.;Atlıyorum!;atlıyorum
+Speech/ENG/Common/WINGMAN/1/Messages/engaged defensive.ogg;W1;engaged, defensive;Angaje, savunmadayım.;Angaje, savunmadayım!;savunmadayım
+Speech/ENG/Common/WINGMAN/1/Messages/engaging bandit.ogg;W1;engaging bandit;Düşmanla çatışıyorum.;Düşmanla çatışıyorum!;çatışma
+Speech/ENG/Common/WINGMAN/1/Messages/guns.ogg;W1;Guns! Guns! Guns!;Top, top, top.;Top, top, top!;top atışı
+Speech/ENG/Common/WINGMAN/1/Messages/missile launch.ogg;W1;missile launch!;Füze atışı.;Füze atışı!;füze geliyor
+Speech/ENG/Common/WINGMAN/1/Messages/splash my bandit.ogg;W1;splash my bandit!;Düşmanımı düşür.;Düşmanımı düşür!;yardım çağrısı
+Speech/ENG/Common/WINGMAN/1/Messages/tally bandit.ogg;W1;tally bandit;Düşman gözümde.;Düşman gözümde!;temas
+Speech/ENG/Common/WINGMAN/1/Messages/under attack and aborting recce.ogg;W1;under attack and aborting recce;Saldırı altındayım, keşfi bırakıyorum.;Saldırı altındayım, keşfi bırakıyorum!;ateş altındayım
+Speech/ENG/Common/WINGMAN/1/Request CSAR.ogg;W1;Request CSAR;Arama kurtarma istiyorum.;Arama kurtarma istiyorum!;arama kurtarma
+Speech/ENG/Common/WINGMAN/2/Messages/I am hit.ogg;W2;I'm hit!;Vuruldum.;Vuruldum!;vuruldum
+Speech/ENG/Common/WINGMAN/2/Messages/MUD SPIKE.ogg;W2;MUD SPIKE;Yer radarı kilidi.;Yer radarı kilidi!;radar kilidi (tehdit)
+Speech/ENG/Common/WINGMAN/2/Messages/SAM launch.ogg;W2;SAM launch!;Sam atışı.;Sam atışı!;füze geliyor
+Speech/ENG/Common/WINGMAN/2/Messages/SPIKE.ogg;W2;SPIKE;Radar kilidi.;Radar kilidi!;radar kilidi (tehdit)
+Speech/ENG/Common/WINGMAN/2/Messages/bail out.ogg;W2;bail out!;Atla.;Atla!;atla
+Speech/ENG/Common/WINGMAN/2/Messages/bingo fuel.ogg;W2;bingo fuel;Dönüş yakıtı.;Dönüş yakıtı!;yakıt kritik
+Speech/ENG/Common/WINGMAN/2/Messages/bug out.ogg;W2;bug out;Çekiliyorum.;Çekiliyorum!;kaçıyorum
+Speech/ENG/Common/WINGMAN/2/Messages/check six.ogg;W2;check six!;Arkanı kontrol et.;Arkanı kontrol et!;arkada tehdit
+Speech/ENG/Common/WINGMAN/2/Messages/contact.ogg;W2;contact;Temas,;Temas,;temas
+Speech/ENG/Common/WINGMAN/2/Messages/ejecting.ogg;W2;ejecting!;Atlıyorum.;Atlıyorum!;atlıyorum
+Speech/ENG/Common/WINGMAN/2/Messages/engaged defensive.ogg;W2;engaged, defensive;Angaje, savunmadayım.;Angaje, savunmadayım!;savunmadayım
+Speech/ENG/Common/WINGMAN/2/Messages/engaging bandit.ogg;W2;engaging bandit;Düşmanla çatışıyorum.;Düşmanla çatışıyorum!;çatışma
+Speech/ENG/Common/WINGMAN/2/Messages/guns.ogg;W2;Guns! Guns! Guns!;Top, top, top.;Top, top, top!;top atışı
+Speech/ENG/Common/WINGMAN/2/Messages/missile launch.ogg;W2;missile launch!;Füze atışı.;Füze atışı!;füze geliyor
+Speech/ENG/Common/WINGMAN/2/Messages/splash my bandit.ogg;W2;splash my bandit!;Düşmanımı düşür.;Düşmanımı düşür!;yardım çağrısı
+Speech/ENG/Common/WINGMAN/2/Messages/tally bandit.ogg;W2;tally bandit;Düşman gözümde.;Düşman gözümde!;temas
+Speech/ENG/Common/WINGMAN/2/Messages/under attack and aborting recce.ogg;W2;under attack and aborting recce;Saldırı altındayım, keşfi bırakıyorum.;Saldırı altındayım, keşfi bırakıyorum!;ateş altındayım
+Speech/ENG/Common/WINGMAN/2/Request CSAR.ogg;W2;Request CSAR;Arama kurtarma istiyorum.;Arama kurtarma istiyorum!;arama kurtarma
+Speech/ENG/Common/WINGMAN/3/Messages/I am hit.ogg;W3;I'm hit!;Vuruldum.;Vuruldum!;vuruldum
+Speech/ENG/Common/WINGMAN/3/Messages/MUD SPIKE.ogg;W3;MUD SPIKE;Yer radarı kilidi.;Yer radarı kilidi!;radar kilidi (tehdit)
+Speech/ENG/Common/WINGMAN/3/Messages/SAM launch.ogg;W3;SAM launch!;Sam atışı.;Sam atışı!;füze geliyor
+Speech/ENG/Common/WINGMAN/3/Messages/SPIKE.ogg;W3;SPIKE;Radar kilidi.;Radar kilidi!;radar kilidi (tehdit)
+Speech/ENG/Common/WINGMAN/3/Messages/bail out.ogg;W3;bail out!;Atla.;Atla!;atla
+Speech/ENG/Common/WINGMAN/3/Messages/bingo fuel.ogg;W3;bingo fuel;Dönüş yakıtı.;Dönüş yakıtı!;yakıt kritik
+Speech/ENG/Common/WINGMAN/3/Messages/bug out.ogg;W3;bug out;Çekiliyorum.;Çekiliyorum!;kaçıyorum
+Speech/ENG/Common/WINGMAN/3/Messages/check six.ogg;W3;check six!;Arkanı kontrol et.;Arkanı kontrol et!;arkada tehdit
+Speech/ENG/Common/WINGMAN/3/Messages/contact.ogg;W3;contact;Temas,;Temas,;temas
+Speech/ENG/Common/WINGMAN/3/Messages/ejecting.ogg;W3;ejecting!;Atlıyorum.;Atlıyorum!;atlıyorum
+Speech/ENG/Common/WINGMAN/3/Messages/engaged defensive.ogg;W3;engaged, defensive;Angaje, savunmadayım.;Angaje, savunmadayım!;savunmadayım
+Speech/ENG/Common/WINGMAN/3/Messages/engaging bandit.ogg;W3;engaging bandit;Düşmanla çatışıyorum.;Düşmanla çatışıyorum!;çatışma
+Speech/ENG/Common/WINGMAN/3/Messages/guns.ogg;W3;Guns! Guns! Guns!;Top, top, top.;Top, top, top!;top atışı
+Speech/ENG/Common/WINGMAN/3/Messages/missile launch.ogg;W3;missile launch!;Füze atışı.;Füze atışı!;füze geliyor
+Speech/ENG/Common/WINGMAN/3/Messages/splash my bandit.ogg;W3;splash my bandit!;Düşmanımı düşür.;Düşmanımı düşür!;yardım çağrısı
+Speech/ENG/Common/WINGMAN/3/Messages/tally bandit.ogg;W3;tally bandit;Düşman gözümde.;Düşman gözümde!;temas
+Speech/ENG/Common/WINGMAN/3/Messages/under attack and aborting recce.ogg;W3;under attack and aborting recce;Saldırı altındayım, keşfi bırakıyorum.;Saldırı altındayım, keşfi bırakıyorum!;ateş altındayım
+Speech/ENG/Common/WINGMAN/3/Request CSAR.ogg;W3;Request CSAR;Arama kurtarma istiyorum.;Arama kurtarma istiyorum!;arama kurtarma

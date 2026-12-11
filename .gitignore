@@ -1,12 +1,19 @@
 *.zip
 *.exe
-*.ogg
 *.wav
+*.mp3
 *.pth
 *.index
+*.pt
 *.mo
 *.miz
+*.log
 config.json
 __pycache__/
 build/
 dist/
+*.spec
+uretim/cikti/
+# Ses dosyaları depoya girmez; yalnızca README'deki örnekler istisnadır.
+*.ogg
+!docs/ornekler/*.ogg

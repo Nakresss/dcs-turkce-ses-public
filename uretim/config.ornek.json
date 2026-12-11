@@ -1,0 +1,8 @@
+{
+  "_aciklama": "Bu dosyayı config.json adıyla kopyalayın ve yolları kendi bilgisayarınıza göre doldurun. config.json depoya girmez.",
+  "model": "<RVC .pth model dosyasının tam yolu>",
+  "index": "<RVC .index dosyasının tam yolu (isteğe bağlı)>",
+  "ffmpeg_dir": "<ffmpeg.exe'nin bulunduğu klasör (ffmpeg PATH'teyse boş bırakın)>",
+  "dcs_kurulum": "C:/Program Files/Eagle Dynamics/DCS World",
+  "saved_games": "<Saved Games\\DCS klasörünün tam yolu>"
+}

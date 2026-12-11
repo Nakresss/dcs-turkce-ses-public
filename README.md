@@ -1,5 +1,9 @@
 # Türkçe Ses Modu v1.0 (DCS World)
 
+## ⬇️ İndir: [TurkceSesModu_v1.0.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest)
+
+En güncel sürüm: **https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest** → `TurkceSesModu_v1.0.zip`
+
 DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilotun telsiz çağrıları, kanat adamı ve uçuş üyeleri, AWACS, tanker, JTAC, yer ekibi ve F-16C sesli uyarıları (Betty). İsteğe bağlı olarak oyun içi telsiz menüsünü (F1–F10) ve telsiz altyazılarını da Türkçe yapar.
 
 > **Bu mod ve içerdiği sesler ücretsizdir; ticari olarak kullanılamaz, satılamaz, bağış veya reklam geliriyle ilişkilendirilemez.**
@@ -31,8 +35,6 @@ DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilot
 
 **Kaynak kodu:** https://github.com/Nakresss/dcs-turkce-ses-public
 
-**TurkceMenuYamasi.exe VirusTotal taraması:** <!-- VIRUSTOTAL_BAGLANTISI --> (bağlantı eklenecek)
-
 ## Paket içeriği
 
 | Klasör | Ne |
@@ -56,6 +58,8 @@ Ses modları:
 Her mod tek başına çalışır; istediğinizi kurabilirsiniz.
 
 ## Kurulum
+
+**⬇️ İndir:** [TurkceSesModu_v1.0.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest)
 
 ### 1. Sesler (oyun dosyalarına dokunmaz)
 
@@ -109,6 +113,33 @@ Her işlem `C:\ProgramData\TurkceMenuYamasi\otomatik.log` dosyasına kaydedilir.
 - Aracı açıp **Otomatik yama: Kapat**'a basın. Görev ve program kopyası silinir.
 - **Geri al** da görevi siler.
 - Elle silmek için: Görev Zamanlayıcısı → `TurkceMenuYamasi_Otomatik` → Sil.
+
+## Antivirüs uyarısı
+
+`TurkceMenuYamasi.exe` PyInstaller ile paketlendiği, yönetici izni istediği ve oyun dosyalarını değiştirdiği için bazı yapay zekâ tabanlı antivirüs motorları yanlış alarm verebilir.
+
+- Kaynak kodu açıktır: [`menu_yamasi/yamala.py`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/menu_yamasi/yamala.py).
+- İsteyen exe'yi kaynaktan kendisi derleyebilir ([`menu_yamasi/README.md`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/menu_yamasi/README.md)) ya da exe yerine Python ile çalıştırabilir: `python yamala.py`.
+- Bu sürümdeki exe'nin SHA-256 değeri:
+  `40593c0ef38540a9a9c2980444ec9db53ca48d982316d814412afe975bd6d350`
+
+Windows'ta kontrol için: `Get-FileHash .\TurkceMenuYamasi.exe -Algorithm SHA256`
+
+## Örnek sesler
+
+| Rol | Metin | Dinle |
+|---|---|---|
+| Betty (F-16C uyarısı) | Burnu kaldır! Burnu kaldır! | [betty_burnu_kaldir.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/betty_burnu_kaldir.ogg) |
+| Kule | İnişe izinlisiniz. | [kule_inise_izinlisiniz.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/kule_inise_izinlisiniz.ogg) |
+| AWACS | Durum raporu. | [awacs_durum_raporu.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/awacs_durum_raporu.ogg) |
+| Kanat adamı 1 (erkek) | Hedefe saldırıyorum. | [kanat_adami_erkek.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/kanat_adami_erkek.ogg) |
+| Kanat adamı 2 (kadın) | Üsse dön. | [kanat_adami_kadin.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/kanat_adami_kadin.ogg) |
+| Tanker | Temasa izin verildi. | [tanker_temasa_izin.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/tanker_temasa_izin.ogg) |
+| JTAC | Atışa serbest. | [jtac_atisa_serbest.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/jtac_atisa_serbest.ogg) |
+| Acil mesaj (kanat adamı 1) | Füze atışı! | [acil_fuze_atisi.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/acil_fuze_atisi.ogg) |
+| Oyuncu pilotu (RVC) | Kalkış izni istiyorum. | [oyuncu_kalkis_izni.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/oyuncu_kalkis_izni.ogg) |
+
+<!-- Ekran görüntüsü: telsiz menüsünün Türkçe hâli buraya eklenecek. -->
 
 ## Kaldırma
 
@@ -200,7 +231,7 @@ Görevde "Enfield" seçtiyseniz telsizde "Yıldırım" duyarsınız.
 | Avcı | Mantis | JTAC |
 | Porsuk | Badger | JTAC |
 
-Aynı tablo `telsiz_tr.csv` ile birlikte kaynak depoda `satirlar/cagri_adlari.csv` olarak durur.
+Aynı tablo `telsiz_tr.csv` ile birlikte kaynak depoda [`satirlar/cagri_adlari.csv`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/satirlar/cagri_adlari.csv) olarak durur.
 
 ## Bilinen sınırlar
 
