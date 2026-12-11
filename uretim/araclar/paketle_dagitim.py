@@ -27,6 +27,7 @@ KISISEL += [k.encode() for k in os.environ.get("DCS_TR_GIZLI", "").split(",") if
 TELIF_SATIRI = re.compile(r"^Telif hakkı / Copyright \(c\) 2026 .*$".encode(), re.M)
 # README ve LICENSE'taki kaynak kodu bağlantısı (kullanıcının kararı) taramada yok sayılır; yalnızca bu tam adres.
 KAYNAK_BAGLANTI = b"https://github.com/Nakresss/dcs-turkce-ses-public"
+EXE_TELIF = "Serkan Acar (Nakresss) 2026".encode("utf-16le")
 
 
 def main():
@@ -79,7 +80,8 @@ def main():
                     if k in veri:
                         hatalar.append(f"kişisel iz ({k.decode()}): {i.filename}")
             if ext == ".exe":
-                veri = z.read(i)
+                # sürüm bilgisindeki LegalCopyright (kullanıcının kararı) yalnızca bu tam metinle yok sayılır
+                veri = z.read(i).replace(EXE_TELIF, b"")
                 for k in KISISEL[:3]:
                     if k in veri or k.decode().encode("utf-16le") in veri:
                         hatalar.append(f"kişisel iz exe içinde ({k.decode()})")
