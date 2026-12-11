@@ -115,6 +115,7 @@ Every run is logged to `C:\ProgramData\TurkceMenuYamasi\otomatik.log`.
 - You can build the exe yourself from source ([`menu_yamasi/README.md`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/menu_yamasi/README.md)) or run it with Python instead: `python yamala.py`.
 - SHA-256 of the exe in this release:
   `40593c0ef38540a9a9c2980444ec9db53ca48d982316d814412afe975bd6d350`
+  VirusTotal scan: https://www.virustotal.com/gui/file/40593c0ef38540a9a9c2980444ec9db53ca48d982316d814412afe975bd6d350
 
 To check on Windows: `Get-FileHash .\TurkceMenuYamasi.exe -Algorithm SHA256`
 

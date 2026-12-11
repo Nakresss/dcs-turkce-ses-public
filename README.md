@@ -122,6 +122,7 @@ Her işlem `C:\ProgramData\TurkceMenuYamasi\otomatik.log` dosyasına kaydedilir.
 - İsteyen exe'yi kaynaktan kendisi derleyebilir ([`menu_yamasi/README.md`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/menu_yamasi/README.md)) ya da exe yerine Python ile çalıştırabilir: `python yamala.py`.
 - Bu sürümdeki exe'nin SHA-256 değeri:
   `40593c0ef38540a9a9c2980444ec9db53ca48d982316d814412afe975bd6d350`
+  VirusTotal taraması: https://www.virustotal.com/gui/file/40593c0ef38540a9a9c2980444ec9db53ca48d982316d814412afe975bd6d350
 
 Windows'ta kontrol için: `Get-FileHash .\TurkceMenuYamasi.exe -Algorithm SHA256`
 
