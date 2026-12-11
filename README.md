@@ -2,6 +2,8 @@
 
 DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilotun telsiz çağrıları, kanat adamı ve uçuş üyeleri, AWACS, tanker, JTAC, yer ekibi ve F-16C sesli uyarıları (Betty). İsteğe bağlı olarak oyun içi telsiz menüsünü (F1–F10) ve telsiz altyazılarını da Türkçe yapar.
 
+> **Bu mod ve içerdiği sesler ücretsizdir; ticari olarak kullanılamaz, satılamaz, bağış veya reklam geliriyle ilişkilendirilemez.**
+
 > **Ses kaynakları:**
 > - **Oyuncu pilotu:** kaynak metin okuma **Microsoft Edge TTS** (`edge-tts`), ses dönüşümü **RVC** (Retrieval-based Voice Conversion, geliştiricinin kendi sesiyle eğitilmiş model). Türkçe cümleler önce edge-tts ile okundu, sonra RVC ile geliştiricinin sesine dönüştürüldü.
 > - **Kule (ATC) ve AWACS:** **Microsoft Edge TTS** (`edge-tts`; `tr-TR-AhmetNeural`, `tr-TR-EmelNeural`). Dönüşüm yok.
@@ -37,6 +39,7 @@ DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilot
 |---|---|
 | `1_Sesler/` | 7 ses modu. Her biri ayrı klasörde ve OvGME/JSGME uyumlu. |
 | `2_TelsizMenusu_Istege_Bagli/` | `TurkceMenuYamasi.exe` ve `telsiz_tr.csv` (yalnızca bu modun çevirileri) |
+| `LICENSE`, `LICENSE_CPML.txt` | Parçalı lisans ve Coqui Public Model License 1.0.0 tam metni |
 
 Ses modları:
 
@@ -214,4 +217,15 @@ Aynı tablo `telsiz_tr.csv` ile birlikte kaynak depoda `satirlar/cagri_adlari.cs
 
 ## Lisans
 
-Ayrıntılar `LICENSE` dosyasında. Sesler ve çeviriler CC BY-NC-SA 4.0, XTTS-v2 ile üretilen sesler ayrıca CPML kapsamındadır (yalnızca ticari olmayan kullanım), menü aracı MIT lisanslıdır. DCS World, Eagle Dynamics SA'nın ticari markasıdır. Bu mod Eagle Dynamics ile bağlantılı değildir ve ED'ye ait dosya içermez.
+Bu mod ve içerdiği sesler ücretsizdir; ticari olarak kullanılamaz, satılamaz, bağış veya reklam geliriyle ilişkilendirilemez.
+
+Lisans parçalıdır; ayrıntılar `LICENSE` dosyasında:
+
+| Bileşen | Lisans |
+|---|---|
+| Çeviriler, CSV'ler, belgeler, oyuncu pilotunun RVC sesi | CC BY-NC-SA 4.0 |
+| XTTS-v2 sesleri (Betty, kanat adamları, uçuş üyeleri, tanker, JTAC, yer ekibi) | Coqui Public Model License 1.0.0, yalnızca ticari olmayan kullanım; başka lisansla yeniden lisanslanmaz. Tam metin: `LICENSE_CPML.txt` |
+| Microsoft Edge TTS sesleri (kule, AWACS) ve oyuncu sesinin kaynak okuması | Microsoft'un hizmet şartları; bu paket ayrı bir lisans vermez |
+| TurkceMenuYamasi (kaynak kod ve exe) | MIT |
+
+DCS World, Eagle Dynamics SA'nın ticari markasıdır. Bu mod Eagle Dynamics ile bağlantılı değildir ve ED'ye ait dosya içermez.

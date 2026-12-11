@@ -1,40 +1,57 @@
 Türkçe Ses Modu (DCS World) — Lisans / License
 Telif hakkı / Copyright (c) 2026 Serkan Acar (Nakresss)
 
-1) Ses dosyaları (.ogg), çeviriler (telsiz_tr.csv) ve belgeler
-   Creative Commons Atıf-GayriTicari-AynıLisanslaPaylaş 4.0 Uluslararası (CC BY-NC-SA 4.0)
-   https://creativecommons.org/licenses/by-nc-sa/4.0/deed.tr
+Bu paket parçalı lisanslıdır: her bileşen aşağıdaki kendi koşullarına tabidir.
+This package is licensed per component: each part is covered only by the terms below.
 
-   Audio files (.ogg), translations (telsiz_tr.csv) and documentation are licensed under
-   Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+Bu mod ve içerdiği sesler ücretsizdir; ticari olarak kullanılamaz, satılamaz, bağış veya reklam
+geliriyle ilişkilendirilemez.
+This mod and its voices are free; they may not be used commercially, sold, or tied to donations or
+advertising revenue.
+
+1) Çeviriler, CSV dosyaları, belgeler ve oyuncu pilotunun RVC sesi
+   Translations, CSV files, documentation and the player-pilot RVC voice
+
+   Creative Commons Atıf-GayriTicari-AynıLisanslaPaylaş 4.0 Uluslararası (CC BY-NC-SA 4.0),
+   lisans veren: yukarıdaki telif sahibi, 2026.
+   https://creativecommons.org/licenses/by-nc-sa/4.0/deed.tr
+   Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0),
+   licensor: the copyright holder named above, 2026.
    https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-   Oyuncu pilotunun sesi geliştiricinin kendi sesinden RVC ile üretilmiştir. Bu ses, başka bir
-   kişiymiş gibi tanıtılamaz ve ses klonlama modeli eğitmek için kullanılamaz.
-   The player-pilot voice is derived from the developer's own voice via RVC. It may not be presented
-   as another person's voice and may not be used to train voice-cloning models.
+   Oyuncu pilotunun sesi geliştiricinin kendi sesinden RVC ile dönüştürülmüştür (ses modlarındaki
+   Speech/ENG/Common/PLAYER klasörleri). Bu ses başka bir kişiymiş gibi tanıtılamaz ve
+   ses klonlama modeli eğitmek için kullanılamaz. Bu bölümdeki lisans yalnızca geliştiricinin kendi
+   katkısını (ses dönüşümü) kapsar; kaynak okuma için bkz. madde 3.
+   The player-pilot voice was converted from the developer's own voice with RVC (the
+   Speech/ENG/Common/PLAYER folders of the voice mods). It may not be presented as another person's voice and
+   may not be used to train voice-cloning models. This section covers only the developer's own
+   contribution (the voice conversion); for the source reading see section 3.
 
-   ÖNEMLİ — XTTS-v2 ile üretilen sesler (Betty, tanker, JTAC, kanat adamları/uçuş üyeleri, yer ekibi)
-   ayrıca Coqui Public Model License 1.0.0 (CPML) koşullarına tabidir: yalnızca TİCARİ OLMAYAN
-   amaçlarla kullanılabilir ve dağıtılabilir. https://coqui.ai/cpml
-   Bu sesler XTTS-v2'nin hazır (yerleşik) konuşmacılarıyla üretilmiştir; hiçbir gerçek kişinin
-   sesi klonlanmamıştır.
-   IMPORTANT — Audio generated with XTTS-v2 (Betty, tanker, JTAC, wingmen/flight members, ground
-   crew) is additionally subject to the Coqui Public Model License 1.0.0 (CPML): NON-COMMERCIAL use
-   and distribution only. https://coqui.ai/cpml
-   These voices use XTTS-v2's built-in speakers; no real person's voice was cloned.
+2) XTTS-v2 ile üretilen sesler / Audio generated with XTTS-v2
+   Betty (F-16C uyarıları), kanat adamları, uçuş üyeleri, tanker, JTAC, yer ekibi.
+   Betty (F-16C warnings), wingmen, flight members, tanker, JTAC, ground crew.
 
-   Ses kaynakları / Voice sources:
-   - Oyuncu pilotu: kaynak metin okuma Microsoft Edge TTS (edge-tts), ses dönüşümü RVC
-     (geliştiricinin kendi sesi).
-     Player pilot: source text-to-speech Microsoft Edge TTS (edge-tts), voice conversion RVC
-     (the developer's own voice).
-   - Kule (ATC) ve AWACS: Microsoft Edge TTS (edge-tts; tr-TR-AhmetNeural, tr-TR-EmelNeural).
-     Tower (ATC) and AWACS: Microsoft Edge TTS (edge-tts; tr-TR-AhmetNeural, tr-TR-EmelNeural).
-   - Diğer roller ve Betty: Coqui XTTS-v2 hazır konuşmacıları (CPML, yalnızca ticari olmayan kullanım).
-     All other roles and Betty: Coqui XTTS-v2 built-in speakers (CPML, non-commercial use only).
+   Bu sesler Coqui Public Model License 1.0.0'a (CPML) tabidir: yalnızca ticari olmayan kullanım.
+   Başka bir lisansla yeniden lisanslanmaz; CC BY-NC-SA bu seslere uygulanmaz.
+   Tam metin: LICENSE_CPML.txt (kaynak: huggingface.co/coqui/XTTS-v2, LICENSE.txt).
+   These voices are subject to the Coqui Public Model License 1.0.0 (CPML): non-commercial use only.
+   They are not relicensed under any other license; CC BY-NC-SA does not apply to them.
+   Full text: LICENSE_CPML.txt (source: huggingface.co/coqui/XTTS-v2, LICENSE.txt).
 
-2) TurkceMenuYamasi.exe (yazılım / software) — MIT License
+   Bu sesler XTTS-v2'nin hazır (yerleşik) konuşmacılarıyla üretilmiştir; hiçbir gerçek kişinin sesi
+   klonlanmamıştır. / These voices use XTTS-v2's built-in speakers; no real person's voice was cloned.
+
+3) Microsoft Edge TTS ile üretilen sesler / Audio generated with Microsoft Edge TTS
+   Kule (ATC) ve AWACS sesleri (tr-TR-AhmetNeural, tr-TR-EmelNeural) ile oyuncu pilotu sesinin
+   kaynak okuması (edge-tts).
+   Tower (ATC) and AWACS voices (tr-TR-AhmetNeural, tr-TR-EmelNeural) and the source reading of the
+   player-pilot voice (edge-tts).
+
+   Bunlar Microsoft'un hizmet şartlarına tabidir. Bu paket bunlar için ayrı bir lisans vermez.
+   These are subject to Microsoft's terms of service. This package grants no separate license for them.
+
+4) TurkceMenuYamasi (kaynak kod ve exe / source code and exe) — MIT License
 
    Permission is hereby granted, free of charge, to any person obtaining a copy of this software
    and associated documentation files (the "Software"), to deal in the Software without
@@ -51,14 +68,13 @@ Telif hakkı / Copyright (c) 2026 Serkan Acar (Nakresss)
    DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-3) Üçüncü taraflar / Third parties
+5) Üçüncü taraflar / Third parties
    - DCS World, Eagle Dynamics SA'nın ticari markasıdır. Bu paket ED'ye ait dosya içermez; menü yaması
-     yalnızca kullanıcının kendi kurulumundaki dosyaları yerinde değiştirir.
-     DCS World is a trademark of Eagle Dynamics SA. This package contains no ED files.
+     yalnızca kullanıcının kendi kurulumundaki dosyaları yerinde değiştirir. Bu mod Eagle Dynamics ile
+     bağlantılı değildir.
+     DCS World is a trademark of Eagle Dynamics SA. This package contains no ED files and is not
+     affiliated with Eagle Dynamics.
    - TurkceMenuYamasi.exe, PyInstaller ve Python (PSF License) ile derlenmiştir.
-   - Microsoft Edge TTS (edge-tts): oyuncu pilotunun kaynak konuşmaları ile kule ve AWACS sesleri.
-     Microsoft Edge TTS (edge-tts): player-pilot source speech, tower and AWACS voices.
-   - RVC (Retrieval-based Voice Conversion): oyuncu pilotu sesinin dönüşümü / player-pilot voice conversion.
+   - XTTS-v2 (Coqui, CPML) coqui-tts ile çalıştırılmıştır. Kalite kontrolünde OpenAI Whisper large-v3
+     (MIT) kullanılmıştır; Whisper pakete dahil değildir.
    - Kaynak kodu / Source code: https://github.com/Nakresss/dcs-turkce-ses-public
-   - XTTS-v2 (Coqui, CPML), coqui-tts ile çalıştırılmıştır. Kalite kontrolünde OpenAI Whisper
-     large-v3 (MIT) kullanılmıştır; Whisper pakete dahil değildir.

@@ -2,6 +2,8 @@
 
 This mod replaces DCS World radio communications with Turkish. It covers the tower (ATC), the player's radio calls, wingman and flight members, AWACS, tanker, JTAC, ground crew and the F-16C voice warnings (Betty). An optional tool also translates the in-game radio menu (F1–F10) and the radio subtitles into Turkish.
 
+> **This mod and its voices are free; they may not be used commercially, sold, or tied to donations or advertising revenue.**
+
 > **Voice sources:**
 > - **Player pilot:** source text-to-speech by **Microsoft Edge TTS** (`edge-tts`), voice conversion by **RVC** (Retrieval-based Voice Conversion, a model trained on the developer's own voice). The Turkish lines were read with edge-tts first, then converted to the developer's voice with RVC.
 > - **Tower (ATC) and AWACS:** **Microsoft Edge TTS** (`edge-tts`; `tr-TR-AhmetNeural`, `tr-TR-EmelNeural`). No conversion.
@@ -35,6 +37,7 @@ This mod replaces DCS World radio communications with Turkish. It covers the tow
 |---|---|
 | `1_Sesler/` | 7 voice mods, one folder each, OvGME/JSGME compatible |
 | `2_TelsizMenusu_Istege_Bagli/` | `TurkceMenuYamasi.exe` + `telsiz_tr.csv` (this mod's translations only) |
+| `LICENSE`, `LICENSE_CPML.txt` | Per-component license and the full Coqui Public Model License 1.0.0 text |
 
 | Mod | Covers |
 |---|---|
@@ -203,4 +206,15 @@ For example, a flight named "Enfield" in the editor is called "Yıldırım" on t
 
 ## License
 
-See `LICENSE`. Audio and translations are CC BY-NC-SA 4.0; XTTS-v2 audio is additionally under the CPML (non-commercial only); the menu tool is MIT. DCS World is a trademark of Eagle Dynamics SA. This mod is not affiliated with Eagle Dynamics and contains no ED files.
+This mod and its voices are free; they may not be used commercially, sold, or tied to donations or advertising revenue.
+
+The license is per component; see `LICENSE`:
+
+| Component | License |
+|---|---|
+| Translations, CSV files, documentation, player-pilot RVC voice | CC BY-NC-SA 4.0 |
+| XTTS-v2 voices (Betty, wingmen, flight members, tanker, JTAC, ground crew) | Coqui Public Model License 1.0.0, non-commercial use only; not relicensed. Full text: `LICENSE_CPML.txt` |
+| Microsoft Edge TTS voices (tower, AWACS) and the player voice's source reading | Microsoft's terms of service; this package grants no separate license |
+| TurkceMenuYamasi (source code and exe) | MIT |
+
+DCS World is a trademark of Eagle Dynamics SA. This mod is not affiliated with Eagle Dynamics and contains no ED files.
