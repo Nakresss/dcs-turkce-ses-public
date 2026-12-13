@@ -1,6 +1,6 @@
 # Test rehberi: uçak sesleri / Aircraft voice test guide
 
-Uçaklara özel sesler v1.1.0-beta ile geldi ve **çoğu oyunda henüz denenmedi**. Bu rehber her uçakta uyarıların nasıl tetikleneceğini anlatır. Sonucu [uçak test raporu](https://github.com/Nakresss/dcs-turkce-ses-public/issues/new?template=ucak_test_raporu.yml) ile bildirin.
+Uçaklara özel sesler v1.1.0 ile geldi ve oyunda test edildi. Bu rehber her uçakta uyarıların nasıl tetikleneceğini anlatır. Sorun görürseniz [uçak test raporu](https://github.com/Nakresss/dcs-turkce-ses-public/issues/new?template=ucak_test_raporu.yml) ile bildirin.
 
 *English: each section lists how to trigger the warnings. Use the [report form](https://github.com/Nakresss/dcs-turkce-ses-public/issues/new?template=ucak_test_raporu.yml); you can write in English.*
 
@@ -135,15 +135,15 @@ Güverte ekibi konuşmaz; yalnızca el işaretleri vardır. Altyazılar yalnızc
 | "İsabet, tekrar ateş!", "Hedef imha, ateş kes!" | Hedefi vurun / yok edin |
 | "Zırh delindi!", "Delmedi!", "Vurulduk!" | Bir Rus tankıyla (T-72B, T-90) atış yapın ve isabet alın |
 
-## Deneysel uçaklar (`4_Ucaklar_Deneysel`)
+## Mi-24P, CH-47F, OH-58D, C-130J, F-15E
 
-Bu uçakların metni dosya adlarından çevrildi; dosya yolu ya da anlam yanlış olabilir. **En çok bu uçaklarda rapora ihtiyaç var.**
+Bu uçakların metni dosya adlarından çevrildi; bir cümlenin anlamı yanlış gelirse lütfen bildirin.
 
 | Uçak | Mod | Denenecekler |
 |---|---|---|
-| Mi-24P | `TurkceSesModu_Mi24P_DENEYSEL` | RI-65 testi, motor yangını, jeneratör ve hidrolik arızası |
-| CH-47F | `TurkceSesModu_CH47F_DENEYSEL` | Radarlı hava savunmasına yaklaşma, füze ikazı |
-| OH-58D | `TurkceSesModu_OH58D_DENEYSEL` | APR-39 öz sınaması, radar ve füze ikazı |
-| OH-58D yardımcı pilot | `TurkceSesModu_OH58D_Murettebat_DENEYSEL` | Yapay zekâ pilota baş, hız, irtifa ve kalkış komutu verme |
-| C-130J | `TurkceSesModu_C130J_DENEYSEL` | Araziye yaklaşma, takımsız iniş, aşırı yatış, perdövites |
-| F-15E | `TurkceSesModu_F15E_DENEYSEL` | Bingo yakıt, alçak irtifa, aşırı G, motor yangını |
+| Mi-24P | `TurkceSesModu_Mi24P` | RI-65 testi, motor yangını, jeneratör ve hidrolik arızası |
+| CH-47F | `TurkceSesModu_CH47F` | Radarlı hava savunmasına yaklaşma, füze ikazı |
+| OH-58D | `TurkceSesModu_OH58D` | APR-39 öz sınaması, radar ve füze ikazı |
+| OH-58D yardımcı pilot | `TurkceSesModu_OH58D_Murettebat` | Yapay zekâ pilota baş, hız, irtifa ve kalkış komutu verme |
+| C-130J | `TurkceSesModu_C130J` | Araziye yaklaşma, takımsız iniş, aşırı yatış, perdövites |
+| F-15E | `TurkceSesModu_F15E` | Bingo yakıt, alçak irtifa, aşırı G, motor yangını |

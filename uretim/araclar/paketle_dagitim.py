@@ -3,8 +3,7 @@
 TurkceSesModu_v<sürüm>/
   1_Sesler/<Mod>/Mods/resource/<Mod>/...      (OvGME/JSGME: hedef = Saved Games\\DCS)
   2_TelsizMenusu_Istege_Bagli/TurkceMenuYamasi.exe, telsiz_tr.csv
-  3_Ucaklar/<Mod>/Mods/resource/<Mod>/...              (ucak_ortak.MODLAR, deneysel olmayanlar)
-  4_Ucaklar_Deneysel/<Mod>_DENEYSEL/Mods/resource/...  (deneysel olanlar)
+  3_Ucaklar/<Mod>/Mods/resource/<Mod>/...              (ucak_ortak.MODLAR)
   README_TR.md, README_EN.md, test_ucaklar.md, LICENSE
 Son adımda zip içeriği listelenir; yasaklı dosya ya da kişisel iz varsa betik hata verir.
 """
@@ -41,7 +40,7 @@ def main():
     if hedef.exists():
         shutil.rmtree(hedef)
     modlar = [(m, "1_Sesler") for m in sorted((cik / "modlar").iterdir()) if m.is_dir()]
-    modlar += [(cik / "modlar_ucak" / m, "4_Ucaklar_Deneysel" if t[3] else "3_Ucaklar") for m, t in UCAK_MODLARI.items()]
+    modlar += [(cik / "modlar_ucak" / m, "3_Ucaklar") for m in UCAK_MODLARI]
     for mod, bolum in modlar:
         dst = hedef / bolum / mod.name / "Mods" / "resource" / mod.name
         shutil.copytree(mod, dst)

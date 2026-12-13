@@ -1,5 +1,15 @@
 # Sürümler
 
+## v1.1.0
+Bütün modlar DCS 2.9.33.31054.1'de oyunda test edildi. v1.0'a göre yenilikler:
+- **20 uçağın sesleri:** F/A-18C, AH-64D (uyarılar ve George), MiG-29A, FC uçakları (F-15C, Su-25, Su-25T, Su-27, Su-33, MiG-29), A-10A/C/C II, Ka-50/Ka-50 III, Mi-8 (uyarılar ve mürettebat), Mi-24P, CH-47F, OH-58D (uyarılar ve yardımcı pilot), C-130J, F-15E.
+- **Supercarrier:** Marşal, Yaklaşma ve Kule, Kalkış, LSO ve pilotun gemi çağrıları (428 dosya), 5 ayrı ses.
+- **Combined Arms:** tank komutanı, nişancı ve doldurucu (94 dosya).
+- **Yükseltilmiş ses seviyesi:** bütün sesler bozulma olmadan çıkılabilen en yüksek seviyede; ortalama -8,1 LUFS (v1.0: -11), tepe en çok -0,5 dBTP.
+- **Menü yaması 1.1.1:** F/A-18C, AH-64D, MiG-29A, Su-25T ve TF-51D menüleri, gemi menüsü ve altyazıları; diğer uçaklarda ortak menü metinleri.
+- **Telsiz Rusça kalıyorsa:** DCS telsiz dilini ülkeye göre seçer. Görev editöründe uçağın ülkesini "Combined Joint Task Forces" yapın.
+- **Beta'dan geçenler:** `4_Ucaklar_Deneysel` klasörü ve `_DENEYSEL` eki kaldırıldı. Eski `_DENEYSEL` klasörlerini `Saved Games\DCS\Mods\resource\` içinden silin.
+
 ## v1.1.0-beta2 (ön sürüm)
 - **Supercarrier:** Marşal, Yaklaşma ve Kule, Kalkış, LSO ve pilotun gemi çağrıları (428 dosya), 5 ayrı ses, gemi çağrı adları ve altyazılar. Oyunda henüz test edilmedi.
 - **Combined Arms:** tank komutanı, nişancı ve doldurucu (94 dosya), interkom filtresi. Oyunda henüz test edilmedi.

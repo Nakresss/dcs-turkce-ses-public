@@ -63,7 +63,7 @@ Komutlar `uretim/` klasöründen çalıştırılır; CSV'ler depo kökündeki `.
    - `python araclar/ucak_birlestir.py [--kur]` → `cikti/modlar_ucak/` (azami seviye ve anlaşılırlık adımları dahil). Tek mod için `--mod <ad>`.
 6. **Azami seviye (v1.0 modları):** `cikti/modlar` klasörünü `cikti/modlar_ham` olarak kopyalayın, sonra `python araclar/yukseklik_azami.py cikti/modlar_ham cikti/modlar`. Aynı dosya iki kez işlenmemeli. Sonra `python araclar/seviye_uyarla.py cikti/modlar_ham cikti/modlar <olcum.json>`: yükseltmenin anlaşılırlığını düşürdüğü sesleri daha hafif sınırlama ile yeniden işler (Whisper gerekir; `<olcum.json>` önceki adımın `--olcum` çıktısıdır). Son olarak `python araclar/anlasilir_duzelt.py cikti/modlar_ham cikti/modlar <olcum.json> <puan.json>`: hâlâ düşük kalanların kazancını adım adım azaltır.
 7. **Denetim:** `python araclar/denetle.py`, `python araclar/yukseklik_duzelt.py`.
-8. **Paket:** `python araclar/paketle_dagitim.py 1.1.0-beta2` → `cikti/TurkceSesModu_v1.1.0-beta2.zip`. Betik zip içeriğini listeler; yasaklı dosya ya da kişisel iz bulursa hata verir.
+8. **Paket:** `python araclar/paketle_dagitim.py 1.1.0` → `cikti/TurkceSesModu_v1.1.0.zip`. Betik zip içeriğini listeler; yasaklı dosya ya da kişisel iz bulursa hata verir.
 
 Telsiz menüsü çevirileri: `araclar/telsiz_menu.py` (menü metinleri) ve `../menu_yamasi/telsiz_tr_uret.py` (`telsiz_tr.csv`).
 

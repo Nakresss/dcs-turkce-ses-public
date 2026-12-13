@@ -22,7 +22,7 @@ CIK = u.KOK / "cikti"
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--surum", default="1.1.0-beta2")
+    p.add_argument("--surum", default="1.1.0")
     p.add_argument("--kur", action="store_true")
     p.add_argument("--yalniz-kur", action="store_true")
     p.add_argument("--mod", action="append", help="yalnızca bu mod(lar)ı yeniden kur; diğerlerine dokunma")

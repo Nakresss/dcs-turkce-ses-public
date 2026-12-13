@@ -11,31 +11,31 @@ from v04_ortak import KOK, ONBELLEK, anahtar  # noqa: F401  (xtts_uret bunları 
 
 SESLER_UCAK = KOK / "sesler_ucak.json"
 UCAKLAR = KOK.parent / "satirlar" / "ucaklar"
-# mod -> (csv adı, görünen ad, ses anahtarı, deneysel mi)
+# mod -> (csv adı, görünen ad, ses anahtarı)
 MODLAR = {
-    "TurkceSesModu_FC_Ortak": ("FC_Ortak", "Türkçe Ses Modu (FC uçakları ortak uyarı)", "FC", False),
-    "TurkceSesModu_A10": ("A-10", "Türkçe Ses Modu (A-10 uyarı)", "A10", False),
-    "TurkceSesModu_Ka50": ("Ka-50", "Türkçe Ses Modu (Ka-50 uyarı)", "KA50", False),
-    "TurkceSesModu_MiG29A": ("MiG-29A", "Türkçe Ses Modu (MiG-29A uyarı)", "MIG29", False),
-    "TurkceSesModu_FA18C": ("FA-18C", "Türkçe Ses Modu (F/A-18C uyarı)", "FA18", False),
-    "TurkceSesModu_AH64D": ("AH-64D", "Türkçe Ses Modu (AH-64D uyarı)", "AH64", False),
-    "TurkceSesModu_AH64D_George": ("AH-64D_George", "Türkçe Ses Modu (AH-64D George)", "MURETTEBAT", False),
-    "TurkceSesModu_Mi8": ("Mi-8", "Türkçe Ses Modu (Mi-8 uyarı)", "MI8", False),
-    "TurkceSesModu_Mi8_Murettebat": ("Mi-8_Murettebat", "Türkçe Ses Modu (Mi-8 mürettebat)", "MURETTEBAT", False),
-    "TurkceSesModu_Mi24P_DENEYSEL": ("Mi-24P", "Türkçe Ses Modu (Mi-24P uyarı, deneysel)", "MI24", True),
-    "TurkceSesModu_CH47F_DENEYSEL": ("CH-47F", "Türkçe Ses Modu (CH-47F uyarı, deneysel)", "CH47", True),
-    "TurkceSesModu_OH58D_DENEYSEL": ("OH-58D", "Türkçe Ses Modu (OH-58D uyarı, deneysel)", "OH58", True),
-    "TurkceSesModu_OH58D_Murettebat_DENEYSEL": (
-        "OH-58D_Murettebat", "Türkçe Ses Modu (OH-58D yardımcı pilot, deneysel)", "MURETTEBAT", True),
-    "TurkceSesModu_C130J_DENEYSEL": ("C-130J", "Türkçe Ses Modu (C-130J uyarı, deneysel)", "C130", True),
-    "TurkceSesModu_F15E_DENEYSEL": ("F-15E", "Türkçe Ses Modu (F-15E uyarı, deneysel)", "F15E", True),
+    "TurkceSesModu_FC_Ortak": ("FC_Ortak", "Türkçe Ses Modu (FC uçakları ortak uyarı)", "FC"),
+    "TurkceSesModu_A10": ("A-10", "Türkçe Ses Modu (A-10 uyarı)", "A10"),
+    "TurkceSesModu_Ka50": ("Ka-50", "Türkçe Ses Modu (Ka-50 uyarı)", "KA50"),
+    "TurkceSesModu_MiG29A": ("MiG-29A", "Türkçe Ses Modu (MiG-29A uyarı)", "MIG29"),
+    "TurkceSesModu_FA18C": ("FA-18C", "Türkçe Ses Modu (F/A-18C uyarı)", "FA18"),
+    "TurkceSesModu_AH64D": ("AH-64D", "Türkçe Ses Modu (AH-64D uyarı)", "AH64"),
+    "TurkceSesModu_AH64D_George": ("AH-64D_George", "Türkçe Ses Modu (AH-64D George)", "MURETTEBAT"),
+    "TurkceSesModu_Mi8": ("Mi-8", "Türkçe Ses Modu (Mi-8 uyarı)", "MI8"),
+    "TurkceSesModu_Mi8_Murettebat": ("Mi-8_Murettebat", "Türkçe Ses Modu (Mi-8 mürettebat)", "MURETTEBAT"),
+    "TurkceSesModu_Mi24P": ("Mi-24P", "Türkçe Ses Modu (Mi-24P uyarı)", "MI24"),
+    "TurkceSesModu_CH47F": ("CH-47F", "Türkçe Ses Modu (CH-47F uyarı)", "CH47"),
+    "TurkceSesModu_OH58D": ("OH-58D", "Türkçe Ses Modu (OH-58D uyarı)", "OH58"),
+    "TurkceSesModu_OH58D_Murettebat": (
+        "OH-58D_Murettebat", "Türkçe Ses Modu (OH-58D yardımcı pilot)", "MURETTEBAT"),
+    "TurkceSesModu_C130J": ("C-130J", "Türkçe Ses Modu (C-130J uyarı)", "C130"),
+    "TurkceSesModu_F15E": ("F-15E", "Türkçe Ses Modu (F-15E uyarı)", "F15E"),
     # ses anahtarı sözlükse: yol parçası -> ses
     "TurkceSesModu_Supercarrier": ("Supercarrier", "Türkçe Ses Modu (Supercarrier)", {
         "/ATC_NAVY_Marshal/": "GEMI_MARSAL", "/ATC_NAVY_Approach_Tower/": "GEMI_KULE",
-        "/ATC_NAVY_Departure/": "GEMI_KALKIS", "/ATC_NAVY_LSO/": "GEMI_LSO", "/NAVY_Player/": "GEMI_PILOT"}, False),
+        "/ATC_NAVY_Departure/": "GEMI_KALKIS", "/ATC_NAVY_LSO/": "GEMI_LSO", "/NAVY_Player/": "GEMI_PILOT"}),
     "TurkceSesModu_CombinedArms": ("CombinedArms", "Türkçe Ses Modu (Combined Arms)", {
         "/Commander/1/": "TANK_KOMUTAN1", "/Commander/2/": "TANK_KOMUTAN2", "/Gunner/": "TANK_NISANCI",
-        "/Loader/": "TANK_DOLDURUCU"}, False),
+        "/Loader/": "TANK_DOLDURUCU"}),
 }
 # Bu bilgisayarda modülü kurulu olan uçakların modları (Saved Games'e yalnızca bunlar kurulur).
 # FC_Ortak, kurulu ücretsiz Su-25T içindir.
@@ -67,7 +67,7 @@ def ses_anahtari(ses, dcs_yolu):
 
 
 def satirlar(mod):
-    ad, _, ses, _ = MODLAR[mod]
+    ad, _, ses = MODLAR[mod]
     with open(UCAKLAR / f"{ad}.csv", encoding="utf-8-sig", newline="") as f:
         return [{"dcs_yolu": r["dcs_yolu"], "okunus": r["okunus"], "ingilizce": r["orijinal"].split(": ")[-1],
                  "ses": ses_anahtari(ses, r["dcs_yolu"]), "acil": False, "guven": r["guven"]} for r in csv.DictReader(f, delimiter=";")]
