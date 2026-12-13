@@ -1,6 +1,6 @@
 """Oyun içi telsiz menüsü (F1 Kanat Adamı, F2 Kol, F5 Kule, AWACS, Tanker, JTAC, Yer Ekibi) metinleri.
 
-Kaynak (salt okunur): Scripts/UI/RadioCommandDialogPanel/**/*.lua ve Mods/aircraft/F-16C/comm.lua.
+Kaynak (salt okunur): Scripts/UI/RadioCommandDialogPanel/**/*.lua ve kurulu uçakların comm.lua dosyaları.
 Lua yorumları (-- ve --[[ ]]) içindeki _('...') metinleri menüde görünmediği için alınmaz.
 Her etkin metnin aşağıdaki sözlükte çevirisi olmalı; yoksa betik hata verir.
 Çıktı: satirlar/menu_ceviri_telsiz.csv  (ingilizce;turkce)
@@ -113,6 +113,19 @@ TR = {
     "AlarmStateGreen": "Alarm: Yeşil", "Column": "Kol", "Row": "Sıra", "Wedge": "Kama", "Vee": "V Düzeni",
     "Diamond": "Elmas", "EchelonR": "Sağ Kademe", "EchelonL": "Sol Kademe", "Free": "Serbest",
     "Following leader": "Lideri İzle", "Infantry": "Piyade", "Unknown": "Bilinmiyor",
+    # Uçaklara özel (AH-64D, F/A-18C, MiG-29A)
+    "Heavy": "Ağır", "Echelon": "Kademe", "Spread": "Açık Düzen", "Overwatch": "Gözetleme", "Tight": "Sıkı",
+    "Cruise": "Seyir", "Combat": "Muharebe", "Ground Air Supply": "Yer Hava Beslemesi", "Connect": "Bağla",
+    "Disconnect": "Ayır", "Apply": "Uygula", "Heading": "Baş", "Heading N(000)": "Baş K(000)",
+    "Heading NE(045)": "Baş KD(045)", "Heading E(090)": "Baş D(090)", "Heading SE(135)": "Baş GD(135)",
+    "Heading S(180)": "Baş G(180)", "Heading SW(225)": "Baş GB(225)", "Heading W(270)": "Baş B(270)",
+    "Heading NW(315)": "Baş KB(315)", "Small Tac turns": "Küçük Taktik Dönüşler",
+    "Large Tac turns": "Büyük Taktik Dönüşler", "30 left go": "30 Sola Dön", "30 right go": "30 Sağa Dön",
+    "45 left go": "45 Sola Dön", "45 right go": "45 Sağa Dön", "60 left go": "60 Sola Dön",
+    "60 right go": "60 Sağa Dön", "90 left go": "90 Sola Dön", "90 right go": "90 Sağa Dön",
+    "Turnabout left go": "Soldan Geri Dön", "Turnabout right go": "Sağdan Geri Dön", "Rotate go": "Yer Değiştir",
+    "Shackle go": "Çapraz Geçiş", "Widen": "Açıl", "Close Up": "Yaklaş", "Salute!": "Selam Ver",
+    "Request Launch": "Fırlatma İste", "Stow boarding ladder": "Merdiveni Kaldır",
     # Frekans etiketleri
     "MHz": "MHz", "AM": "AM", "FM": "FM", "N/A": "Yok", "(Neutral)": "(Tarafsız)", " ...VoIP...": " ...VoIP...",
 }
@@ -123,19 +136,24 @@ _CAGRI = re.compile(r"""_\(\s*(?:(['"])((?:\\.|(?!\1).)*)\1\s*,\s*)?(['"])((?:\\
 
 def lua_kaynaklari():
     return sorted(glob.glob(DCS + "/Scripts/UI/RadioCommandDialogPanel/**/*.lua", recursive=True)) + \
-        [DCS + "/Mods/aircraft/F-16C/comm.lua"]
+        sorted(glob.glob(DCS + "/Mods/aircraft/*/comm.lua"), key=lambda f: ("F-16C" not in f, f))
 
 
-def etkin_metinler():
-    """Yorum dışındaki _('...') metinleri -> ilk görüldüğü dosya."""
+def kaynak_dosyalari():
+    """Yorum dışındaki _('...') metinleri -> geçtiği dosyalar (sırayla)."""
     bul = {}
     for f in lua_kaynaklari():
         t = open(f, encoding="utf-8", errors="replace").read()
         kod = "".join(" " if m.group(0).startswith("--") else m.group(0) for m in _TOK.finditer(t))
         for m in _CAGRI.finditer(kod):
             msg = (m.group(2) if m.group(2) is not None else m.group(4)).replace("\\'", "'").replace('\\"', '"')
-            bul.setdefault(msg, os.path.relpath(f, DCS).replace("\\", "/"))
+            bul.setdefault(msg, []).append(os.path.relpath(f, DCS).replace("\\", "/"))
     return bul
+
+
+def etkin_metinler():
+    """Etkin metin -> ilk görüldüğü dosya."""
+    return {k: v[0] for k, v in kaynak_dosyalari().items()}
 
 
 def main():

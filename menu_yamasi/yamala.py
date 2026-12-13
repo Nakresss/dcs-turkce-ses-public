@@ -2,6 +2,8 @@
 
 Oyunun dil dosyalarında (gettext .mo) YALNIZCA telsiz_tr.csv içindeki msgid'lerin msgstr değerini
 değiştirir; diğer tüm kayıtlar, başlık ve sıralama korunur, GNU hash tablosu yeniden kurulur.
+Uçak modüllerinin dil dosyaları (Mods/aircraft/<uçak>/l10n) yalnızca bilgisayarda varsa yamalanır; yoksa
+atlanır, yeni dosya oluşturulmaz. CSV'de kendi alanı olmayan uçak "ucak" alanındaki ortak menü metinlerini alır.
 Orijinal dosyalar %ProgramData%\\TurkceMenuYamasi altına yedeklenir. "Geri al" bunları geri koyar.
 DCS güncellemesi/onarımı dosyaları orijinale döndürür: güncellemeden sonra "Yükle" yeniden çalıştırılmalı
 ya da "Otomatik yama" açılmalı.
@@ -27,14 +29,14 @@ import sys
 import time
 from pathlib import Path
 
-SURUM = "1.0"
+SURUM = "1.1.0"
 GOREV_ADI = "TurkceMenuYamasi_Otomatik"
 BEKLE_ARALIK = int(os.environ.get("TURKCEMENUYAMASI_BEKLE_ARALIK", "60"))     # DCS açıkken denetim aralığı (sn)
 BEKLE_SINIR = int(os.environ.get("TURKCEMENUYAMASI_BEKLE_SINIR", str(50 * 60)))  # en çok bekleme (sn)
-ALANLAR = {  # alan -> DCS köküne göre .mo yolu ({dil} yerine dil kodu)
+ORTAK_UCAK = "ucak"  # CSV'de kendi alanı olmayan uçak modüllerinin kullandığı alan
+ALANLAR = {  # alan -> DCS köküne göre .mo yolu ({dil} yerine dil kodu); uçaklar için bkz. hedefler()
     "dcs": "l10n/{dil}/LC_MESSAGES/dcs.mo",
     "speeches": "l10n/{dil}/LC_MESSAGES/speeches.mo",
-    "F-16C": "Mods/aircraft/F-16C/l10n/{dil}/LC_MESSAGES/messages.mo",
 }
 GUNCELLEME_UYARISI = ("ÖNEMLİ: DCS her güncellendiğinde ya da onarıldığında dil dosyaları orijinale döner. "
                       "Güncellemeden sonra bu aracı açıp yeniden 'Yükle'ye basın.")
@@ -252,13 +254,14 @@ def ceviri_oku():
         adaylar.append(Path(sys._MEIPASS) / "telsiz_tr.csv")
     for f in adaylar:
         if f.is_file():
-            c = {a: {} for a in ALANLAR}
+            c = {a: {} for a in (*ALANLAR, ORTAK_UCAK)}
             with open(f, encoding="utf-8-sig", newline="") as fh:
                 for r in csv.DictReader(fh, delimiter=";"):
-                    if r["alan"] not in c:
-                        raise ValueError(f"telsiz_tr.csv: bilinmeyen alan {r['alan']!r}")
+                    # dcs, speeches, ucak ya da uçak modülünün klasör adı (yalnızca eşleştirme için; yol üretmez)
+                    if not r["alan"] or ".." in r["alan"] or any(x in r["alan"] for x in "/\\:"):
+                        raise ValueError(f"telsiz_tr.csv: geçersiz alan {r['alan']!r}")
                     if r["msgid"] and r["msgstr"]:
-                        c[r["alan"]][r["msgid"]] = r["msgstr"]
+                        c.setdefault(r["alan"], {})[r["msgid"]] = r["msgstr"]
             return c, f
     raise FileNotFoundError("telsiz_tr.csv bulunamadı")
 
@@ -295,8 +298,17 @@ def atomik_yaz(yol, veri):
     os.replace(gecici, yol)
 
 
+def ucak_dosyasi_mi(rel):
+    return rel.startswith("Mods/aircraft/")
+
+
 def hedefler(dcs, dil):
-    return {alan: Path(dcs) / sablon.format(dil=dil) for alan, sablon in ALANLAR.items()}
+    """{ad: yol}: ortak dosyalar + bu bilgisayarda dil dosyası bulunan uçak modülleri (ad = klasör adı)."""
+    h = {alan: Path(dcs) / sablon.format(dil=dil) for alan, sablon in ALANLAR.items()}
+    for mo in sorted((Path(dcs) / "Mods" / "aircraft").glob(f"*/l10n/{dil}/LC_MESSAGES/messages.mo")):
+        if not mo.parents[3].name.startswith("NS430"):  # uçak değil, GPS ek modülü: telsiz menüsü yok
+            h[mo.parents[3].name] = mo
+    return h
 
 
 # ---------------------------------------------------------------- işlemler
@@ -311,6 +323,10 @@ def yukle(dcs, yaz):
     yaz(f"DCS: {dcs} (sürüm {d['dcs_surumu']}), dil: {dil}, çeviri: {kaynak.name}")
     for alan, yol in hedefler(dcs, dil).items():
         rel = str(yol.relative_to(dcs)).replace("\\", "/")
+        metinler = ceviri.get(alan) or (ceviri[ORTAK_UCAK] if ucak_dosyasi_mi(rel) else {})
+        if not metinler:
+            yaz(f"  Atlandı (CSV'de çevirisi yok): {rel}")
+            continue
         kayit = d["dosyalar"].get(rel)
         mevcut = yol.read_bytes() if yol.is_file() else None
         yedek = yedek_kok / rel
@@ -323,16 +339,18 @@ def yukle(dcs, yaz):
             if orijinal is not None:
                 atomik_yaz(yedek, orijinal)
             kayit = {"yoktu": orijinal is None, "orijinal_sha": sha(orijinal) if orijinal else None}
-        yeni = yamala(orijinal, ceviri[alan])
+        yeni = yamala(orijinal, metinler)
         kontrol = dict(mo_oku(yeni))  # yazmadan önce geri okuyarak doğrula
-        for k, v in ceviri[alan].items():
+        for k, v in metinler.items():
             if kontrol.get(k.encode("utf-8")) != v.encode("utf-8"):
                 raise RuntimeError(f"{rel}: doğrulama başarısız ({k!r})")
         atomik_yaz(yol, yeni)
         kayit["yamali_sha"] = sha(yeni)
         d["dosyalar"][rel] = kayit
         durum_yaz(dcs, d)
-        yaz(f"  Yamalandı: {rel}  ({len(ceviri[alan])} Türkçe metin{', yeni dosya' if kayit['yoktu'] else ''})")
+        yaz(f"  Yamalandı: {rel}  ({len(metinler)} Türkçe metin{', yeni dosya' if kayit['yoktu'] else ''})")
+    if gorev_var_mi():  # önceki sürümle açılmış otomatik yama da bu sürümü ve çeviriyi kullansın
+        program_kopyasi()
     yaz("Tamam. " + GUNCELLEME_UYARISI)
 
 
@@ -385,12 +403,12 @@ def durum(dcs, yaz):
         kayit = d["dosyalar"].get(rel)
         mevcut = yol.read_bytes() if yol.is_file() else None
         if not kayit:
-            yaz(f"  {alan:9s} İngilizce (yama yok)")
+            yaz(f"  {alan:16s} İngilizce (yama yok)")
         elif mevcut is not None and sha(mevcut) == kayit["yamali_sha"]:
-            yaz(f"  {alan:9s} TÜRKÇE (yamalı)")
+            yaz(f"  {alan:16s} TÜRKÇE (yamalı)")
         else:
             gerekli = True
-            yaz(f"  {alan:9s} DCS güncellemesi dosyayı değiştirmiş -> 'Yükle'yi yeniden çalıştırın")
+            yaz(f"  {alan:16s} DCS güncellemesi dosyayı değiştirmiş -> 'Yükle'yi yeniden çalıştırın")
     yaz(f"Otomatik yama: {'AÇIK (oturum açılışında ve saatte bir denetler)' if gorev_var_mi() else 'kapalı'}")
     if gerekli:
         yaz(GUNCELLEME_UYARISI)
@@ -531,12 +549,20 @@ def otomatik(dcs, yaz):
     for rel, kayit in d["dosyalar"].items():
         yol = Path(dcs) / rel
         mevcut = yol.read_bytes() if yol.is_file() else None
+        if mevcut is None and ucak_dosyasi_mi(rel):
+            continue  # uçak modülü kaldırılmış: yeniden oluşturulmaz
         if mevcut is None or sha(mevcut) != kayit["yamali_sha"]:
+            degisen.append(rel)
+    # sonradan kurulan uçak modülleri
+    ceviri, _ = ceviri_oku()
+    for ad, yol in hedefler(dcs, d.get("dil") or dil_kodu()[0]).items():
+        rel = str(yol.relative_to(dcs)).replace("\\", "/")
+        if ucak_dosyasi_mi(rel) and rel not in d["dosyalar"] and (ceviri.get(ad) or ceviri[ORTAK_UCAK]):
             degisen.append(rel)
     if not degisen:
         kaydet(f"Denetim: yama yerinde ({len(d['dosyalar'])} dosya), DCS {dcs_surumu(dcs)}.")
         return
-    kaydet(f"DCS güncellemesi algılandı (DCS {dcs_surumu(dcs)}); değişen: {', '.join(degisen)}. Yeniden yamalanıyor.")
+    kaydet(f"DCS güncellemesi ya da yeni uçak modülü algılandı (DCS {dcs_surumu(dcs)}); değişen: {', '.join(degisen)}. Yeniden yamalanıyor.")
     yukle(dcs, kaydet)
 
 

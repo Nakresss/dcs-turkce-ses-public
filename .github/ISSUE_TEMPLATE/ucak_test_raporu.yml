@@ -1,0 +1,87 @@
+name: Uçak test raporu / Aircraft test report
+description: Bir uçağın Türkçe uyarı ya da mürettebat sesini denediniz mi? Sonucu yazın. / Report what you heard in an aircraft.
+title: "[Uçak testi] "
+labels: ["ucak-testi"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Teşekkürler! Nasıl test edileceği: [test_ucaklar.md](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/test_ucaklar.md)
+
+        Thank you! The test guide above explains how to trigger each warning. You can answer in English.
+
+        `dcs.log` içinde Windows kullanıcı adınız geçebilir; yalnızca ilgili satırları yapıştırın. / `dcs.log` may contain your Windows user name; paste only the relevant lines.
+  - type: dropdown
+    id: ucak
+    attributes:
+      label: Uçak / Aircraft
+      options:
+        - A-10A
+        - A-10C
+        - A-10C II
+        - AH-64D (uyarılar / warnings)
+        - AH-64D (George)
+        - C-130J
+        - CH-47F
+        - F-15C
+        - F-15E
+        - F-16C
+        - F/A-18C
+        - Ka-50
+        - Ka-50 III
+        - Mi-8MTV2
+        - Mi-24P
+        - MiG-29 (Flaming Cliffs)
+        - MiG-29A Fulcrum
+        - OH-58D
+        - Su-25
+        - Su-25T
+        - Su-27
+        - Su-33
+        - Diğer / Other
+    validations:
+      required: true
+  - type: input
+    id: dcs
+    attributes:
+      label: DCS sürümü / DCS version
+      placeholder: 2.9.33.31054.1
+    validations:
+      required: true
+  - type: input
+    id: mod
+    attributes:
+      label: Mod sürümü / Mod version
+      placeholder: v1.1.0-beta
+    validations:
+      required: true
+  - type: textarea
+    id: uyari
+    attributes:
+      label: Uyarı ya da konuşma / Warning or speech line
+      description: Ne yaptınız, hangi uyarıyı beklediniz? / What did you do and which line did you expect?
+      placeholder: İniş takımı açıkken hızlandım, "azami hız" bekledim.
+    validations:
+      required: true
+  - type: dropdown
+    id: sonuc
+    attributes:
+      label: Ne duyuldu? / What did you hear?
+      options:
+        - Türkçe / Turkish
+        - İngilizce ya da başka dil / English or another language
+        - Sessiz / Silence
+        - Yanlış cümle / Wrong line
+    validations:
+      required: true
+  - type: textarea
+    id: ayrinti
+    attributes:
+      label: Ayrıntı / Details
+      description: Yanlışsa duyduğunuz cümle, kokpit dili ayarı, görevdeki ülke. / The line you heard, cockpit language option, country in the mission.
+  - type: textarea
+    id: log
+    attributes:
+      label: dcs.log "can't load wave" satırları / "can't load wave" lines from dcs.log
+      description: Saved Games\DCS\Logs\dcs.log
+      render: text

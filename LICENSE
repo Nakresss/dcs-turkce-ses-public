@@ -29,8 +29,8 @@ advertising revenue.
    contribution (the voice conversion); for the source reading see section 3.
 
 2) XTTS-v2 ile üretilen sesler / Audio generated with XTTS-v2
-   Betty (F-16C uyarıları), kanat adamları, uçuş üyeleri, tanker, JTAC, yer ekibi.
-   Betty (F-16C warnings), wingmen, flight members, tanker, JTAC, ground crew.
+   Bütün uçakların sesli uyarıları ve mürettebatı, kanat adamları, uçuş üyeleri, tanker, JTAC, yer ekibi.
+   Voice warnings and crew of all aircraft, wingmen, flight members, tanker, JTAC, ground crew.
 
    Bu sesler Coqui Public Model License 1.0.0'a (CPML) tabidir: yalnızca ticari olmayan kullanım.
    Başka bir lisansla yeniden lisanslanmaz; CC BY-NC-SA bu seslere uygulanmaz.

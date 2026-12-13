@@ -1,18 +1,18 @@
-# Turkish Voice Mod v1.0 (DCS World)
+# Turkish Voice Mod v1.1.0-beta (DCS World)
 
-## ⬇️ Download: [TurkceSesModu_v1.0.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest)
+## ⬇️ Download: [TurkceSesModu_v1.1.0-beta.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/tag/v1.1.0-beta) (beta: aircraft voices)
 
-Latest release: **https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest** → `TurkceSesModu_v1.0.zip`
+Stable release (without aircraft voices): [TurkceSesModu_v1.0.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest)
 
-This mod replaces DCS World radio communications with Turkish. It covers the tower (ATC), the player's radio calls, wingman and flight members, AWACS, tanker, JTAC, ground crew and the F-16C voice warnings (Betty). An optional tool also translates the in-game radio menu (F1–F10) and the radio subtitles into Turkish.
+This mod replaces DCS World radio communications with Turkish. It covers the tower (ATC), the player's radio calls, wingman and flight members, AWACS, tanker, JTAC, ground crew and the F-16C voice warnings (Betty). **v1.1.0-beta adds cockpit warnings for 20 more aircraft and the crew of some of them** ([list](#supported-aircraft)). An optional tool also translates the in-game radio menu (F1–F10) and the radio subtitles into Turkish.
 
 > **This mod and its voices are free; they may not be used commercially, sold, or tied to donations or advertising revenue.**
 
 > **Voice sources:**
 > - **Player pilot:** source text-to-speech by **Microsoft Edge TTS** (`edge-tts`), voice conversion by **RVC** (Retrieval-based Voice Conversion, a model trained on the developer's own voice). The Turkish lines were read with edge-tts first, then converted to the developer's voice with RVC.
 > - **Tower (ATC) and AWACS:** **Microsoft Edge TTS** (`edge-tts`; `tr-TR-AhmetNeural`, `tr-TR-EmelNeural`). No conversion.
-> - **All other roles and Betty** (wingmen, flight members, tanker, JTAC, ground crew, F-16C voice warnings): **Coqui XTTS-v2** built-in speakers, `language="tr"`. **No real person's voice was cloned.** XTTS-v2 output is covered by the **Coqui Public Model License (CPML)**: **non-commercial** use only.
-> - **Processing:** no pitch shifting. A radio filter on everything except Betty, loudness normalized to -11 LUFS (peak -1 dBTP).
+> - **All other roles and Betty** (wingmen, flight members, tanker, JTAC, ground crew, voice warnings and crew of all aircraft): **Coqui XTTS-v2** built-in speakers, `language="tr"`. **No real person's voice was cloned.** XTTS-v2 output is covered by the **Coqui Public Model License (CPML)**: **non-commercial** use only.
+> - **Processing:** no pitch shifting. Radio calls have a radio filter, cockpit warnings have none, and aircraft crew have a light intercom filter. In v1.1.0-beta every clip was raised to the highest level reachable without distortion (light compressor and true-peak limiter): -7.8 LUFS on average (v1.0: -11), peak at most -0.5 dBTP.
 > - **Quality check:** every XTTS clip was transcribed with Whisper large-v3 and compared with the target text. Proper names were matched phonetically. Failed clips were regenerated with other seeds and, if needed, a simplified spelling. No clip switches to another voice: if a clip still fails, the best take by the same speaker is used.
 > - **Stress tone:** urgent calls (I'm hit, defending, missile launch, bug out, bingo, blue on blue, abort…) are voiced by the same speaker with a faster, tenser delivery and exclamation. The most energetic of several takes was picked (signal energy, pitch variation, tempo). Tower and AWACS only speak slightly faster on urgent calls. Betty stays calm; the player pilot (RVC) keeps the same tone throughout.
 > - **Less repetition:** where the game itself picks randomly between files ("copy"/"roger", AWACS "hot" 1–4, "cannon"/"gun"), those files use different Turkish wording. Other lines cannot get random variants; see "Known limitations".
@@ -28,8 +28,10 @@ This mod replaces DCS World radio communications with Turkish. It covers the tow
 | Wingman 1 / 2 / 3 | "Kumar Dahl" (m) / "Daisy Studious" (f) / "Luis Moray" (m) |
 | Flight member 1 / 2 / 3 | "Ferran Simen" (m) / "Henriette Usha" (f) / "Zacharie Aimilios" (m) |
 | Ground crew | XTTS-v2 "Torcull Diarmuid" (male) |
+| Aircraft crew (George, Mi-8, OH-58D) | XTTS-v2 "Filip Traverse" (male), intercom filter |
+| Aircraft warnings | A different XTTS-v2 female voice per aircraft family, see "Supported aircraft" |
 
-**Tested DCS version:** 2.9.33.31054.1 (Windows 11).
+**Tested DCS version:** 2.9.33.31054.1 (Windows 11). This covers the v1.0 mods; the new aircraft voices have not been tested in game yet.
 
 **Source code:** https://github.com/Nakresss/dcs-turkce-ses-public
 
@@ -39,6 +41,9 @@ This mod replaces DCS World radio communications with Turkish. It covers the tow
 |---|---|
 | `1_Sesler/` | 7 voice mods, one folder each, OvGME/JSGME compatible |
 | `2_TelsizMenusu_Istege_Bagli/` | `TurkceMenuYamasi.exe` + `telsiz_tr.csv` (this mod's translations only) |
+| `3_Ucaklar/` | Voices of aircraft whose lines come from game files or the manual (9 mods) |
+| `4_Ucaklar_Deneysel/` | Experimental: aircraft translated from file names only (6 mods, names end in `_DENEYSEL`) |
+| `test_ucaklar.md` | Test guide: how to trigger each warning |
 | `LICENSE`, `LICENSE_CPML.txt` | Per-component license and the full Coqui Public Model License 1.0.0 text |
 
 | Mod | Covers |
@@ -53,17 +58,61 @@ This mod replaces DCS World radio communications with Turkish. It covers the tow
 
 Each mod works on its own, so you can install only the ones you want.
 
+## Supported aircraft
+
+Radio calls (tower, AWACS, wingmen…) are Turkish in every aircraft. This table lists the aircraft's **own** voices. Numbers are file counts.
+
+| Aircraft | Warnings | Crew | Menu | Status | Mod and voice |
+|---|---|---|---|---|---|
+| F-16C | 13 | – | ✔ | ✅ tested in game in v1.0 | `TurkceSesModu`, "Suad Qasim" |
+| F/A-18C | 24 (10 confirmed) | – | ✔ | 🟡 needs testing | `TurkceSesModu_FA18C`, "Camilla Holmström" |
+| AH-64D | 177 | George: 490 | ✔ | 🟡 needs testing | `TurkceSesModu_AH64D`, "Nova Hogarth"; `TurkceSesModu_AH64D_George` |
+| MiG-29A Fulcrum | 104 | – | ✔ | 🟡 needs testing | `TurkceSesModu_MiG29A`, "Asya Anara" |
+| F-15C, Su-25, Su-25T, Su-27, Su-33, MiG-29 (FC) | 43, shared | – | Su-25T ✔, others common entries | 🟡 needs testing | `TurkceSesModu_FC_Ortak`, "Gracie Wise" |
+| A-10A, A-10C, A-10C II | 8 each | – | common entries | 🟡 needs testing | `TurkceSesModu_A10`, "Badr Odhiambo" |
+| Ka-50, Ka-50 III | 45 each | – | common entries | 🟡 needs testing | `TurkceSesModu_Ka50`, "Vjollca Johnnie" |
+| Mi-8MTV2 | 38 | 282 (checklist, procedures, sling load) | common entries | 🟡 needs testing | `TurkceSesModu_Mi8`, "Tanja Adelina"; `TurkceSesModu_Mi8_Murettebat` |
+| Mi-24P | 34 | none (no Petrovich speech visible) | common entries | 🧪 experimental | `TurkceSesModu_Mi24P_DENEYSEL`, "Alexandra Hisakawa" |
+| CH-47F | 74 | – | common entries | 🧪 experimental | `TurkceSesModu_CH47F_DENEYSEL`, "Alma María" |
+| OH-58D | 58 | AI copilot: 107 | common entries | 🧪 experimental | `TurkceSesModu_OH58D_DENEYSEL`, "Barbora MacLean"; `TurkceSesModu_OH58D_Murettebat_DENEYSEL` |
+| C-130J | 40 | – | common entries | 🧪 experimental | `TurkceSesModu_C130J_DENEYSEL`, "Rosemary Okafor" |
+| F-15E | 15 | – | common entries | 🧪 experimental | `TurkceSesModu_F15E_DENEYSEL`, "Sofia Hellen" |
+
+- **Menu:** ✔ the aircraft's own radio menu is translated. "Common entries": if the aircraft's language file exists on your PC, the patch tool translates the shared menu entries there; a few aircraft-specific lines may stay in English.
+- **Where the text comes from:** each line's confidence is listed in the CSVs under [`satirlar/ucaklar/`](https://github.com/Nakresss/dcs-turkce-ses-public/tree/main/satirlar/ucaklar).
+  - `KESİN` (confirmed): the original text is written in a game script or the manual.
+  - `KESİN-ANLAM` (meaning confirmed): a game script calls the file by a self-explanatory key, but the original sentence is not visible. All George lines are in this group.
+  - `TAHMİN` (guess): translated from the file name only.
+
+> ⚠️ **Experimental aircraft:** I do not own the aircraft in `4_Ucaklar_Deneysel`. Their lines were translated from file names and have never been tried in game. Expect wrong lines, lines that stay in English, or lines that do not play. If something goes wrong, just delete that mod folder.
+
+**Please help:** try your aircraft and send an [aircraft test report](https://github.com/Nakresss/dcs-turkce-ses-public/issues/new?template=ucak_test_raporu.yml) (English is fine). How to trigger the warnings: **[Test guide](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/test_ucaklar.md)**.
+
+## Unsupported aircraft
+
+| Aircraft | Reason |
+|---|---|
+| TF-51D, P-51D, P-47D, Spitfire, Mosquito, Bf 109K-4, Fw 190A-8, Fw 190D-9, F4U-1D, La-7, MiG-15bis, F-86F, F-5E (including the FC versions of these three), L-39, UH-1H, Yak-52, F-104, Mirage F1 | Their sound lists contain no speech, only engine sounds, switches and warning tones. |
+| F-100D | It has only 12 ground crew files, and their names (`crew_01`…) do not show what is said. |
+| F-14, F-4E, AJS37 (Heatblur); M-2000C, AV-8B, MiG-19P (RAZBAM); MiG-21bis, Christen Eagle II (Magnitude 3); JF-17 (Deka); C-101 (AvioDev); SA342 (Polychop); MB-339 (IndiaFoxtEcho); I-16 (OctopusG); Hawk (VEAO) | Third-party modules: their cockpit sounds are not in the game's shared file lists, and I do not have the modules installed. |
+
+Radio calls are still Turkish in these aircraft.
+
 ## Installation
 
-**⬇️ Download:** [TurkceSesModu_v1.0.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest)
+**⬇️ Download:** [TurkceSesModu_v1.1.0-beta.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/tag/v1.1.0-beta)
 
 ### 1. Voices (game files are not touched)
 
 - **Manual:**
-  1. Each mod folder in `1_Sesler` contains a `Mods` folder.
+  1. Each mod folder in `1_Sesler` contains a `Mods` folder. Install your aircraft's mod from `3_Ucaklar` or `4_Ucaklar_Deneysel` the same way.
   2. Copy that `Mods` folder into `%USERPROFILE%\Saved Games\DCS\` and merge it with the existing one.
   3. Check the result: `Saved Games\DCS\Mods\resource\TurkceSesModu_ATC\entry.lua`, and so on for each mod.
 - **OvGME / JSGME:** copy the mod folders into your OvGME mods directory, with `Saved Games\DCS` as the target, then enable them.
+
+If v1.0 is installed, overwrite the folders with the same names; the `1_Sesler` lines are the same, only louder.
+
+> **If the voices are still too quiet**, raise the Radio/Cockpit level in DCS → Options → Audio. In the F-16C, turn up the COMM1/COMM2 knobs on the AUDIO panel.
 
 To check the install, look in `Saved Games\DCS\Logs\dcs.log` for lines starting with `Added sound path: ...TurkceSesModu_...`.
 
@@ -78,11 +127,12 @@ What the tool changes:
 - **Translated entries only:** in the game's language files, it sets Turkish translations only for the msgids listed in `telsiz_tr.csv`. Every other entry is left unchanged. The files are:
   - `l10n\<lang>\LC_MESSAGES\dcs.mo`
   - `l10n\<lang>\LC_MESSAGES\speeches.mo`
-  - `Mods\aircraft\F-16C\l10n\<lang>\...\messages.mo`
+  - `Mods\aircraft\<aircraft>\l10n\<lang>\...\messages.mo` for the aircraft installed on your PC
 - **Backup:** the original files are first backed up to `C:\ProgramData\TurkceMenuYamasi\`.
 - **Main menu stays English:** the main menu, options and mission editor stay in English. Generic words that also appear there (On/Off, Formation, Wingman…) are not translated in the shared file.
-  - The F-16C reads its radio menu from its own file, so it gets an almost fully Turkish menu.
-  - Other aircraft may show some of those generic words in English.
+  - Aircraft read their radio menu from their own file first, so the F-16C, F/A-18C, AH-64D, MiG-29A, Su-25T and TF-51D get an almost fully Turkish menu.
+  - In other aircraft the common menu entries are translated; a few aircraft-specific lines may stay in English.
+  - An aircraft without a language file is skipped and no new file is created. If you install an aircraft later, press **Yükle** again (automatic re-patch does this for you).
 - **Status:** **Durum** (Status) shows which files are currently patched.
 
 **After every DCS update or repair**, the language files revert to the originals. Run the tool again and press **Yükle**. The updated file is backed up as the new original.
@@ -95,7 +145,7 @@ What the tool changes:
 - The task runs silently (no window) **at logon** (after 2 minutes) and **every hour**.
 
 Each run:
-1. Compares the SHA-256 of the 3 patched language files with the recorded values.
+1. Compares the SHA-256 of the patched language files with the recorded values.
 2. Does nothing if they are still patched.
 3. If a DCS update replaced a file, it **backs up the new file as the new original** and patches it again.
 4. **While DCS is running** (DCS.exe present), it does not touch any file. It waits up to 50 minutes for the game to close, otherwise retries next hour.
@@ -114,8 +164,8 @@ Every run is logged to `C:\ProgramData\TurkceMenuYamasi\otomatik.log`.
 - The source code is open: [`menu_yamasi/yamala.py`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/menu_yamasi/yamala.py).
 - You can build the exe yourself from source ([`menu_yamasi/README.md`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/menu_yamasi/README.md)) or run it with Python instead: `python yamala.py`.
 - SHA-256 of the exe in this release:
-  `40593c0ef38540a9a9c2980444ec9db53ca48d982316d814412afe975bd6d350`
-  VirusTotal scan: https://www.virustotal.com/gui/file/40593c0ef38540a9a9c2980444ec9db53ca48d982316d814412afe975bd6d350
+  `a85b3ea552d01ef5efcaca1332a768fa0238b0ef5574473ef69b72c94c55a7e4`
+  (TurkceMenuYamasi 1.1.0. You can search for this value on VirusTotal or upload the exe yourself.)
 
 To check on Windows: `Get-FileHash .\TurkceMenuYamasi.exe -Algorithm SHA256`
 
@@ -229,6 +279,10 @@ The same table is in the source repository as [`satirlar/cagri_adlari.csv`](http
 
 ## Known limitations
 
+- **New aircraft voices (v1.1.0-beta)** have not been tested in game yet. The game reading such voices from a `Saved Games` mod is confirmed for the F-16C and expected for the others.
+- **Russian voice folder:** in Russian aircraft and the Mi-8 the game may use the Russian folder, depending on the cockpit language or country. The aircraft mods put the same Turkish clips there too, so you hear Turkish with the native language setting as well.
+- **Loudness:** after the level increase, the automatic check (Whisper) scored 334 of 5589 unique clips lower than before, mostly single words or very short clips. Please report any clip you cannot understand.
+- **FC aircraft:** the game files do not say which of the 43 shared warnings each aircraft uses.
 - **Voice set:** the role mods cover the English (ENG) speech set, with flight members in the USA accent only.
 - **Weapon and system names:** codes are read with Turkish letter names (GBU-12 → "ge be u on iki"). Named weapons are spelled phonetically (Maverik, Harm, Harpun, Ceysov…).
 - **Callsigns:** the AWACS, tanker and JTAC callsigns were compiled from the known names. A `can't load wave` line in `dcs.log` shows any file that is still missing.
@@ -247,7 +301,7 @@ The license is per component; see `LICENSE`:
 | Component | License |
 |---|---|
 | Translations, CSV files, documentation, player-pilot RVC voice | CC BY-NC-SA 4.0 |
-| XTTS-v2 voices (Betty, wingmen, flight members, tanker, JTAC, ground crew) | Coqui Public Model License 1.0.0, non-commercial use only; not relicensed. Full text: `LICENSE_CPML.txt` |
+| XTTS-v2 voices (all aircraft warnings and crew, wingmen, flight members, tanker, JTAC, ground crew) | Coqui Public Model License 1.0.0, non-commercial use only; not relicensed. Full text: `LICENSE_CPML.txt` |
 | Microsoft Edge TTS voices (tower, AWACS) and the player voice's source reading | Microsoft's terms of service; this package grants no separate license |
 | TurkceMenuYamasi (source code and exe) | MIT |
 

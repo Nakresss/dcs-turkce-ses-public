@@ -1,18 +1,18 @@
-# Türkçe Ses Modu v1.0 (DCS World)
+# Türkçe Ses Modu v1.1.0-beta (DCS World)
 
-## ⬇️ İndir: [TurkceSesModu_v1.0.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest)
+## ⬇️ İndir: [TurkceSesModu_v1.1.0-beta.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/tag/v1.1.0-beta) (beta: uçak sesleri)
 
-En güncel sürüm: **https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest** → `TurkceSesModu_v1.0.zip`
+Kararlı sürüm (uçak sesleri olmadan): [TurkceSesModu_v1.0.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest)
 
-DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilotun telsiz çağrıları, kanat adamı ve uçuş üyeleri, AWACS, tanker, JTAC, yer ekibi ve F-16C sesli uyarıları (Betty). İsteğe bağlı olarak oyun içi telsiz menüsünü (F1–F10) ve telsiz altyazılarını da Türkçe yapar.
+DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilotun telsiz çağrıları, kanat adamı ve uçuş üyeleri, AWACS, tanker, JTAC, yer ekibi ve F-16C sesli uyarıları (Betty). **v1.1.0-beta ile 20 uçağın kokpit uyarıları ve bazı uçakların mürettebatı eklendi** ([liste](#desteklenen-uçaklar)). İsteğe bağlı olarak oyun içi telsiz menüsünü (F1–F10) ve telsiz altyazılarını da Türkçe yapar.
 
 > **Bu mod ve içerdiği sesler ücretsizdir; ticari olarak kullanılamaz, satılamaz, bağış veya reklam geliriyle ilişkilendirilemez.**
 
 > **Ses kaynakları:**
 > - **Oyuncu pilotu:** kaynak metin okuma **Microsoft Edge TTS** (`edge-tts`), ses dönüşümü **RVC** (Retrieval-based Voice Conversion, geliştiricinin kendi sesiyle eğitilmiş model). Türkçe cümleler önce edge-tts ile okundu, sonra RVC ile geliştiricinin sesine dönüştürüldü.
 > - **Kule (ATC) ve AWACS:** **Microsoft Edge TTS** (`edge-tts`; `tr-TR-AhmetNeural`, `tr-TR-EmelNeural`). Dönüşüm yok.
-> - **Diğer roller ve Betty** (kanat adamları, uçuş üyeleri, tanker, JTAC, yer ekibi, F-16C sesli uyarıları): **Coqui XTTS-v2**'nin hazır (yerleşik) konuşmacıları, `language="tr"`. **Hiç kimsenin gerçek sesi klonlanmadı.** XTTS-v2 sesleri **Coqui Public Model License (CPML)** kapsamındadır: yalnızca **ticari olmayan** kullanım.
-> - Hiçbir seste ton/perde değişikliği yapılmadı. Betty dışındaki seslere telsiz efekti eklendi. Ses seviyesi -11 LUFS'e (tepe -1 dBTP) ayarlandı.
+> - **Diğer roller ve Betty** (kanat adamları, uçuş üyeleri, tanker, JTAC, yer ekibi, bütün uçakların sesli uyarıları ve mürettebatı): **Coqui XTTS-v2**'nin hazır (yerleşik) konuşmacıları, `language="tr"`. **Hiç kimsenin gerçek sesi klonlanmadı.** XTTS-v2 sesleri **Coqui Public Model License (CPML)** kapsamındadır: yalnızca **ticari olmayan** kullanım.
+> - Hiçbir seste ton/perde değişikliği yapılmadı. Telsizdeki seslere telsiz efekti eklendi; kokpit uyarılarında efekt yok, mürettebatta hafif interkom filtresi var. Bütün sesler v1.1.0-beta'da bozulma olmadan çıkılabilen en yüksek seviyeye yükseltildi: hafif kompresör ve true-peak sınırlayıcı, ortalama -7,8 LUFS (v1.0: -11), tepe en çok -0,5 dBTP.
 > - Her XTTS kaydı Whisper large-v3 ile yazıya dökülüp hedef metinle karşılaştırıldı (özel isimlerde fonetik eşleştirmeyle). Geçemeyen kayıt farklı seed ile, gerekirse sadeleştirilmiş okunuşla yeniden üretildi. Hiçbir kayıt başka bir sese geçmez: yine geçemeyen kayıtta aynı konuşmacının en iyi denemesi kullanıldı.
 > - **Stres tonu:** Acil telsiz çağrıları (vuruldum, savunmadayım, füze atışı, çekiliyorum, dönüş yakıtı, dost ateşi, iptal…) aynı konuşmacıyla daha hızlı ve daha gergin bir tonla, ünlemle üretildi. Birkaç deneme arasından en enerjik olanı (ses enerjisi, perde değişkenliği, tempo) seçildi. Kule ve AWACS'ta yalnızca konuşma hızı hafifçe artırıldı. Betty sakin, oyuncu pilotunun (RVC) sesi her durumda aynı tondadır.
 > - **Daha az tekrar:** Oyun bazı çağrılarda birkaç dosya arasından kendisi rastgele seçer ("copy"/"roger", AWACS "hot" 1–4, "cannon"/"gun"). Bu dosyalar farklı Türkçe ifadelerle seslendirildi ("Anlaşıldı" / "Tamamdır", "sıcak" / "sıcak geliyor" / "burnu size dönük" / "üstünüze geliyor"). Başka dosyalara rastgele varyasyon eklenemez; nedeni "Bilinen sınırlar"da.
@@ -30,8 +30,10 @@ DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilot
 | Kanat adamı 1 / 2 / 3 | XTTS-v2 "Kumar Dahl" (erkek) / "Daisy Studious" (kadın) / "Luis Moray" (erkek) |
 | Uçuş üyesi 1 / 2 / 3 | XTTS-v2 "Ferran Simen" (erkek) / "Henriette Usha" (kadın) / "Zacharie Aimilios" (erkek) |
 | Yer ekibi | XTTS-v2 "Torcull Diarmuid" (erkek) |
+| Uçak mürettebatı (George, Mi-8, OH-58D) | XTTS-v2 "Filip Traverse" (erkek), interkom filtresi |
+| Uçak uyarıları | Her uçak ailesinde ayrı bir XTTS-v2 kadın sesi; "Desteklenen uçaklar" tablosunda |
 
-**Test edilen DCS sürümü:** 2.9.33.31054.1 (Windows 11).
+**Test edilen DCS sürümü:** 2.9.33.31054.1 (Windows 11). Bu test v1.0 modlarını kapsar; yeni uçak sesleri oyunda henüz denenmedi.
 
 **Kaynak kodu:** https://github.com/Nakresss/dcs-turkce-ses-public
 
@@ -41,6 +43,9 @@ DCS World'deki telsiz konuşmalarını Türkçe yapar. Kapsam: kule (ATC), pilot
 |---|---|
 | `1_Sesler/` | 7 ses modu. Her biri ayrı klasörde ve OvGME/JSGME uyumlu. |
 | `2_TelsizMenusu_Istege_Bagli/` | `TurkceMenuYamasi.exe` ve `telsiz_tr.csv` (yalnızca bu modun çevirileri) |
+| `3_Ucaklar/` | Metni oyun dosyalarından ya da kılavuzdan alınan uçakların sesleri (9 mod) |
+| `4_Ucaklar_Deneysel/` | Metni yalnızca dosya adından çevrilen uçaklar (6 mod, adı `_DENEYSEL` ile biter) |
+| `test_ucaklar.md` | Test rehberi: hangi uyarı nasıl tetiklenir |
 | `LICENSE`, `LICENSE_CPML.txt` | Parçalı lisans ve Coqui Public Model License 1.0.0 tam metni |
 
 Ses modları:
@@ -57,14 +62,54 @@ Ses modları:
 
 Her mod tek başına çalışır; istediğinizi kurabilirsiniz.
 
+## Desteklenen uçaklar
+
+Telsiz konuşmaları (kule, AWACS, kanat adamı…) bütün uçaklarda Türkçedir. Aşağıdaki tablo uçağın **kendi** seslerini gösterir. Sayılar dosya sayısıdır.
+
+| Uçak | Uyarılar | Mürettebat | Menü | Durum | Mod ve ses |
+|---|---|---|---|---|---|
+| F-16C | 13 | – | ✔ | ✅ v1.0'da oyunda test edildi | `TurkceSesModu`, "Suad Qasim" |
+| F/A-18C | 24 (10 kesin) | – | ✔ | 🟡 test bekliyor | `TurkceSesModu_FA18C`, "Camilla Holmström" |
+| AH-64D | 177 | George: 490 | ✔ | 🟡 test bekliyor | `TurkceSesModu_AH64D`, "Nova Hogarth"; `TurkceSesModu_AH64D_George` |
+| MiG-29A Fulcrum | 104 | – | ✔ | 🟡 test bekliyor | `TurkceSesModu_MiG29A`, "Asya Anara" |
+| F-15C, Su-25, Su-25T, Su-27, Su-33, MiG-29 (FC) | 43, ortak | – | Su-25T ✔, diğerleri ortak metinler | 🟡 test bekliyor | `TurkceSesModu_FC_Ortak`, "Gracie Wise" |
+| A-10A, A-10C, A-10C II | 8'er | – | ortak metinler | 🟡 test bekliyor | `TurkceSesModu_A10`, "Badr Odhiambo" |
+| Ka-50, Ka-50 III | 45'er | – | ortak metinler | 🟡 test bekliyor | `TurkceSesModu_Ka50`, "Vjollca Johnnie" |
+| Mi-8MTV2 | 38 | 282 (kontrol listesi, işlemler, dış yük) | ortak metinler | 🟡 test bekliyor | `TurkceSesModu_Mi8`, "Tanja Adelina"; `TurkceSesModu_Mi8_Murettebat` |
+| Mi-24P | 34 | yok (Petrovich'in konuşması görünmüyor) | ortak metinler | 🧪 deneysel | `TurkceSesModu_Mi24P_DENEYSEL`, "Alexandra Hisakawa" |
+| CH-47F | 74 | – | ortak metinler | 🧪 deneysel | `TurkceSesModu_CH47F_DENEYSEL`, "Alma María" |
+| OH-58D | 58 | Yardımcı pilot: 107 | ortak metinler | 🧪 deneysel | `TurkceSesModu_OH58D_DENEYSEL`, "Barbora MacLean"; `TurkceSesModu_OH58D_Murettebat_DENEYSEL` |
+| C-130J | 40 | – | ortak metinler | 🧪 deneysel | `TurkceSesModu_C130J_DENEYSEL`, "Rosemary Okafor" |
+| F-15E | 15 | – | ortak metinler | 🧪 deneysel | `TurkceSesModu_F15E_DENEYSEL`, "Sofia Hellen" |
+
+- **Menü:** ✔ uçağın kendi telsiz menüsü çevrildi. "Ortak metinler": yama aracı, uçağın dil dosyası bilgisayarınızda varsa ortak menü metinlerini orada da Türkçe yapar; uçağa özel birkaç satır İngilizce kalabilir.
+- **Metnin kaynağı:** her satırın güveni [`satirlar/ucaklar/`](https://github.com/Nakresss/dcs-turkce-ses-public/tree/main/satirlar/ucaklar) altındaki CSV'lerde yazılıdır.
+  - `KESİN`: özgün metin oyun betiğinde ya da kılavuzda yazılı.
+  - `KESİN-ANLAM`: oyun betiği dosyayı anlamı açık bir adla çağırıyor, ama özgün cümle görünmüyor. George'un bütün satırları böyledir.
+  - `TAHMİN`: yalnızca dosya adından çevrildi.
+
+> ⚠️ **Deneysel uçaklar:** `4_Ucaklar_Deneysel` içindeki uçaklar bende kurulu değil. Metinleri dosya adlarından çevrildi ve oyunda hiç denenmedi. Yanlış cümle, İngilizce kalan ya da hiç çalmayan ses olabilir. Sorun yaşarsanız ilgili mod klasörünü silmek yeter.
+
+**Yardım edin:** uçağınızı deneyip [uçak test raporu](https://github.com/Nakresss/dcs-turkce-ses-public/issues/new?template=ucak_test_raporu.yml) gönderin. Uyarıların nasıl tetikleneceği: **[Test rehberi](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/test_ucaklar.md)**.
+
+## Desteklenmeyen uçaklar
+
+| Uçaklar | Neden |
+|---|---|
+| TF-51D, P-51D, P-47D, Spitfire, Mosquito, Bf 109K-4, Fw 190A-8, Fw 190D-9, F4U-1D, La-7, MiG-15bis, F-86F, F-5E (bu üçünün FC sürümleri de), L-39, UH-1H, Yak-52, F-104, Mirage F1 | Dosya listelerinde konuşma yok; yalnızca motor, düğme ve uyarı tonları var. |
+| F-100D | Yalnızca 12 yer ekibi dosyası var ve adları (`crew_01`…) ne söylendiğini göstermiyor. |
+| F-14, F-4E, AJS37 (Heatblur); M-2000C, AV-8B, MiG-19P (RAZBAM); MiG-21bis, Christen Eagle II (Magnitude 3); JF-17 (Deka); C-101 (AvioDev); SA342 (Polychop); MB-339 (IndiaFoxtEcho); I-16 (OctopusG); Hawk (VEAO) | Üçüncü parti modüller: kokpit sesleri oyunun ortak dosya listelerinde görünmüyor, modüller de bende kurulu değil. |
+
+Bu uçaklarda da telsiz konuşmaları Türkçedir.
+
 ## Kurulum
 
-**⬇️ İndir:** [TurkceSesModu_v1.0.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/latest)
+**⬇️ İndir:** [TurkceSesModu_v1.1.0-beta.zip](https://github.com/Nakresss/dcs-turkce-ses-public/releases/tag/v1.1.0-beta)
 
 ### 1. Sesler (oyun dosyalarına dokunmaz)
 
 **Elle kurulum:**
-1. `1_Sesler` içindeki her mod klasörünü açın. İçinde `Mods` adlı bir klasör var.
+1. `1_Sesler` içindeki her mod klasörünü açın. Uçağınızın modunu `3_Ucaklar` ya da `4_Ucaklar_Deneysel` içinden aynı yolla kurun. İçinde `Mods` adlı bir klasör var.
 2. Bu `Mods` klasörünü `%USERPROFILE%\Saved Games\DCS\` içine kopyalayın; mevcut `Mods` klasörüyle birleşsin.
 3. Sonuç şöyle görünmeli: `Saved Games\DCS\Mods\resource\TurkceSesModu_ATC\entry.lua` …
 
@@ -72,6 +117,10 @@ Her mod tek başına çalışır; istediğinizi kurabilirsiniz.
 1. Mod klasörlerini (ör. `TurkceSesModu_ATC`) OvGME'nin mod klasörüne kopyalayın.
 2. Hedef klasör `Saved Games\DCS` olsun.
 3. Modu etkinleştirin.
+
+v1.0 kuruluysa aynı adlı klasörlerin üzerine yazın; `1_Sesler` modlarının sözleri aynıdır, yalnızca sesleri daha yüksektir.
+
+> **Sesler hâlâ kısık gelirse** DCS → Seçenekler → Ses'ten Radio/Cockpit seviyesini artırın; F-16C'de AUDIO panelindeki COMM1/COMM2 düğmelerini açın.
 
 Kurulumu doğrulamak için DCS'i açın. `Saved Games\DCS\Logs\dcs.log` içinde `Added sound path: ...TurkceSesModu_...` satırları görünmeli.
 
@@ -83,9 +132,10 @@ Kurulumu doğrulamak için DCS'i açın. `Saved Games\DCS\Logs\dcs.log` içinde 
 4. **Yükle**'ye basın.
 
 **Araç ne yapar?**
-- Oyunun dil dosyalarında (`l10n\<dil>\LC_MESSAGES\dcs.mo`, `speeches.mo` ve `Mods\aircraft\F-16C\l10n\<dil>\...\messages.mo`) **yalnızca** `telsiz_tr.csv` içindeki metinleri Türkçe yapar. Diğer her şey olduğu gibi kalır.
+- Oyunun dil dosyalarında (`l10n\<dil>\LC_MESSAGES\dcs.mo`, `speeches.mo` ve bilgisayarınızda kurulu uçakların `Mods\aircraft\<uçak>\l10n\<dil>\...\messages.mo` dosyaları) **yalnızca** `telsiz_tr.csv` içindeki metinleri Türkçe yapar. Diğer her şey olduğu gibi kalır.
 - Orijinal dosyaları önce `C:\ProgramData\TurkceMenuYamasi\` altına yedekler.
-- Ana menü, ayarlar ve görev editörü İngilizce kalır. Bu ekranlarda da geçen genel kelimeler (On/Off, Formation, Wingman…) ortak dosyada çevrilmez. F-16C'nin telsiz menüsü kendi dosyasından okunduğu için F-16C'de menünün tamamına yakını Türkçedir. Diğer uçaklarda bu genel kelimeler İngilizce kalabilir.
+- Ana menü, ayarlar ve görev editörü İngilizce kalır. Bu ekranlarda da geçen genel kelimeler (On/Off, Formation, Wingman…) ortak dosyada çevrilmez. Uçakların telsiz menüsü önce kendi dosyasından okunduğu için F-16C, F/A-18C, AH-64D, MiG-29A, Su-25T ve TF-51D'de menünün tamamına yakını Türkçedir. Diğer uçaklarda ortak menü metinleri çevrilir, uçağa özel birkaç satır İngilizce kalabilir.
+- Bir uçağın dil dosyası yoksa o uçak atlanır; yeni dosya oluşturulmaz. Sonradan uçak kurarsanız yeniden **Yükle**'ye basın (otomatik yama bunu kendisi yapar).
 - **Durum** düğmesi hangi dosyanın yamalı olduğunu gösterir.
 
 **DCS güncellemesinden sonra:**
@@ -102,7 +152,7 @@ Kurulumu doğrulamak için DCS'i açın. `Saved Games\DCS\Logs\dcs.log` içinde 
 - Görev **oturum açılışında** (2 dk sonra) ve **saatte bir** sessizce çalışır; pencere açmaz.
 
 Görev her çalıştığında:
-1. Yamalı 3 dil dosyasının SHA-256 özetini kurulumdaki kayıtla karşılaştırır.
+1. Yamalı dil dosyalarının SHA-256 özetini kurulumdaki kayıtla karşılaştırır.
 2. Dosyalar yamalıysa hiçbir şey yapmaz.
 3. DCS güncellemesi dosyayı değiştirmişse yeni dosyayı **yeni orijinal olarak yedekler** ve yeniden yamalar.
 4. **DCS açıksa** (DCS.exe çalışıyorsa) dosyalara dokunmaz. Oyunun kapanmasını en çok 50 dakika bekler; kapanmazsa bir sonraki saatte yeniden dener.
@@ -121,8 +171,8 @@ Her işlem `C:\ProgramData\TurkceMenuYamasi\otomatik.log` dosyasına kaydedilir.
 - Kaynak kodu açıktır: [`menu_yamasi/yamala.py`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/menu_yamasi/yamala.py).
 - İsteyen exe'yi kaynaktan kendisi derleyebilir ([`menu_yamasi/README.md`](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/menu_yamasi/README.md)) ya da exe yerine Python ile çalıştırabilir: `python yamala.py`.
 - Bu sürümdeki exe'nin SHA-256 değeri:
-  `40593c0ef38540a9a9c2980444ec9db53ca48d982316d814412afe975bd6d350`
-  VirusTotal taraması: https://www.virustotal.com/gui/file/40593c0ef38540a9a9c2980444ec9db53ca48d982316d814412afe975bd6d350
+  `a85b3ea552d01ef5efcaca1332a768fa0238b0ef5574473ef69b72c94c55a7e4`
+  (TurkceMenuYamasi 1.1.0. VirusTotal'de bu değeri aratabilir ya da exe'yi kendiniz yükleyip taratabilirsiniz.)
 
 Windows'ta kontrol için: `Get-FileHash .\TurkceMenuYamasi.exe -Algorithm SHA256`
 
@@ -138,6 +188,10 @@ Windows'ta kontrol için: `Get-FileHash .\TurkceMenuYamasi.exe -Algorithm SHA256
 | Tanker | Temasa izin verildi. | [tanker_temasa_izin.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/tanker_temasa_izin.ogg) |
 | JTAC | Atışa serbest. | [jtac_atisa_serbest.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/jtac_atisa_serbest.ogg) |
 | Acil mesaj (kanat adamı 1) | Füze atışı! | [acil_fuze_atisi.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/acil_fuze_atisi.ogg) |
+| F/A-18C uyarısı | Sol motor yangını! Sol motor yangını! | [fa18c_sol_motor_yangini.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/fa18c_sol_motor_yangini.ogg) |
+| MiG-29A uyarısı | İrtifa! İrtifa! | [mig29a_irtifa.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/mig29a_irtifa.ogg) |
+| AH-64D uyarısı | Birinci motor yangını! | [ah64d_motor_yangini.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/ah64d_motor_yangini.ogg) |
+| AH-64D George | Yer hedefi tespit edildi. | [ah64d_george.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/ah64d_george.ogg) |
 | Oyuncu pilotu (RVC) | Kalkış izni istiyorum. | [oyuncu_kalkis_izni.ogg](https://github.com/Nakresss/dcs-turkce-ses-public/blob/main/docs/ornekler/oyuncu_kalkis_izni.ogg) |
 
 <!-- Ekran görüntüsü: telsiz menüsünün Türkçe hâli buraya eklenecek. -->
@@ -236,6 +290,10 @@ Aynı tablo `telsiz_tr.csv` ile birlikte kaynak depoda [`satirlar/cagri_adlari.c
 
 ## Bilinen sınırlar
 
+- Yeni uçak sesleri (v1.1.0-beta) oyunda henüz test edilmedi. Oyunun bu sesleri `Saved Games` modundan okuduğu F-16C'de doğrulandı, diğer uçaklarda beklenen davranıştır.
+- Rus uçaklarında ve Mi-8'de oyun, kokpit dili ya da ülke ayarına göre Rusça klasörü de kullanır. Uçak modları aynı Türkçe sesi bu klasörlere de koyar; bu yüzden mod kuruluyken yerel dil ayarında da Türkçe duyarsınız.
+- Ses yükseltmesinden sonra otomatik kontrolde (Whisper) 5589 farklı sesin 334'ü, yükseltme öncesinden düşük puan aldı; çoğu tek kelimelik ya da çok kısa ses. Anlaşılmayan bir ses duyarsanız bildirin.
+- FC uçaklarının 43 ortak uyarısından hangisini hangi uçağın kullandığı oyun dosyalarında yazmıyor.
 - Rol modları yalnızca İngilizce (ENG) konuşma setini ve USA aksanlı uçuş üyelerini kapsar.
 - Silah ve sistem kodları Türkçe harflerle okunur (GBU-12 → "ge be u on iki"). Adıyla anılanlar fonetik yazılır (Maverik, Harm, Harpun, Ceysov…).
 - AWACS, tanker ve JTAC çağrı adlarının listesi bilinen adlardan derlendi. Oyunda İngilizce kalan bir ad duyarsanız `dcs.log` içinde `can't load wave` satırı eksik dosyayı gösterir.
@@ -256,7 +314,7 @@ Lisans parçalıdır; ayrıntılar `LICENSE` dosyasında:
 | Bileşen | Lisans |
 |---|---|
 | Çeviriler, CSV'ler, belgeler, oyuncu pilotunun RVC sesi | CC BY-NC-SA 4.0 |
-| XTTS-v2 sesleri (Betty, kanat adamları, uçuş üyeleri, tanker, JTAC, yer ekibi) | Coqui Public Model License 1.0.0, yalnızca ticari olmayan kullanım; başka lisansla yeniden lisanslanmaz. Tam metin: `LICENSE_CPML.txt` |
+| XTTS-v2 sesleri (bütün uçak uyarıları ve mürettebat, kanat adamları, uçuş üyeleri, tanker, JTAC, yer ekibi) | Coqui Public Model License 1.0.0, yalnızca ticari olmayan kullanım; başka lisansla yeniden lisanslanmaz. Tam metin: `LICENSE_CPML.txt` |
 | Microsoft Edge TTS sesleri (kule, AWACS) ve oyuncu sesinin kaynak okuması | Microsoft'un hizmet şartları; bu paket ayrı bir lisans vermez |
 | TurkceMenuYamasi (kaynak kod ve exe) | MIT |
 

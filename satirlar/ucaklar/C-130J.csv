@@ -1,0 +1,41 @@
+﻿dcs_yolu;orijinal;turkce;okunus;guven
+Effects/Cockpit/1000_to_go.ogg;1000 to go;Bin fite kaldı.;Bin fite kaldı.;TAHMİN
+Effects/Cockpit/Herc_AlertAutoThrottle.ogg;Herc AlertAutoThrottle;Otomatik gaz!;Otomatik gaz!;TAHMİN
+Effects/Cockpit/Herc_AlertTooLowFlaps.ogg;Herc AlertTooLowFlaps;Çok alçak, flaplar!;Çok alçak, flaplar!;TAHMİN
+Effects/Cockpit/alert_bank_angle.ogg;alert bank angle;Yatış açısı! Yatış açısı!;Yatış açısı! Yatış açısı!;TAHMİN
+Effects/Cockpit/alert_pullup.ogg;alert pullup;Burnu kaldır!;Burnu kaldır!;TAHMİN
+Effects/Cockpit/alert_stall.ogg;alert stall;Perdövites! Perdövites!;Perdövites! Perdövites!;TAHMİN
+Effects/Cockpit/altitude.ogg;altitude;İrtifa!;İrtifa!;TAHMİN
+Effects/Cockpit/autopilot.ogg;autopilot;Otomatik pilot!;Otomatik pilot!;TAHMİN
+Effects/Cockpit/autothrust.ogg;autothrust;Otomatik gaz!;Otomatik gaz!;TAHMİN
+Effects/Cockpit/check_alt.ogg;check alt;İrtifayı kontrol et!;İrtifayı kontrol et!;TAHMİN
+Effects/Cockpit/conflict.ogg;conflict;Trafik çatışması!;Trafik çatışması!;TAHMİN
+Effects/Cockpit/dont_sink.ogg;dont sink;Alçalma!;Alçalma!;TAHMİN
+Effects/Cockpit/engine_1_fail.ogg;engine 1 fail;Birinci motor arızası!;Birinci motor arızası!;TAHMİN
+Effects/Cockpit/engine_2_fail.ogg;engine 2 fail;İkinci motor arızası!;İkinci motor arızası!;TAHMİN
+Effects/Cockpit/engine_3_fail.ogg;engine 3 fail;Üçüncü motor arızası!;Üçüncü motor arızası!;TAHMİN
+Effects/Cockpit/engine_4_fail.ogg;engine 4 fail;Dördüncü motor arızası!;Dördüncü motor arızası!;TAHMİN
+Effects/Cockpit/flaps_alert.ogg;flaps alert;Flaplar!;Flaplar!;TAHMİN
+Effects/Cockpit/glideslope.ogg;glideslope;Süzülüş hattı.;Süzülüş hattı.;TAHMİN
+Effects/Cockpit/glideslope_hard.ogg;glideslope hard;Süzülüş hattı!;Süzülüş hattı!;TAHMİN
+Effects/Cockpit/landing_gear.ogg;landing gear;İniş takımı!;İniş takımı!;TAHMİN
+Effects/Cockpit/left_rudder.ogg;left rudder;Sol dümen!;Sol dümen!;TAHMİN
+Effects/Cockpit/minimums.ogg;minimums;Asgari irtifa!;Asgari irtifa!;TAHMİN
+Effects/Cockpit/obstacle_ahead.ogg;obstacle ahead;İleride engel!;İleride engel!;TAHMİN
+Effects/Cockpit/obstacle_pull_up.ogg;obstacle pull up;Engel! Burnu kaldır!;Engel! Burnu kaldır!;TAHMİN
+Effects/Cockpit/overspeed.ogg;overspeed;Aşırı hız!;Aşırı hız!;TAHMİN
+Effects/Cockpit/pull_up.ogg;pull up;Burnu kaldır!;Burnu kaldır!;TAHMİN
+Effects/Cockpit/right_rudder.ogg;right rudder;Sağ dümen!;Sağ dümen!;TAHMİN
+Effects/Cockpit/rwr/launch.ogg;launch;Füze atışı!;Füze atışı!;TAHMİN
+Effects/Cockpit/rwr/new_air_threat.ogg;new air threat;Yeni hava tehdidi!;Yeni hava tehdidi!;TAHMİN
+Effects/Cockpit/rwr/new_ground_threat.ogg;new ground threat;Yeni yer tehdidi!;Yeni yer tehdidi!;TAHMİN
+Effects/Cockpit/sideslip.ogg;sideslip;Yan kayış!;Yan kayış!;TAHMİN
+Effects/Cockpit/sink_rate.ogg;sink rate;Alçalma hızı!;Alçalma hızı!;TAHMİN
+Effects/Cockpit/terrain_ahead.ogg;terrain ahead;İleride arazi!;İleride arazi!;TAHMİN
+Effects/Cockpit/terrain_pull_up.ogg;terrain pull up;Arazi! Burnu kaldır!;Arazi! Burnu kaldır!;TAHMİN
+Effects/Cockpit/terrain_terrain.ogg;terrain terrain;Arazi! Arazi!;Arazi! Arazi!;TAHMİN
+Effects/Cockpit/throttle_throttle.ogg;throttle throttle;Gaz! Gaz!;Gaz! Gaz!;TAHMİN
+Effects/Cockpit/too_low_flaps.ogg;too low flaps;Çok alçak, flaplar!;Çok alçak, flaplar!;TAHMİN
+Effects/Cockpit/too_low_gear.ogg;too low gear;Çok alçak, iniş takımı!;Çok alçak, iniş takımı!;TAHMİN
+Effects/Cockpit/too_low_terrain.ogg;too low terrain;Çok alçak, arazi!;Çok alçak, arazi!;TAHMİN
+Effects/Cockpit/trim.ogg;trim;Trim!;Trim!;TAHMİN

@@ -1,0 +1,94 @@
+{
+ "_aciklama": "Uçak sesleri (XTTS-v2 hazır konuşmacı). telsiz: false = filtre yok, interkom = hafif bant sınırlama (cızırtı yok).",
+ "MURETTEBAT": {
+  "tip": "xtts",
+  "konusmaci": "Filip Traverse",
+  "cinsiyet": "E",
+  "aciklama": "Uçak mürettebatı (George, Mi-8, OH-58D)",
+  "telsiz": "interkom"
+ },
+ "FC": {
+  "tip": "xtts",
+  "konusmaci": "Gracie Wise",
+  "cinsiyet": "K",
+  "aciklama": "FC uçakları ortak uyarı",
+  "telsiz": false
+ },
+ "FA18": {
+  "tip": "xtts",
+  "konusmaci": "Camilla Holmström",
+  "cinsiyet": "K",
+  "aciklama": "F/A-18C uyarı",
+  "telsiz": false
+ },
+ "AH64": {
+  "tip": "xtts",
+  "konusmaci": "Nova Hogarth",
+  "cinsiyet": "K",
+  "aciklama": "AH-64D uyarı",
+  "telsiz": false
+ },
+ "MIG29": {
+  "tip": "xtts",
+  "konusmaci": "Asya Anara",
+  "cinsiyet": "K",
+  "aciklama": "MiG-29A uyarı (RITA)",
+  "telsiz": false
+ },
+ "A10": {
+  "tip": "xtts",
+  "konusmaci": "Badr Odhiambo",
+  "cinsiyet": "K",
+  "aciklama": "A-10 uyarı (VMU)",
+  "telsiz": false
+ },
+ "KA50": {
+  "tip": "xtts",
+  "konusmaci": "Vjollca Johnnie",
+  "cinsiyet": "K",
+  "aciklama": "Ka-50 uyarı (ALMAZ)",
+  "telsiz": false
+ },
+ "MI8": {
+  "tip": "xtts",
+  "konusmaci": "Tanja Adelina",
+  "cinsiyet": "K",
+  "aciklama": "Mi-8 uyarı (RI-65)",
+  "telsiz": false
+ },
+ "MI24": {
+  "tip": "xtts",
+  "konusmaci": "Alexandra Hisakawa",
+  "cinsiyet": "K",
+  "aciklama": "Mi-24P uyarı (RI-65)",
+  "telsiz": false
+ },
+ "CH47": {
+  "tip": "xtts",
+  "konusmaci": "Alma María",
+  "cinsiyet": "K",
+  "aciklama": "CH-47F uyarı",
+  "telsiz": false
+ },
+ "OH58": {
+  "tip": "xtts",
+  "konusmaci": "Barbora MacLean",
+  "cinsiyet": "K",
+  "aciklama": "OH-58D uyarı",
+  "telsiz": false
+ },
+ "C130": {
+  "tip": "xtts",
+  "konusmaci": "Rosemary Okafor",
+  "cinsiyet": "K",
+  "aciklama": "C-130J uyarı",
+  "telsiz": false
+ },
+ "F15E": {
+  "tip": "xtts",
+  "konusmaci": "Sofia Hellen",
+  "cinsiyet": "K",
+  "aciklama": "F-15E uyarı",
+  "telsiz": false
+ }
+}

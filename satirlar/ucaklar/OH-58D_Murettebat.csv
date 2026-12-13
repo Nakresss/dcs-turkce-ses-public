@@ -1,0 +1,108 @@
+﻿dcs_yolu;orijinal;turkce;okunus;guven
+Effects/AI/AIOff.ogg;AIOff;Kontrol sende.;Kontrol sende.;TAHMİN
+Effects/AI/AIOff_1.ogg;AIOff;Kumandayı bıraktım.;Kumandayı bıraktım.;TAHMİN
+Effects/AI/AIOff_2.ogg;AIOff;Kontrolü sana veriyorum.;Kontrolü sana veriyorum.;TAHMİN
+Effects/AI/AIOff_3.ogg;AIOff;Helikopter sende.;Helikopter sende.;TAHMİN
+Effects/AI/FollowingFlightPlan.ogg;FollowingFlightPlan;Uçuş planını izliyorum.;Uçuş planını izliyorum.;TAHMİN
+Effects/AI/FollowingFlightPlan_1.ogg;FollowingFlightPlan;Uçuş planındayım.;Uçuş planındayım.;TAHMİN
+Effects/AI/FollowingFlightPlan_2.ogg;FollowingFlightPlan;Planlı rotayı izliyorum.;Planlı rotayı izliyorum.;TAHMİN
+Effects/AI/FollowingTerrain.ogg;FollowingTerrain;Araziyi izliyorum.;Araziyi izliyorum.;TAHMİN
+Effects/AI/FollowingTerrain_1.ogg;FollowingTerrain;Arazi takibindeyim.;Arazi takibindeyim.;TAHMİN
+Effects/AI/FollowingTerrain_2.ogg;FollowingTerrain;Araziye uyuyorum.;Araziye uyuyorum.;TAHMİN
+Effects/AI/FollowingTerrain_3.ogg;FollowingTerrain;Alçak uçuşta araziyi izliyorum.;Alçak uçuşta araziyi izliyorum.;TAHMİN
+Effects/AI/FollowingTerrain_4.ogg;FollowingTerrain;Arazi takibine geçtim.;Arazi takibine geçtim.;TAHMİN
+Effects/AI/FollowingTerrain_5.ogg;FollowingTerrain;Arazi takibi başladı.;Arazi takibi başladı.;TAHMİN
+Effects/AI/GoingToActiveWaypoint.ogg;GoingToActiveWaypoint;Etkin yol noktasına gidiyorum.;Etkin yol noktasına gidiyorum.;TAHMİN
+Effects/AI/Hovering.ogg;Hovering;Askıdayım.;Askıdayım.;TAHMİN
+Effects/AI/RogerThat.ogg;RogerThat;Anlaşıldı.;Anlaşıldı.;TAHMİN
+Effects/AI/TurningLeft.ogg;TurningLeft;Sola dönüyorum.;Sola dönüyorum.;TAHMİN
+Effects/AI/TurningRight.ogg;TurningRight;Sağa dönüyorum.;Sağa dönüyorum.;TAHMİN
+Effects/AI/UnableToComply.ogg;UnableToComply;Uygulayamıyorum.;Uygulayamıyorum.;TAHMİN
+Effects/AI/UnableToComply_1.ogg;UnableToComply;Bunu yapamam.;Bunu yapamam.;TAHMİN
+Effects/AI/UnableToComply_2.ogg;UnableToComply;Olumsuz, yapamıyorum.;Olumsuz, yapamıyorum.;TAHMİN
+Effects/AI/UnableToComply_3.ogg;UnableToComply;Mümkün değil.;Mümkün değil.;TAHMİN
+Effects/AI/cap_0.ogg;Heading 000;Baş sıfır sıfır sıfır.;Baş sıfır sıfır sıfır.;TAHMİN
+Effects/AI/cap_10.ogg;Heading 010;Baş sıfır bir sıfır.;Baş sıfır bir sıfır.;TAHMİN
+Effects/AI/cap_100.ogg;Heading 100;Baş bir sıfır sıfır.;Baş bir sıfır sıfır.;TAHMİN
+Effects/AI/cap_110.ogg;Heading 110;Baş bir bir sıfır.;Baş bir bir sıfır.;TAHMİN
+Effects/AI/cap_120.ogg;Heading 120;Baş bir iki sıfır.;Baş bir iki sıfır.;TAHMİN
+Effects/AI/cap_130.ogg;Heading 130;Baş bir üç sıfır.;Baş bir üç sıfır.;TAHMİN
+Effects/AI/cap_140.ogg;Heading 140;Baş bir dört sıfır.;Baş bir dört sıfır.;TAHMİN
+Effects/AI/cap_150.ogg;Heading 150;Baş bir beş sıfır.;Baş bir beş sıfır.;TAHMİN
+Effects/AI/cap_160.ogg;Heading 160;Baş bir altı sıfır.;Baş bir altı sıfır.;TAHMİN
+Effects/AI/cap_170.ogg;Heading 170;Baş bir yedi sıfır.;Baş bir yedi sıfır.;TAHMİN
+Effects/AI/cap_180.ogg;Heading 180;Baş bir sekiz sıfır.;Baş bir sekiz sıfır.;TAHMİN
+Effects/AI/cap_190.ogg;Heading 190;Baş bir dokuz sıfır.;Baş bir dokuz sıfır.;TAHMİN
+Effects/AI/cap_20.ogg;Heading 020;Baş sıfır iki sıfır.;Baş sıfır iki sıfır.;TAHMİN
+Effects/AI/cap_200.ogg;Heading 200;Baş iki sıfır sıfır.;Baş iki sıfır sıfır.;TAHMİN
+Effects/AI/cap_210.ogg;Heading 210;Baş iki bir sıfır.;Baş iki bir sıfır.;TAHMİN
+Effects/AI/cap_220.ogg;Heading 220;Baş iki iki sıfır.;Baş iki iki sıfır.;TAHMİN
+Effects/AI/cap_230.ogg;Heading 230;Baş iki üç sıfır.;Baş iki üç sıfır.;TAHMİN
+Effects/AI/cap_240.ogg;Heading 240;Baş iki dört sıfır.;Baş iki dört sıfır.;TAHMİN
+Effects/AI/cap_250.ogg;Heading 250;Baş iki beş sıfır.;Baş iki beş sıfır.;TAHMİN
+Effects/AI/cap_260.ogg;Heading 260;Baş iki altı sıfır.;Baş iki altı sıfır.;TAHMİN
+Effects/AI/cap_270.ogg;Heading 270;Baş iki yedi sıfır.;Baş iki yedi sıfır.;TAHMİN
+Effects/AI/cap_280.ogg;Heading 280;Baş iki sekiz sıfır.;Baş iki sekiz sıfır.;TAHMİN
+Effects/AI/cap_290.ogg;Heading 290;Baş iki dokuz sıfır.;Baş iki dokuz sıfır.;TAHMİN
+Effects/AI/cap_30.ogg;Heading 030;Baş sıfır üç sıfır.;Baş sıfır üç sıfır.;TAHMİN
+Effects/AI/cap_300.ogg;Heading 300;Baş üç sıfır sıfır.;Baş üç sıfır sıfır.;TAHMİN
+Effects/AI/cap_310.ogg;Heading 310;Baş üç bir sıfır.;Baş üç bir sıfır.;TAHMİN
+Effects/AI/cap_320.ogg;Heading 320;Baş üç iki sıfır.;Baş üç iki sıfır.;TAHMİN
+Effects/AI/cap_330.ogg;Heading 330;Baş üç üç sıfır.;Baş üç üç sıfır.;TAHMİN
+Effects/AI/cap_340.ogg;Heading 340;Baş üç dört sıfır.;Baş üç dört sıfır.;TAHMİN
+Effects/AI/cap_350.ogg;Heading 350;Baş üç beş sıfır.;Baş üç beş sıfır.;TAHMİN
+Effects/AI/cap_40.ogg;Heading 040;Baş sıfır dört sıfır.;Baş sıfır dört sıfır.;TAHMİN
+Effects/AI/cap_50.ogg;Heading 050;Baş sıfır beş sıfır.;Baş sıfır beş sıfır.;TAHMİN
+Effects/AI/cap_60.ogg;Heading 060;Baş sıfır altı sıfır.;Baş sıfır altı sıfır.;TAHMİN
+Effects/AI/cap_70.ogg;Heading 070;Baş sıfır yedi sıfır.;Baş sıfır yedi sıfır.;TAHMİN
+Effects/AI/cap_80.ogg;Heading 080;Baş sıfır sekiz sıfır.;Baş sıfır sekiz sıfır.;TAHMİN
+Effects/AI/cap_90.ogg;Heading 090;Baş sıfır dokuz sıfır.;Baş sıfır dokuz sıfır.;TAHMİN
+Effects/AI/hovercheck.ogg;hovercheck;Askı kontrolü.;Askı kontrolü.;TAHMİN
+Effects/AI/landing.ogg;landing;İniyorum.;İniyorum.;TAHMİN
+Effects/AI/set_10000ft.ogg;Set 10000 feet;İrtifa on bin fit.;İrtifa on bin fit.;TAHMİN
+Effects/AI/set_1000ft.ogg;Set 1000 feet;İrtifa bin fit.;İrtifa bin fit.;TAHMİN
+Effects/AI/set_100ft.ogg;Set 100 feet;İrtifa yüz fit.;İrtifa yüz fit.;TAHMİN
+Effects/AI/set_100knt.ogg;Set 100 knots;Hız yüz not.;Hız yüz not.;TAHMİN
+Effects/AI/set_100knt_1.ogg;Set 100 knots;Yüz nota geçiyorum.;Yüz nota geçiyorum.;TAHMİN
+Effects/AI/set_100knt_2.ogg;Set 100 knots;Hızı yüz nota alıyorum.;Hızı yüz nota alıyorum.;TAHMİN
+Effects/AI/set_10ft.ogg;Set 10 feet;İrtifa on fit.;İrtifa on fit.;TAHMİN
+Effects/AI/set_10knt.ogg;Set 10 knots;Hız on not.;Hız on not.;TAHMİN
+Effects/AI/set_110knt.ogg;Set 110 knots;Hız yüz on not.;Hız yüz on not.;TAHMİN
+Effects/AI/set_110knt_2.ogg;Set 110 knots;Hızı yüz on nota alıyorum.;Hızı yüz on nota alıyorum.;TAHMİN
+Effects/AI/set_2000ft.ogg;Set 2000 feet;İrtifa iki bin fit.;İrtifa iki bin fit.;TAHMİN
+Effects/AI/set_200ft.ogg;Set 200 feet;İrtifa iki yüz fit.;İrtifa iki yüz fit.;TAHMİN
+Effects/AI/set_20ft.ogg;Set 20 feet;İrtifa yirmi fit.;İrtifa yirmi fit.;TAHMİN
+Effects/AI/set_20knt.ogg;Set 20 knots;Hız yirmi not.;Hız yirmi not.;TAHMİN
+Effects/AI/set_3000ft.ogg;Set 3000 feet;İrtifa üç bin fit.;İrtifa üç bin fit.;TAHMİN
+Effects/AI/set_300ft.ogg;Set 300 feet;İrtifa üç yüz fit.;İrtifa üç yüz fit.;TAHMİN
+Effects/AI/set_30ft.ogg;Set 30 feet;İrtifa otuz fit.;İrtifa otuz fit.;TAHMİN
+Effects/AI/set_30knt.ogg;Set 30 knots;Hız otuz not.;Hız otuz not.;TAHMİN
+Effects/AI/set_4000ft.ogg;Set 4000 feet;İrtifa dört bin fit.;İrtifa dört bin fit.;TAHMİN
+Effects/AI/set_400ft.ogg;Set 400 feet;İrtifa dört yüz fit.;İrtifa dört yüz fit.;TAHMİN
+Effects/AI/set_40ft.ogg;Set 40 feet;İrtifa kırk fit.;İrtifa kırk fit.;TAHMİN
+Effects/AI/set_40knt.ogg;Set 40 knots;Hız kırk not.;Hız kırk not.;TAHMİN
+Effects/AI/set_5000ft.ogg;Set 5000 feet;İrtifa beş bin fit.;İrtifa beş bin fit.;TAHMİN
+Effects/AI/set_500ft.ogg;Set 500 feet;İrtifa beş yüz fit.;İrtifa beş yüz fit.;TAHMİN
+Effects/AI/set_50ft.ogg;Set 50 feet;İrtifa elli fit.;İrtifa elli fit.;TAHMİN
+Effects/AI/set_50knt.ogg;Set 50 knots;Hız elli not.;Hız elli not.;TAHMİN
+Effects/AI/set_6000ft.ogg;Set 6000 feet;İrtifa altı bin fit.;İrtifa altı bin fit.;TAHMİN
+Effects/AI/set_600ft.ogg;Set 600 feet;İrtifa altı yüz fit.;İrtifa altı yüz fit.;TAHMİN
+Effects/AI/set_60ft.ogg;Set 60 feet;İrtifa altmış fit.;İrtifa altmış fit.;TAHMİN
+Effects/AI/set_60knt.ogg;Set 60 knots;Hız altmış not.;Hız altmış not.;TAHMİN
+Effects/AI/set_7000ft.ogg;Set 7000 feet;İrtifa yedi bin fit.;İrtifa yedi bin fit.;TAHMİN
+Effects/AI/set_700ft.ogg;Set 700 feet;İrtifa yedi yüz fit.;İrtifa yedi yüz fit.;TAHMİN
+Effects/AI/set_70ft.ogg;Set 70 feet;İrtifa yetmiş fit.;İrtifa yetmiş fit.;TAHMİN
+Effects/AI/set_70knt.ogg;Set 70 knots;Hız yetmiş not.;Hız yetmiş not.;TAHMİN
+Effects/AI/set_8000ft.ogg;Set 8000 feet;İrtifa sekiz bin fit.;İrtifa sekiz bin fit.;TAHMİN
+Effects/AI/set_800ft.ogg;Set 800 feet;İrtifa sekiz yüz fit.;İrtifa sekiz yüz fit.;TAHMİN
+Effects/AI/set_80ft.ogg;Set 80 feet;İrtifa seksen fit.;İrtifa seksen fit.;TAHMİN
+Effects/AI/set_80knt.ogg;Set 80 knots;Hız seksen not.;Hız seksen not.;TAHMİN
+Effects/AI/set_9000ft.ogg;Set 9000 feet;İrtifa dokuz bin fit.;İrtifa dokuz bin fit.;TAHMİN
+Effects/AI/set_900ft.ogg;Set 900 feet;İrtifa dokuz yüz fit.;İrtifa dokuz yüz fit.;TAHMİN
+Effects/AI/set_90ft.ogg;Set 90 feet;İrtifa doksan fit.;İrtifa doksan fit.;TAHMİN
+Effects/AI/set_90knt.ogg;Set 90 knots;Hız doksan not.;Hız doksan not.;TAHMİN
+Effects/AI/takeoff.ogg;takeoff;Kalkıyorum.;Kalkıyorum.;TAHMİN
+Effects/AI/takeoff_1.ogg;takeoff;Kalkışa geçiyorum.;Kalkışa geçiyorum.;TAHMİN
+Effects/AI/takeoff_2.ogg;takeoff;Havalanıyoruz.;Havalanıyoruz.;TAHMİN
+Effects/AI/takeoff_3.ogg;takeoff;Kalkış yapıyorum.;Kalkış yapıyorum.;TAHMİN
+Effects/AI/takeoff_4.ogg;takeoff;Yerden kesiliyoruz.;Yerden kesiliyoruz.;TAHMİN

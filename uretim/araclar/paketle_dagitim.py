@@ -3,7 +3,9 @@
 TurkceSesModu_v<sürüm>/
   1_Sesler/<Mod>/Mods/resource/<Mod>/...      (OvGME/JSGME: hedef = Saved Games\\DCS)
   2_TelsizMenusu_Istege_Bagli/TurkceMenuYamasi.exe, telsiz_tr.csv
-  README_TR.md, README_EN.md, LICENSE
+  3_Ucaklar/<Mod>/Mods/resource/<Mod>/...              (ucak_ortak.MODLAR, deneysel olmayanlar)
+  4_Ucaklar_Deneysel/<Mod>_DENEYSEL/Mods/resource/...  (deneysel olanlar)
+  README_TR.md, README_EN.md, test_ucaklar.md, LICENSE
 Son adımda zip içeriği listelenir; yasaklı dosya ya da kişisel iz varsa betik hata verir.
 """
 import os
@@ -12,6 +14,9 @@ import shutil
 import sys
 import zipfile
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ucak_ortak import MODLAR as UCAK_MODLARI  # noqa: E402
 
 KOK = Path(__file__).resolve().parents[1]
 SURUM = sys.argv[1] if len(sys.argv) > 1 else "0.4"
@@ -35,11 +40,10 @@ def main():
     hedef = cik / AD
     if hedef.exists():
         shutil.rmtree(hedef)
-    ses = hedef / "1_Sesler"
-    for mod in sorted((cik / "modlar").iterdir()):
-        if not mod.is_dir():
-            continue
-        dst = ses / mod.name / "Mods" / "resource" / mod.name
+    modlar = [(m, "1_Sesler") for m in sorted((cik / "modlar").iterdir()) if m.is_dir()]
+    modlar += [(cik / "modlar_ucak" / m, "4_Ucaklar_Deneysel" if t[3] else "3_Ucaklar") for m, t in UCAK_MODLARI.items()]
+    for mod, bolum in modlar:
+        dst = hedef / bolum / mod.name / "Mods" / "resource" / mod.name
         shutil.copytree(mod, dst)
         e = dst / "entry.lua"
         e.write_text(re.sub(r'version\s*=\s*"[^"]*"', f'version       = "{SURUM}"', e.read_text(encoding="utf-8")),
@@ -48,7 +52,7 @@ def main():
     menu.mkdir(parents=True)
     shutil.copy2(cik / "dagitim_exe" / "TurkceMenuYamasi.exe", menu)
     shutil.copy2(KOK.parent / "menu_yamasi" / "telsiz_tr.csv", menu)
-    for f in ("README_TR.md", "README_EN.md", "LICENSE", "LICENSE_CPML.txt"):
+    for f in ("README_TR.md", "README_EN.md", "LICENSE", "LICENSE_CPML.txt", "test_ucaklar.md"):
         shutil.copy2(KOK.parent / ("README.md" if f == "README_TR.md" else f), hedef / f)
 
     zp = cik / f"{AD}.zip"

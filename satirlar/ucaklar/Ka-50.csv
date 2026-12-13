@@ -1,0 +1,91 @@
+﻿dcs_yolu;orijinal;turkce;okunus;guven
+Speech/ENG/Ka-50/ALMAZ/Messages/IS_READY.ogg;Voice message system is ready;Sesli ikaz sistemi hazır.;Sesli ikaz sistemi hazır.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/WATCH_EKRAN.ogg;Watch EKRAN;Ekrana bak.;Ekrana bak.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/THREAT.ogg;Attack. Take care!;Saldırı! Dikkat!;Saldırı! Dikkat!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/CHECK_OIL_PRESS_LEFT_TRANSM.ogg;Check oil pressure left transmission;Sol dişli kutusu yağ basıncını kontrol et.;Sol dişli kutusu yağ basıncını kontrol et.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/CHECK_OIL_PRESS_RIGHT_TRANSM.ogg;Check oil pressure right transmission;Sağ dişli kutusu yağ basıncını kontrol et.;Sağ dişli kutusu yağ basıncını kontrol et.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/LEFT_ENG_FIRE.ogg;Left engine fire;Sol motor yangını!;Sol motor yangını!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/RIGHT_ENG_FIRE.ogg;Right engine fire;Sağ motor yangını!;Sağ motor yangını!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/APU_FIRE.ogg;APU fire;APU yangını!;a pe u yangını!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/HYDRO_FIRE.ogg;Hydro fire;Hidrolik bölmesi yangını!;Hidrolik bölmesi yangını!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/FAN_FIRE.ogg;Fan fire;Fan bölmesi yangını!;Fan bölmesi yangını!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/LEFT_ENG_TORQUE.ogg;Left engine torque;Sol türbin aşırı devirde!;Sol türbin aşırı devirde!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/RIGHT_ENG_TORQUE.ogg;Right engine torque;Sağ türbin aşırı devirde!;Sağ türbin aşırı devirde!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/DANGER_ENG_VIBR.ogg;Danger engine vibration;Tehlikeli motor titreşimi!;Tehlikeli motor titreşimi!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/DATA.ogg;Take data;Hedef verisini al.;Hedef verisini al.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/MAIN_HYDRO.ogg;Main hydro failure;Ana hidrolik arızası!;Ana hidrolik arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/COMMON_HYDRO.ogg;Common hydro failure;Ortak hidrolik arızası!;Ortak hidrolik arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/LOWER_GEAR.ogg;Lower gear;İniş takımı aç!;İniş takımı aç!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/CHECK_MAIN_TRANSM.ogg;Check main transmission;Ana dişli kutusunu kontrol et.;Ana dişli kutusunu kontrol et.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/TURN_ON_BACKUP_TRANSP.ogg;Turn on backup transponder code;Yedek transponder kodunu aç.;Yedek transponder kodunu aç.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/ELEC_ON_ACCUM.ogg;Electric on accumulator;Elektrik aküde.;Elektrik aküde.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/USE_TV.ogg;Use TV;Televizyonu kullan.;Televizyonu kullan.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/USE_MANUAL_ATTACK_KI_TV.ogg;Use manual attack KI TV;Elle atışa geç, televizyonu kullan.;Elle atışa geç, televizyonu kullan.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/FAILURE_WCS_ROCKET.ogg;WCS rocket failure;Silah kontrol arızası, roket!;Silah kontrol arızası, roket!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/GUN_ACTUATOR_FAILURE.ogg;Gun actuator failure;Top tahrik arızası!;Top tahrik arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/MIN_FUEL.ogg;Fuel low;Yakıt az!;Yakıt az!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/TURN_ON_ROTOR_ANTIICE.ogg;Turn on rotor antiice;Rotor buz önlemeyi aç.;Rotor buz önlemeyi aç.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/RADIO_ALT.ogg;radio altimeter failure;Radyo altimetre arızası!;Radyo altimetre arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/INS.ogg;INS failure;Ataletsel seyrüsefer arızası!;Ataletsel seyrüsefer arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/TURN_ON_GRID_USE_FIXED_GUN.ogg;Turn on grid use fixed gun;Nişangâhı aç, sabit topu kullan.;Nişangâhı aç, sabit topu kullan.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/TURN_ON_DC_AC_CONVERT.ogg;Turn on DC AC converter;Akım çeviriciyi aç.;Akım çeviriciyi aç.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/CHECK_LEFT_TRANSM.ogg;Check left transmission;Sol dişli kutusunu kontrol et.;Sol dişli kutusunu kontrol et.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/CHECK_RIGHT_TRANSM.ogg;Check right transmission;Sağ dişli kutusunu kontrol et.;Sağ dişli kutusunu kontrol et.;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/ACTUATOR_OIL_PRESSURE.ogg;Actuator oil pressure;Tahrik yağ basıncı düşük!;Tahrik yağ basıncı düşük!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/FAILURE_LEFT_PROBE_HEATER.ogg;Left probe heater failure;Sol pitot ısıtma arızası!;Sol pitot ısıtma arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/FAILURE_RIGHT_PROBE_HEATER.ogg;Right probe heater failure;Sağ pitot ısıtma arızası!;Sağ pitot ısıtma arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/DNS.ogg;DNS failure;Doppler arızası!;Doppler arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/FAILURE_NAV_POSITION.ogg;Navigation position failure;Seyrüsefer konum arızası!;Seyrüsefer konum arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/GENERATOR_FAILURE.ogg;Generator failure;Jeneratör arızası!;Jeneratör arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/DC_RECTIF_FAILURE.ogg;DC rectifier failure;Doğrultucu arızası!;Doğrultucu arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/ENG_DIGITAL_CONTROL_FAILURE.ogg;Engine digital control failure;Motor dijital kontrol arızası!;Motor dijital kontrol arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/LOW_COCKPIT_PRESSURE.ogg;Low cockpit pressure;Kokpit basıncı düşük!;Kokpit basıncı düşük!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/NO_HYDRO_PRESSURE.ogg;No hydro pressure;Hidrolik basıncı yok!;Hidrolik basıncı yok!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/FAILURE_AIRCOND.ogg;Conditioning and ventilation failure;Klima ve havalandırma arızası!;Klima ve havalandırma arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/FAILURE_ROTOR_ANTIICE.ogg;Rotor antiice failure;Rotor buz önleme arızası!;Rotor buz önleme arızası!;KESİN
+Speech/ENG/Ka-50/ALMAZ/Messages/NO_MOV_GUN_STOP.ogg;No move gun stop;Top kilidi yok!;Top kilidi yok!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/IS_READY.ogg;Voice message system is ready;Sesli ikaz sistemi hazır.;Sesli ikaz sistemi hazır.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/WATCH_EKRAN.ogg;Watch EKRAN;Ekrana bak.;Ekrana bak.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/THREAT.ogg;Attack. Take care!;Saldırı! Dikkat!;Saldırı! Dikkat!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/CHECK_OIL_PRESS_LEFT_TRANSM.ogg;Check oil pressure left transmission;Sol dişli kutusu yağ basıncını kontrol et.;Sol dişli kutusu yağ basıncını kontrol et.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/CHECK_OIL_PRESS_RIGHT_TRANSM.ogg;Check oil pressure right transmission;Sağ dişli kutusu yağ basıncını kontrol et.;Sağ dişli kutusu yağ basıncını kontrol et.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/LEFT_ENG_FIRE.ogg;Left engine fire;Sol motor yangını!;Sol motor yangını!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/RIGHT_ENG_FIRE.ogg;Right engine fire;Sağ motor yangını!;Sağ motor yangını!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/APU_FIRE.ogg;APU fire;APU yangını!;a pe u yangını!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/HYDRO_FIRE.ogg;Hydro fire;Hidrolik bölmesi yangını!;Hidrolik bölmesi yangını!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/FAN_FIRE.ogg;Fan fire;Fan bölmesi yangını!;Fan bölmesi yangını!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/LEFT_ENG_TORQUE.ogg;Left engine torque;Sol türbin aşırı devirde!;Sol türbin aşırı devirde!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/RIGHT_ENG_TORQUE.ogg;Right engine torque;Sağ türbin aşırı devirde!;Sağ türbin aşırı devirde!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/DANGER_ENG_VIBR.ogg;Danger engine vibration;Tehlikeli motor titreşimi!;Tehlikeli motor titreşimi!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/DATA.ogg;Take data;Hedef verisini al.;Hedef verisini al.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/MAIN_HYDRO.ogg;Main hydro failure;Ana hidrolik arızası!;Ana hidrolik arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/COMMON_HYDRO.ogg;Common hydro failure;Ortak hidrolik arızası!;Ortak hidrolik arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/LOWER_GEAR.ogg;Lower gear;İniş takımı aç!;İniş takımı aç!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/CHECK_MAIN_TRANSM.ogg;Check main transmission;Ana dişli kutusunu kontrol et.;Ana dişli kutusunu kontrol et.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/TURN_ON_BACKUP_TRANSP.ogg;Turn on backup transponder code;Yedek transponder kodunu aç.;Yedek transponder kodunu aç.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/ELEC_ON_ACCUM.ogg;Electric on accumulator;Elektrik aküde.;Elektrik aküde.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/USE_TV.ogg;Use TV;Televizyonu kullan.;Televizyonu kullan.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/USE_MANUAL_ATTACK_KI_TV.ogg;Use manual attack KI TV;Elle atışa geç, televizyonu kullan.;Elle atışa geç, televizyonu kullan.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/FAILURE_WCS_ROCKET.ogg;WCS rocket failure;Silah kontrol arızası, roket!;Silah kontrol arızası, roket!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/GUN_ACTUATOR_FAILURE.ogg;Gun actuator failure;Top tahrik arızası!;Top tahrik arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/MIN_FUEL.ogg;Fuel low;Yakıt az!;Yakıt az!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/TURN_ON_ROTOR_ANTIICE.ogg;Turn on rotor antiice;Rotor buz önlemeyi aç.;Rotor buz önlemeyi aç.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/RADIO_ALT.ogg;radio altimeter failure;Radyo altimetre arızası!;Radyo altimetre arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/INS.ogg;INS failure;Ataletsel seyrüsefer arızası!;Ataletsel seyrüsefer arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/TURN_ON_GRID_USE_FIXED_GUN.ogg;Turn on grid use fixed gun;Nişangâhı aç, sabit topu kullan.;Nişangâhı aç, sabit topu kullan.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/TURN_ON_DC_AC_CONVERT.ogg;Turn on DC AC converter;Akım çeviriciyi aç.;Akım çeviriciyi aç.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/CHECK_LEFT_TRANSM.ogg;Check left transmission;Sol dişli kutusunu kontrol et.;Sol dişli kutusunu kontrol et.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/CHECK_RIGHT_TRANSM.ogg;Check right transmission;Sağ dişli kutusunu kontrol et.;Sağ dişli kutusunu kontrol et.;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/ACTUATOR_OIL_PRESSURE.ogg;Actuator oil pressure;Tahrik yağ basıncı düşük!;Tahrik yağ basıncı düşük!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/FAILURE_LEFT_PROBE_HEATER.ogg;Left probe heater failure;Sol pitot ısıtma arızası!;Sol pitot ısıtma arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/FAILURE_RIGHT_PROBE_HEATER.ogg;Right probe heater failure;Sağ pitot ısıtma arızası!;Sağ pitot ısıtma arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/DNS.ogg;DNS failure;Doppler arızası!;Doppler arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/FAILURE_NAV_POSITION.ogg;Navigation position failure;Seyrüsefer konum arızası!;Seyrüsefer konum arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/GENERATOR_FAILURE.ogg;Generator failure;Jeneratör arızası!;Jeneratör arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/DC_RECTIF_FAILURE.ogg;DC rectifier failure;Doğrultucu arızası!;Doğrultucu arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/ENG_DIGITAL_CONTROL_FAILURE.ogg;Engine digital control failure;Motor dijital kontrol arızası!;Motor dijital kontrol arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/LOW_COCKPIT_PRESSURE.ogg;Low cockpit pressure;Kokpit basıncı düşük!;Kokpit basıncı düşük!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/NO_HYDRO_PRESSURE.ogg;No hydro pressure;Hidrolik basıncı yok!;Hidrolik basıncı yok!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/FAILURE_AIRCOND.ogg;Conditioning and ventilation failure;Klima ve havalandırma arızası!;Klima ve havalandırma arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/FAILURE_ROTOR_ANTIICE.ogg;Rotor antiice failure;Rotor buz önleme arızası!;Rotor buz önleme arızası!;KESİN
+Speech/ENG/Ka-50_3/ALMAZ/Messages/NO_MOV_GUN_STOP.ogg;No move gun stop;Top kilidi yok!;Top kilidi yok!;KESİN

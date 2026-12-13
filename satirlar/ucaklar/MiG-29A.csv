@@ -1,0 +1,105 @@
+﻿dcs_yolu;orijinal;turkce;okunus;guven
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/left_engine_fire.ogg;LEFT ENGINE FIRE;Sol motor yangını!;Sol motor yangını!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/right_engine_fire.ogg;RIGHT ENGINE FIRE;Sağ motor yangını!;Sağ motor yangını!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/gearbox_fire.ogg;GEARBOX FIRE;Dişli kutusu yangını!;Dişli kutusu yangını!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/550_kilos_remaining.ogg;550 KILOS REMAINING;Beş yüz elli kilo kaldı.;Beş yüz elli kilo kaldı.;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/no_fuel_boost.ogg;NO FUEL BOOST;Yakıt takviyesi yok!;Yakıt takviyesi yok!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/overheat_left.ogg;OVERHEAT LEFT;Sol motor aşırı sıcak!;Sol motor aşırı sıcak!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/overheat_right.ogg;OVERHEAT RIGHT;Sağ motor aşırı sıcak!;Sağ motor aşırı sıcak!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/overspeed_left.ogg;OVERSPEED LEFT;Sol motor aşırı devirde!;Sol motor aşırı devirde!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/overspeed_right.ogg;OVERSPEED RIGHT;Sağ motor aşırı devirde!;Sağ motor aşırı devirde!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/gearbox_vibration.ogg;GEARBOX VIBRATION;Dişli kutusu titreşimi!;Dişli kutusu titreşimi!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/altitude_altitude.ogg;ALTITUDE ALTITUDE;İrtifa! İrtifa!;İrtifa! İrtifa!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/low_oil_pressure_left.ogg;LOW OIL PRESSURE LEFT;Sol motor yağ basıncı düşük!;Sol motor yağ basıncı düşük!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/low_oil_pressure_right.ogg;LOW OIL PRESSURE RIGHT;Sağ motor yağ basıncı düşük!;Sağ motor yağ basıncı düşük!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/oil_pressure_gearbox_low.ogg;OIL PRESSURE GEARBOX LOW;Dişli kutusu yağ basıncı düşük!;Dişli kutusu yağ basıncı düşük!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/high_oil_temperature_left.ogg;HIGH OIL TEMPERATURE LEFT;Sol motor yağ sıcaklığı yüksek!;Sol motor yağ sıcaklığı yüksek!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/high_oil_temperature_right.ogg;HIGH OIL TEMPERATURE RIGHT;Sağ motor yağ sıcaklığı yüksek!;Sağ motor yağ sıcaklığı yüksek!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/boost_hydraulic_system_failure.ogg;BOOST HYDRAULIC SYSTEM FAILURE;Takviye hidrolik arızası!;Takviye hidrolik arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/main_hydraulic_system_failure.ogg;MAIN HYDRAULIC SYSTEM FAILURE;Ana hidrolik arızası!;Ana hidrolik arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/vibration_left.ogg;VIBRATION LEFT;Sol motor titreşimi!;Sol motor titreşimi!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/vibration_right.ogg;VIBRATION RIGHT;Sağ motor titreşimi!;Sağ motor titreşimi!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/DC_generator_failure.ogg;DC GENERATOR FAILURE;Doğru akım jeneratörü arızası!;Doğru akım jeneratörü arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/IFF_failure.ogg;IFF FAILURE;IFF arızası!;ay ef ef arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/switch_IFF_mode.ogg;SWITCH IFF MODE;IFF kipini değiştir.;ay ef ef kipini değiştir.;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/launch_launch.ogg;LAUNCH LAUNCH;Atış serbest!;Atış serbest!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/upper_inlet_open.ogg;UPPER INLET OPEN;Üst hava alığı açık!;Üst hava alığı açık!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/air_intake_failure_left.ogg;AIR INTAKE FAILURE LEFT;Sol hava alığı arızası!;Sol hava alığı arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/air_intake_failure_right.ogg;AIR INTAKE FAILURE RIGHT;Sağ hava alığı arızası!;Sağ hava alığı arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/engine_left_in_standby_system.ogg;ENGINE LEFT IN STANDBY SYSTEM;Sol motor yedek sistemde.;Sol motor yedek sistemde.;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/engine_right_in_standby_system.ogg;ENGINE RIGHT IN STANDBY SYSTEM;Sağ motor yedek sistemde.;Sağ motor yedek sistemde.;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/air_data_system_failure.ogg;AIR DATA SYSTEM FAILURE;Hava veri sistemi arızası!;Hava veri sistemi arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/chips_left_engine.ogg;CHIPS LEFT ENGINE;Sol motorda talaş!;Sol motorda talaş!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/chips_right_engine.ogg;CHIPS RIGHT ENGINE;Sağ motorda talaş!;Sağ motorda talaş!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/fuel_pressure_left_high.ogg;FUEL PRESSURE LEFT HIGH;Sol yakıt basıncı yüksek!;Sol yakıt basıncı yüksek!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/fuel_pressure_right_high.ogg;FUEL PRESSURE RIGHT HIGH;Sağ yakıt basıncı yüksek!;Sağ yakıt basıncı yüksek!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/check_fuel_amount.ogg;CHECK FUEL AMOUNT;Yakıt miktarını kontrol et.;Yakıt miktarını kontrol et.;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/no_equipment_cooling.ogg;NO EQUIPMENT COOLING;Teçhizat soğutması yok!;Teçhizat soğutması yok!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/check_gear.ogg;CHECK GEAR;İniş takımını kontrol et!;İniş takımını kontrol et!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/oxygen_low.ogg;OXYGEN LOW;Oksijen az!;Oksijen az!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/wing_drop_tanks_transfer_failure.ogg;WING DROP TANKS TRANSFER FAILURE;Kanat tankı aktarım arızası!;Kanat tankı aktarım arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/skin_overtemperature.ogg;SKIN OVERTEMPERATURE;Gövde aşırı sıcak!;Gövde aşırı sıcak!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/canopy_canopy.ogg;CANOPY CANOPY;Kanopi! Kanopi!;Kanopi! Kanopi!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/centerline_transfer_failure.ogg;CENTERLINE TRANSFER FAILURE;Gövde tankı aktarım arızası!;Gövde tankı aktarım arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/oxygen_switch_100.ogg;OXYGEN SWITCH 100;Oksijeni yüzde yüze al.;Oksijeni yüzde yüze al.;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/check_AEKRAN.ogg;CHECK AEKRAN;Ekranı kontrol et.;Ekranı kontrol et.;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/AEKRAN_failure.ogg;AEKRAN FAILURE;Ekran arızası!;Ekran arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/feel_control_unit_failure.ogg;FEEL CONTROL UNIT FAILURE;Kumanda his ünitesi arızası!;Kumanda his ünitesi arızası!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/bingo_bingo.ogg;BINGO BINGO;Yakıt kritik! Yakıt kritik!;Yakıt kritik! Yakıt kritik!;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/rita_OK.ogg;RITA OK;Sesli ikaz çalışıyor.;Sesli ikaz çalışıyor.;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/board.ogg;BOARD;Borda;Borda;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/0_begin.ogg;0;Sıfır;Sıfır;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/20_begin.ogg;20;Yirmi;Yirmi;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/30_begin.ogg;30;Otuz;Otuz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/40_begin.ogg;40;Kırk;Kırk;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/50_begin.ogg;50;Elli;Elli;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/60_begin.ogg;60;Altmış;Altmış;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/70_begin.ogg;70;Yetmiş;Yetmiş;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/80_begin.ogg;80;Seksen;Seksen;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/90_begin.ogg;90;Doksan;Doksan;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/100_begin.ogg;100;Yüz;Yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/200_begin.ogg;200;İki yüz;İki yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/300_begin.ogg;300;Üç yüz;Üç yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/400_begin.ogg;400;Dört yüz;Dört yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/500_begin.ogg;500;Beş yüz;Beş yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/600_begin.ogg;600;Altı yüz;Altı yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/700_begin.ogg;700;Yedi yüz;Yedi yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/800_begin.ogg;800;Sekiz yüz;Sekiz yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/900_begin.ogg;900;Dokuz yüz;Dokuz yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/0_end.ogg;0;Sıfır;Sıfır;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/1_end.ogg;1;Bir;Bir;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/2_end.ogg;2;İki;İki;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/3_end.ogg;3;Üç;Üç;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/4_end.ogg;4;Dört;Dört;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/5_end.ogg;5;Beş;Beş;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/6_end.ogg;6;Altı;Altı;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/7_end.ogg;7;Yedi;Yedi;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/8_end.ogg;8;Sekiz;Sekiz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/9_end.ogg;9;Dokuz;Dokuz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/10_end.ogg;10;On;On;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/11_end.ogg;11;On bir;On bir;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/12_end.ogg;12;On iki;On iki;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/13_end.ogg;13;On üç;On üç;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/14_end.ogg;14;On dört;On dört;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/15_end.ogg;15;On beş;On beş;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/16_end.ogg;16;On altı;On altı;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/17_end.ogg;17;On yedi;On yedi;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/18_end.ogg;18;On sekiz;On sekiz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/19_end.ogg;19;On dokuz;On dokuz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/20_end.ogg;20;Yirmi;Yirmi;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/30_end.ogg;30;Otuz;Otuz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/40_end.ogg;40;Kırk;Kırk;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/50_end.ogg;50;Elli;Elli;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/60_end.ogg;60;Altmış;Altmış;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/70_end.ogg;70;Yetmiş;Yetmiş;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/80_end.ogg;80;Seksen;Seksen;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/90_end.ogg;90;Doksan;Doksan;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/100_end.ogg;100;Yüz;Yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/200_end.ogg;200;İki yüz;İki yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/300_end.ogg;300;Üç yüz;Üç yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/400_end.ogg;400;Dört yüz;Dört yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/500_end.ogg;500;Beş yüz;Beş yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/600_end.ogg;600;Altı yüz;Altı yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/700_end.ogg;700;Yedi yüz;Yedi yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/800_end.ogg;800;Sekiz yüz;Sekiz yüz;KESİN
+Speech/ENG/MiG-29 Fulcrum/RITA/Messages/900_end.ogg;900;Dokuz yüz;Dokuz yüz;KESİN

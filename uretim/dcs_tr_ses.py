@@ -119,7 +119,9 @@ def son_isleme(giris, cikti, telsiz, kazanc_db, lufs=-16.0, tempo=1.0, tavan_db=
     if abs(tempo - 1.0) > 1e-3:
         # perdeyi bozmadan hızlandır (süre sınırını aşan parçalar için)
         filtreler.append(f"atempo={tempo:.3f}")
-    if telsiz:
+    if telsiz == "interkom":  # kokpit interkomu: hafif bant sınırlama, cızırtı/ağır kompresör yok
+        filtreler += ["highpass=f=180", "lowpass=f=5500"]
+    elif telsiz:
         filtreler += ["highpass=f=300", "lowpass=f=3400",
                       "acompressor=threshold=-18dB:ratio=4:attack=5:release=50"]
     if kompresor:

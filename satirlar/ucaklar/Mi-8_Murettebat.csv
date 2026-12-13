@@ -1,0 +1,283 @@
+﻿dcs_yolu;orijinal;turkce;okunus;guven
+Speech/ENG/Mi-8MT/Messages/Checklist/01/00.ogg;crew, I read the card BEFORE START THE APU;Mürettebat, APU çalıştırma öncesi listeyi okuyorum.;Mürettebat, a pe u çalıştırma öncesi listeyi okuyorum.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/01.ogg;accumulators;Aküler?;Aküler?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/01_00.ogg;turned on, voltage normal;Açık, voltaj normal.;Açık, voltaj normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/02.ogg;recorder;Kayıt cihazı?;Kayıt cihazı?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/02_00.ogg;turned on, working;Açık, çalışıyor.;Açık, çalışıyor.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/03.ogg;spu hearing;İnterkom duyuluyor mu?;İnterkom duyuluyor mu?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/03_00.ogg;good;İyi duyuyorum.;İyi duyuyorum.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/03_01.ogg;good;İyi duyuyorum.;İyi duyuyorum.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/03_02.ogg;good;İyi duyuyorum.;İyi duyuyorum.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/04.ogg;collective lock;Kolektif kilidi?;Kolektif kilidi?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/04_00.ogg;opened;Açık.;Açık.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/05.ogg;spuu;Kuyruk rotoru sınırlayıcı?;Kuyruk rotoru sınırlayıcı?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/05_00.ogg;turned on, OK;Açık, normal.;Açık, normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/06.ogg;stick and pedals;Lövye ve pedallar?;Lövye ve pedallar?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/06_00.ogg;neutral position;Nötr konumda.;Nötr konumda.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/07.ogg;circuit breakers for start and systems;Çalıştırma ve sistem sigortaları?;Çalıştırma ve sistem sigortaları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/07_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/07_01.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/08.ogg;flaps, doors, hatches;Kapaklar ve kapılar?;Kapaklar ve kapılar?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/08_00.ogg;closed;Kapalı.;Kapalı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/09.ogg;wheel brakes;Tekerlek frenleri?;Tekerlek frenleri?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/09_00.ogg;OK, on the stopper, pressure normal;Tamam, kilitli, basınç normal.;Tamam, kilitli, basınç normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/09_01.ogg;OK, on the stopper, pressure normal;Tamam, kilitli, basınç normal.;Tamam, kilitli, basınç normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/10.ogg;rotor brake;Rotor freni?;Rotor freni?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/10_00.ogg;disinhibited;Serbest.;Serbest.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/11.ogg;throttles;Gaz kolları?;Gaz kolları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/11_00.ogg;middle position, latched;Orta konumda, kilitli.;Orta konumda, kilitli.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/12.ogg;collective, correction lever;Kolektif ve düzeltme kolu?;Kolektif ve düzeltme kolu?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/12_00.ogg;lower position, left;Aşağıda, solda.;Aşağıda, solda.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/13.ogg;annunciator lights;İkaz ışıkları?;İkaz ışıkları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/13_00.ogg;OK;Normal.;Normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/13_01.ogg;OK;Normal.;Normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/13_02.ogg;OK;Normal.;Normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/14.ogg;betty;Sesli ikaz?;Sesli ikaz?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/14_00.ogg;OK;Normal.;Normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/15.ogg;vibration equipment;Titreşim cihazı?;Titreşim cihazı?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/15_00.ogg;OK;Normal.;Normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/16.ogg;flight recorder;Uçuş kayıt cihazı?;Uçuş kayıt cihazı?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/16_00.ogg;turned on, manual;Açık, elle.;Açık, elle.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/17.ogg;fire extinguishing system;Yangın söndürme sistemi?;Yangın söndürme sistemi?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/17_00.ogg;fire extinguishing OK;Yangın söndürme normal.;Yangın söndürme normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/18.ogg;consumption switch;Yakıt sarfiyat anahtarı?;Yakıt sarfiyat anahtarı?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/18_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/19.ogg;fuel gauge;Yakıt göstergesi?;Yakıt göstergesi?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/19_00.ogg;OK;Normal.;Normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/20.ogg;generators;Jeneratörler?;Jeneratörler?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/20_00.ogg;disabled;Devre dışı.;Devre dışı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/21.ogg;fuel pumps;Yakıt pompaları?;Yakıt pompaları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/21_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/22.ogg;fuel shutoff valves;Yakıt kesme vanaları?;Yakıt kesme vanaları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/22_00.ogg;opened;Açık.;Açık.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/23.ogg;engines shutdown valves levers;Motor kapatma kolları?;Motor kapatma kolları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/23_00.ogg;in the rear position;Geri konumda.;Geri konumda.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/01/23_01.ogg;in the rear position;Geri konumda.;Geri konumda.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/00.ogg;crew, I read the card WHEN THE APU RUNNING;Mürettebat, APU çalışırken listesini okuyorum.;Mürettebat, a pe u çalışırken listesini okuyorum.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/01.ogg;APU parameters;APU değerleri?;a pe u değerleri?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/01_00.ogg;normal;Değerler normal.;Değerler normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/02.ogg;standby generator;Yedek jeneratör?;Yedek jeneratör?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/02_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/03.ogg;hydraulic switches;Hidrolik anahtarları?;Hidrolik anahtarları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/03_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/04.ogg;beacon light;Çakar lamba?;Çakar lamba?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/04_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/05.ogg;inverter 115 switch;Yüz on beş volt çevirici?;Yüz on beş volt çevirici?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/05_00.ogg;manual;Elle.;Elle.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/06.ogg;readiness for engines start;Motor çalıştırmaya hazır mısınız?;Motor çalıştırmaya hazır mısınız?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/06_00.ogg;ready;Hazırım.;Hazırım.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/06_01.ogg;ready;Hazırım.;Hazırım.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/02/06_02.ogg;ready for start;Çalıştırmaya hazırım.;Çalıştırmaya hazırım.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/00.ogg;crew, I read the card WITH ENGINES ON IDLE;Mürettebat, motorlar rölantide listesini okuyorum.;Mürettebat, motorlar rölantide listesini okuyorum.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/01.ogg;engines parameters;Motor değerleri?;Motor değerleri?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/01_00.ogg;normal;Değerler normal.;Değerler normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/02.ogg;anti dust;Toz önleyici?;Toz önleyici?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/02_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/03.ogg;gearboxes;Dişli kutuları?;Dişli kutuları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/03_00.ogg;warmed, OK;Isındı, normal.;Isındı, normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/04.ogg;hydraulics;Hidrolik?;Hidrolik?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/04_00.ogg;turned on, OK;Açık, normal.;Açık, normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/05.ogg;radio;Telsiz?;Telsiz?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/05_00.ogg;turned on, checked;Açık, kontrol edildi.;Açık, kontrol edildi.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/03/05_01.ogg;turned on, checked;Açık, kontrol edildi.;Açık, kontrol edildi.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/00.ogg;crew, I read the card WITH CORRECTION LEVER RIGHT;Mürettebat, düzeltme kolu sağda listesini okuyorum.;Mürettebat, düzeltme kolu sağda listesini okuyorum.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/01.ogg;generators and rectifiers;Jeneratörler ve doğrultucular?;Jeneratörler ve doğrultucular?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/01_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/02.ogg;standby generator and APU;Yedek jeneratör ve APU?;Yedek jeneratör ve a pe u?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/02_00.ogg;turned off;Kapatıldı.;Kapatıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/03.ogg;inverters switches;Çevirici anahtarları?;Çevirici anahtarları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/03_00.ogg;auto;Otomatikte.;Otomatikte.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/04.ogg;flight recorder;Uçuş kayıt cihazı?;Uçuş kayıt cihazı?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/04_00.ogg;turned on, manual;Açık, elle.;Açık, elle.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/05.ogg;main rotor frequency;Ana rotor devri?;Ana rotor devri?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/05_00.ogg;frequency achieved;Devir tamam.;Devir tamam.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/06.ogg;attitude indicators;Durum göstergeleri?;Durum göstergeleri?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/06_00.ogg;turned on, readings normal;Açık, göstergeler normal.;Açık, göstergeler normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/06_01.ogg;turned on, readings normal;Açık, göstergeler normal.;Açık, göstergeler normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/07.ogg;course system;Pusula sistemi?;Pusula sistemi?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/07_00.ogg;turned on, slaved;Açık, eşlendi.;Açık, eşlendi.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/07_01.ogg;turned on, slaved;Açık, eşlendi.;Açık, eşlendi.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/08.ogg;ADF;Yön bulucu?;Yön bulucu?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/08_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/08_01.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/09.ogg;doppler navigation;Doppler seyrüsefer?;Doppler seyrüsefer?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/09_00.ogg;turned on, ready to work;Açık, çalışmaya hazır.;Açık, çalışmaya hazır.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/10.ogg;IFF;IFF?;ay ef ef?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/10_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/11.ogg;radar altimeter;Radar altimetre?;Radar altimetre?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/11_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/12.ogg;QFE;Meydan basıncı?;Meydan basıncı?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/12_00.ogg;is set;Ayarlandı.;Ayarlandı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/12_01.ogg;is set;Ayarlandı.;Ayarlandı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/13.ogg;EEC, emergency mode;Motor regülatörü, acil durum kipi?;Motor regülatörü, acil durum kipi?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/13_00.ogg;OK, emergency mode turned on;Normal, acil durum kipi açık.;Normal, acil durum kipi açık.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/14.ogg;power plant and transmission parameters;Motor ve aktarma değerleri?;Motor ve aktarma değerleri?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/14_00.ogg;normal;Değerler normal.;Değerler normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/15.ogg;alarm and warning lamps;Alarm ve ikaz lambaları?;Alarm ve ikaz lambaları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/15_00.ogg;do not lit;Yanmıyor.;Yanmıyor.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/15_01.ogg;do not lit;Yanmıyor.;Yanmıyor.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/15_02.ogg;do not lit;Yanmıyor.;Yanmıyor.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/16.ogg;wheel brakes;Tekerlek frenleri?;Tekerlek frenleri?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/04/16_00.ogg;OK;Normal.;Normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/00.ogg;crew, I read the card BEFORE TAKE-OFF;Mürettebat, kalkış öncesi listeyi okuyorum.;Mürettebat, kalkış öncesi listeyi okuyorum.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/01.ogg;obstacles;Engel var mı?;Engel var mı?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/01_00.ogg;no;Yok.;Yok.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/01_01.ogg;no;Yok.;Yok.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/02.ogg;take-off course on HSI;Göstergede kalkış başı?;Göstergede kalkış başı?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/02_00.ogg;is set;Ayarlandı.;Ayarlandı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/02_01.ogg;is set;Ayarlandı.;Ayarlandı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/03.ogg;attitude indicators;Durum göstergeleri?;Durum göstergeleri?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/03_00.ogg;readings are equal;Göstergeler eşit.;Göstergeler eşit.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/04.ogg;autopilot, roll and pitch channels;Otomatik pilot, yatış ve yunuslama kanalları?;Otomatik pilot, yatış ve yunuslama kanalları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/04_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/05.ogg;wheel brakes;Tekerlek frenleri?;Tekerlek frenleri?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/05_00.ogg;wheels disinhibited;Tekerlekler serbest.;Tekerlekler serbest.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/06.ogg;ready to take off;Kalkışa hazır mısınız?;Kalkışa hazır mısınız?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/06_00.ogg;ready;Hazırım.;Hazırım.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/06_01.ogg;ready;Hazırım.;Hazırım.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/05/06_02.ogg;ready;Hazırım.;Hazırım.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/00.ogg;crew, I read the card BEFORE LANDING;Mürettebat, iniş öncesi listeyi okuyorum.;Mürettebat, iniş öncesi listeyi okuyorum.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/01.ogg;landing conditions;İniş koşulları?;İniş koşulları?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/01_00.ogg;known, landing provided;Biliniyor, iniş uygun.;Biliniyor, iniş uygun.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/01_01.ogg;known, landing provided;Biliniyor, iniş uygun.;Biliniyor, iniş uygun.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/02.ogg;autopilot;Otomatik pilot?;Otomatik pilot?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/02_00.ogg;turned on, altitude channel turned off;Açık, irtifa kanalı kapalı.;Açık, irtifa kanalı kapalı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/03.ogg;systems serviceability;Sistemler çalışıyor mu?;Sistemler çalışıyor mu?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/03_00.ogg;OK;Normal.;Normal.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/04.ogg;radar altimeter;Radar altimetre?;Radar altimetre?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/04_00.ogg;height is set;Yükseklik ayarlandı.;Yükseklik ayarlandı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/05.ogg;course system;Pusula sistemi?;Pusula sistemi?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/05_00.ogg;slaved;Eşlendi.;Eşlendi.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/06.ogg;anti dust;Toz önleyici?;Toz önleyici?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/06_00.ogg;turned on;Açıldı.;Açıldı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/07.ogg;landing course on HSI;Göstergede iniş başı?;Göstergede iniş başı?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/07_00.ogg;is set;Ayarlandı.;Ayarlandı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/07_01.ogg;is set;Ayarlandı.;Ayarlandı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/08.ogg;readiness for landing;İnişe hazır mısınız?;İnişe hazır mısınız?;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/08_00.ogg;ready;Hazırım.;Hazırım.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/08_01.ogg;ready;Hazırım.;Hazırım.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/06/08_02.ogg;ready;Hazırım.;Hazırım.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/Front.ogg;Wind Front;Rüzgâr önden.;Rüzgâr önden.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/FrontLeft.ogg;Wind Front Left;Rüzgâr sol önden.;Rüzgâr sol önden.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/FrontRight.ogg;Wind Front Right;Rüzgâr sağ önden.;Rüzgâr sağ önden.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/Back.ogg;Wind Back;Rüzgâr arkadan.;Rüzgâr arkadan.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/BackLeft.ogg;Wind Back Left;Rüzgâr sol arkadan.;Rüzgâr sol arkadan.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/BackRight.ogg;Wind Back Right;Rüzgâr sağ arkadan.;Rüzgâr sağ arkadan.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/Left.ogg;Wind Left;Rüzgâr soldan.;Rüzgâr soldan.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/Right.ogg;Wind Right;Rüzgâr sağdan.;Rüzgâr sağdan.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/Calm.ogg;Calm;Rüzgâr sakin.;Rüzgâr sakin.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/Light.ogg;Light;Hafif.;Hafif.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/Average.ogg;Average;Orta kuvvette.;Orta kuvvette.;KESİN
+Speech/ENG/Mi-8MT/Messages/Checklist/Wind/Stiff.ogg;Strong;Kuvvetli.;Kuvvetli.;KESİN
+Speech/ENG/Mi-8MT/Messages/Procedures/14_01.ogg;Checklist Completed;Kontrol listesi tamamlandı.;Kontrol listesi tamamlandı.;KESİN
+Speech/ENG/Mi-8MT/Messages/Procedures/01_01_01.ogg;OpenDoor;Kapıyı aç.;Kapıyı aç.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/01_01_02.ogg;DoorOpened;Kapı açıldı.;Kapı açıldı.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/01_02_01.ogg;CloseDoor;Kapıyı kapat.;Kapıyı kapat.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/01_02_02.ogg;DoorClosed;Kapı kapandı.;Kapı kapandı.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/02_01_01.ogg;OpenLeaf;Arka kapakları aç.;Arka kapakları aç.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/02_01_02.ogg;LeafOpened;Arka kapaklar açıldı.;Arka kapaklar açıldı.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/02_02_01.ogg;CloseLeaf;Arka kapakları kapat.;Arka kapakları kapat.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/02_02_02.ogg;LeafClosed;Arka kapaklar kapandı.;Arka kapaklar kapandı.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/03_01_01.ogg;StartAPU_Command;APU'yu çalıştır.;a pe u'yu çalıştır.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/03_01_02.ogg;StartAPU_Answer;APU'yu çalıştırıyorum.;a pe u'yu çalıştırıyorum.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/03_02.ogg;StartAPU_AutoOn;Otomatik devrede.;Otomatik devrede.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/03_03.ogg;StartAPU_VoltageNorm;Voltaj normal.;Voltaj normal.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/03_04.ogg;StartAPU_TemprGrowsPressNorm;Sıcaklık artıyor, basınç normal.;Sıcaklık artıyor, basınç normal.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/03_05.ogg;StartAPU_ApuRunningReadingsNorm;APU çalışıyor, göstergeler normal.;a pe u çalışıyor, göstergeler normal.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_01_01.ogg;StartEngines_StartLeftEngine_Command;Sol motoru çalıştır.;Sol motoru çalıştır.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_01_02.ogg;StartEngines_ClearPropLeft;Solda pervaneden uzak dur!;Solda pervaneden uzak dur!;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_01_03.ogg;StartEngines_StartLeftEngine_Answer;Sol motoru çalıştırıyorum.;Sol motoru çalıştırıyorum.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_02_01.ogg;StartEngines_StartRightEngine_Command;Sağ motoru çalıştır.;Sağ motoru çalıştır.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_02_02.ogg;StartEngines_ClearPropRight;Sağda pervaneden uzak dur!;Sağda pervaneden uzak dur!;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_02_03.ogg;StartEngines_StartRightEngine_Answer;Sağ motoru çalıştırıyorum.;Sağ motoru çalıştırıyorum.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_03.ogg;StartEngines_SpeedGrows;Devir artıyor.;Devir artıyor.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_04.ogg;StartEngines_OilPressureGrows;Yağ basıncı artıyor.;Yağ basıncı artıyor.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_05.ogg;StartEngines_TemperatureGrows;Sıcaklık artıyor.;Sıcaklık artıyor.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_06.ogg;StartEngines_LeftIdleParamsNormal;Sol motor rölantide, değerler normal.;Sol motor rölantide, değerler normal.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/04_07.ogg;StartEngines_RightIdleParamsNormal;Sağ motor rölantide, değerler normal.;Sağ motor rölantide, değerler normal.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/05_01.ogg;TurnDevicesOn;Cihazları aç.;Cihazları aç.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/05_02.ogg;CheckDevices;Cihazları kontrol et.;Cihazları kontrol et.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/06_01_01.ogg;TurnAutopilotOn;Otomatik pilotu aç.;Otomatik pilotu aç.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/06_01_02.ogg;AutopilotPitchRollOn;Otomatik pilot, yunuslama ve yatış açık.;Otomatik pilot, yunuslama ve yatış açık.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/07_01.ogg;PerformControlHover;Kontrol askısı yapıyorum.;Kontrol askısı yapıyorum.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/07_02.ogg;CrewTakeOff;Mürettebat, kalkıyoruz.;Mürettebat, kalkıyoruz.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/08_01_01.ogg;IcingZoneEndedTurnAntiIceOff;Buzlanma bitti, buz önlemeyi kapat.;Buzlanma bitti, buz önlemeyi kapat.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/08_01_02.ogg;RotorsAntiIcingOff;Rotor buz önleme kapalı.;Rotor buz önleme kapalı.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/09_01_01.ogg;TurnDustProofDeviceOn;Toz önleyiciyi aç.;Toz önleyiciyi aç.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/09_01_02.ogg;DustProofDeviceOn;Toz önleyici açık.;Toz önleyici açık.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/09_02_01.ogg;TurnDustProofDeviceOff;Toz önleyiciyi kapat.;Toz önleyiciyi kapat.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/09_02_02.ogg;DustProofDeviceOff;Toz önleyici kapalı.;Toz önleyici kapalı.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_01_01.ogg;Descent_H60Decision;Yükseklik altmış, karar.;Yükseklik altmış, karar.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_01_02.ogg;Descent_CrewLanding;Mürettebat, iniyoruz.;Mürettebat, iniyoruz.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_02_01.ogg;Descent_H40Speed;Yükseklik kırk, hız?;Yükseklik kırk, hız?;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_02_02.ogg;Descent_H30Speed;Yükseklik otuz, hız?;Yükseklik otuz, hız?;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_02_03.ogg;Descent_H20Speed;Yükseklik yirmi, hız?;Yükseklik yirmi, hız?;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_02_04.ogg;Descent_H10Speed;Yükseklik on, hız?;Yükseklik on, hız?;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_01.ogg;Descent_Speed120;Hız yüz yirmi.;Hız yüz yirmi.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_02.ogg;Descent_Speed110;Hız yüz on.;Hız yüz on.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_03.ogg;Descent_Speed100;Hız yüz.;Hız yüz.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_04.ogg;Descent_Speed90;Hız doksan.;Hız doksan.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_05.ogg;Descent_Speed80;Hız seksen.;Hız seksen.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_06.ogg;Descent_Speed70;Hız yetmiş.;Hız yetmiş.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_07.ogg;Descent_Speed60;Hız altmış.;Hız altmış.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_08.ogg;Descent_Speed50;Hız elli.;Hız elli.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_09.ogg;Descent_Speed40;Hız kırk.;Hız kırk.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_10.ogg;Descent_Speed30;Hız otuz.;Hız otuz.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_11.ogg;Descent_Speed20;Hız yirmi.;Hız yirmi.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/10_03_12.ogg;Descent_Speed10;Hız on.;Hız on.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/11_01_01.ogg;CheckFuel_20min;Yirmi dakika, yakıtı kontrol et.;Yirmi dakika, yakıtı kontrol et.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/11_01_02.ogg;CheckFuel_40min;Kırk dakika, yakıtı kontrol et.;Kırk dakika, yakıtı kontrol et.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/11_01_03.ogg;CheckFuel_60min;Altmış dakika, yakıtı kontrol et.;Altmış dakika, yakıtı kontrol et.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/11_01_04.ogg;CheckFuel;Yakıtı kontrol et.;Yakıtı kontrol et.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/12_01.ogg;CrewLanding;Mürettebat, inişe geçiyoruz.;Mürettebat, inişe geçiyoruz.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/13_01_01.ogg;TurnOffConsumers_GetReadyToStopEngines;Elektrikli cihazları kapat, motor kapatmaya hazırlan.;Elektrikli cihazları kapat, motor kapatmaya hazırlan.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/13_02_01.ogg;CoolingTimeWasOver_ReadyToShutdown;Soğuma süresi doldu, kapatmaya hazır.;Soğuma süresi doldu, kapatmaya hazır.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/13_02_02.ogg;ReadyToShutdown_StopEngines;Motorları kapat.;Motorları kapat.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/13_02_03.ogg;ReadyToShutdown;Kapatmaya hazır.;Kapatmaya hazır.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/13_03.ogg;RunningOutTimeOfEngineTurbinesNormal;Türbinlerin durma süresi normal.;Türbinlerin durma süresi normal.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/Procedures/13_04.ogg;FlightIsOver;Uçuş bitti.;Uçuş bitti.;KESİN-ANLAM
+Speech/ENG/Mi-8MT/Messages/adjusting pitch channel.ogg;adjusting pitch channel;Yunuslama kanalını ayarlıyorum.;Yunuslama kanalını ayarlıyorum.;KESİN
+Speech/ENG/Mi-8MT/Messages/adjusting roll channel.ogg;adjusting roll channel;Yatış kanalını ayarlıyorum.;Yatış kanalını ayarlıyorum.;KESİN
+Speech/ENG/Common/External Cargo/Messages/meter.ogg;meter;Bir metre;Bir metre;KESİN
+Speech/ENG/Common/External Cargo/Messages/two.ogg;two;İki;İki;KESİN
+Speech/ENG/Common/External Cargo/Messages/three.ogg;three;Üç;Üç;KESİN
+Speech/ENG/Common/External Cargo/Messages/five.ogg;five;Beş;Beş;KESİN
+Speech/ENG/Common/External Cargo/Messages/ten.ogg;ten;On;On;KESİN
+Speech/ENG/Common/External Cargo/Messages/fifteen.ogg;ten;On beş;On beş;KESİN
+Speech/ENG/Common/External Cargo/Messages/twenty.ogg;twenty;Yirmi;Yirmi;KESİN
+Speech/ENG/Common/External Cargo/Messages/thirty.ogg;thirty;Otuz;Otuz;KESİN
+Speech/ENG/Common/External Cargo/Messages/fifty.ogg;fifty;Elli;Elli;KESİN
+Speech/ENG/Common/External Cargo/Messages/sixty.ogg;sixty;Altmış;Altmış;KESİN
+Speech/ENG/Common/External Cargo/Messages/one_hundred.ogg;one_hundred;Yüz;Yüz;KESİN
+Speech/ENG/Common/External Cargo/Messages/one_hundred_and_fifty.ogg;one_hundred_and_fifty;Yüz elli;Yüz elli;KESİN
+Speech/ENG/Common/External Cargo/Messages/above.ogg;above;Yukarı;Yukarı;KESİN
+Speech/ENG/Common/External Cargo/Messages/below.ogg;below;Aşağı;Aşağı;KESİN
+Speech/ENG/Common/External Cargo/Messages/back.ogg;back;Geri;Geri;KESİN
+Speech/ENG/Common/External Cargo/Messages/forward.ogg;forward;İleri;İleri;KESİN
+Speech/ENG/Common/External Cargo/Messages/left.ogg;left_crg;Sola doğru;Sola doğru;KESİN
+Speech/ENG/Common/External Cargo/Messages/right.ogg;right_crg;Sağa doğru;Sağa doğru;KESİN
+Speech/ENG/Common/External Cargo/Messages/hold_height.ogg;hold_height;Yüksekliği koru.;Yüksekliği koru.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/lock_closed.ogg;lock_closed;Kilit kapandı.;Kilit kapandı.;KESİN
+Speech/ENG/Common/External Cargo/Messages/cargo_hooked.ogg;cargo_hooked;Yük bağlandı.;Yük bağlandı.;KESİN
+Speech/ENG/Common/External Cargo/Messages/above_cargo.ogg;above_cargo;Yükün üstündeyiz.;Yükün üstündeyiz.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/taut_of_rope.ogg;taut_of_rope;Halat geriliyor.;Halat geriliyor.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/rope_was_taut.ogg;rope_was_taut;Halat gerildi.;Halat gerildi.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/meter_ground.ogg;meter_ground;Yük yerden bir metre.;Yük yerden bir metre.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/three_ground.ogg;three_ground;Yük yerden üç metre.;Yük yerden üç metre.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/five_ground.ogg;five_ground;Yük yerden beş metre.;Yük yerden beş metre.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/ten_ground.ogg;ten_ground;Yük yerden on metre.;Yük yerden on metre.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/fifteen_ground.ogg;fifteen_ground;Yük yerden on beş metre.;Yük yerden on beş metre.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/cargo_ropes_normal.ogg;cargo_ropes_normal;Yük ve halatlar normal.;Yük ve halatlar normal.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/cargo_ropes_normal_2.ogg;cargo_ropes_normal_2;Yük normal, halatlar normal.;Yük normal, halatlar normal.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/longitudinal_swing.ogg;longitudinal_swing;Yük ileri geri sallanıyor.;Yük ileri geri sallanıyor.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/transverse_swing.ogg;transverse_swing;Yük yana sallanıyor.;Yük yana sallanıyor.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/sixty_to_ground.ogg;sixty_to_ground;Yere altmış.;Yere altmış.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/thirty_to_ground.ogg;thirty_to_ground;Yere otuz.;Yere otuz.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/twenty_to_ground.ogg;twenty_to_ground;Yere yirmi.;Yere yirmi.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/ten_to_ground.ogg;ten_to_ground;Yere on.;Yere on.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/three_to_ground.ogg;three_to_ground;Yere üç.;Yere üç.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/one_to_ground.ogg;one_to_ground;Yere bir.;Yere bir.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/cargo_ground_reset.ogg;cargo_ground_reset;Yük yerde, bırak.;Yük yerde, bırak.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/over_the_zone.ogg;over_the_zone;Bölgenin üstündeyiz.;Bölgenin üstündeyiz.;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/rope_is_torn.ogg;rope_is_torn;Halat koptu!;Halat koptu!;KESİN-ANLAM
+Speech/ENG/Common/External Cargo/Messages/cargo_is_unhooked.ogg;cargo_is_unhooked;Yük bırakıldı.;Yük bırakıldı.;KESİN-ANLAM

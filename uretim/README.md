@@ -55,8 +55,13 @@ Komutlar `uretim/` klasöründen çalıştırılır; CSV'ler depo kökündeki `.
    - Düşük puanlılar için: `python araclar/sade_ara.py`, sonra `python araclar/xtts_uret.py --yeniden dusuk`.
    - `python araclar/xtts_sec.py`: konuşmacıları baştan seçmek isterseniz (`seslerim.json`'u yeniden yazar).
 4. **Birleştirme:** `python araclar/birlestir_v04.py --surum 1.0 [--kur]` → `cikti/modlar/`.
-5. **Denetim:** `python araclar/denetle.py`, `python araclar/yukseklik_duzelt.py`.
-6. **Paket:** `python araclar/paketle_dagitim.py 1.0` → `cikti/TurkceSesModu_v1.0.zip`. Betik zip içeriğini listeler; yasaklı dosya ya da kişisel iz bulursa hata verir.
+5. **Uçak modları (XTTS ortamı):**
+   - `python araclar/ucak_csv_uret.py`: `satirlar/ucaklar/*.csv` (kendi DCS kurulumunuzu okur; hazır CSV'ler depoda).
+   - `python araclar/xtts_uret.py --ucak`: `sesler_ucak.json` içindeki konuşmacılarla üretir. Konuşmacıları baştan seçmek için `araclar/ucak_ses_sec.py`.
+   - `python araclar/ucak_birlestir.py [--kur]` → `cikti/modlar_ucak/` (azami seviye adımı dahil).
+6. **Azami seviye (v1.0 modları):** `cikti/modlar` klasörünü `cikti/modlar_ham` olarak kopyalayın, sonra `python araclar/yukseklik_azami.py cikti/modlar_ham cikti/modlar`. Aynı dosya iki kez işlenmemeli. Sonra `python araclar/seviye_uyarla.py cikti/modlar_ham cikti/modlar <olcum.json>`: yükseltmenin anlaşılırlığını düşürdüğü sesleri daha hafif sınırlama ile yeniden işler (Whisper gerekir; `<olcum.json>` önceki adımın `--olcum` çıktısıdır).
+7. **Denetim:** `python araclar/denetle.py`, `python araclar/yukseklik_duzelt.py`.
+8. **Paket:** `python araclar/paketle_dagitim.py 1.1.0-beta` → `cikti/TurkceSesModu_v1.1.0-beta.zip`. Betik zip içeriğini listeler; yasaklı dosya ya da kişisel iz bulursa hata verir.
 
 Telsiz menüsü çevirileri: `araclar/telsiz_menu.py` (menü metinleri) ve `../menu_yamasi/telsiz_tr_uret.py` (`telsiz_tr.csv`).
 

@@ -24,6 +24,7 @@ import shutil
 import subprocess
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -190,7 +191,11 @@ def main():
     p.add_argument("--yeniden", choices=["yedek", "dusuk"],
                    help="yedek: eski sürümde başka sese düşmüş metinleri; dusuk: düşük puanlı metinleri "
                         "yeniden üret")
+    p.add_argument("--ucak", action="store_true", help="v1.0 rolleri yerine uçak modları (ucak_ortak.py)")
     a = p.parse_args()
+    if a.ucak:
+        import ucak_ortak
+        globals()["o"] = ucak_ortak
     cfg = json.loads((o.KOK / "config.json").read_text(encoding="utf-8"))
     os.environ["PATH"] = cfg["ffmpeg_dir"] + os.pathsep + os.environ["PATH"]
     sesler = o.sesler()
@@ -242,6 +247,11 @@ def main():
     print(f"{len(isler)} benzersiz metin; üretilecek {len(eksik)}", flush=True)
     eksik.sort(key=lambda k: (isler[k]["tanim"]["tip"], isler[k]["ses"]))
 
+    # özgün sürelerin referans seslerini önceden ve paralel indir (önbellekte olanlar atlanır)
+    with ThreadPoolExecutor(8) as havuz:
+        list(havuz.map(lambda k: orijinal_sure(isler[k]["ingilizce"], gecici),
+                       {max(isler[k]["ingilizce"], key=len): k for k in eksik}.values()))
+    print("süre referansları hazır", flush=True)
     xt = wh = None
     bas = time.time()
     for n, k in enumerate(eksik, 1):
@@ -305,6 +315,8 @@ def main():
                     bj = max(olcut(h, d_) for h in hedefler)
                     if bj > b + 1e-9:  # eşitlikte kırpılmış hâl (önce gelen) kalır
                         b, duyulan, dosya, meta, secilen, ham_sec = bj, d_, ogg, m, j, aday
+                    if b >= 1.0 - 1e-9:  # tam puan: eşitlikte önce gelen kazandığı için kalan adaylar sonucu değiştirmez
+                        break
                 denemeler.append({"seed": seed, "metin": metin, "duyulan": duyulan, "benzerlik": round(b, 3),
                                   "kirpildi": secilen is not None and secilen < len(adaylar) - 1})
                 if en_iyi is None or b > en_iyi[0]:

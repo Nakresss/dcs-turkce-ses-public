@@ -6,6 +6,7 @@ DCS World'ün telsiz menüsünü (F1–F10) ve telsiz altyazılarını Türkçe 
 |---|---|
 | `yamala.py` | Aracın kendisi (arayüz + komut satırı) |
 | `telsiz_tr.csv` | Çeviriler (exe'ye gömülür) |
+| `test_yamala.py` | Testler (geçici sahte DCS klasöründe çalışır, oyuna dokunmaz) |
 | `telsiz_tr_uret.py` | `telsiz_tr.csv`'yi üretir |
 | `surum_bilgisi.txt` | exe sürüm bilgisi kaynağı (PyInstaller `--version-file`) |
 | `ikon.ico`, `ikon_uret.py` | exe ikonu ve onu üreten betik |

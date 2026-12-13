@@ -1,0 +1,44 @@
+﻿dcs_yolu;orijinal;turkce;okunus;guven
+Speech/ENG/Common/BETTY/Messages/LeftEngineFire.ogg;Left Engine Fire;Sol motor yangını!;Sol motor yangını!;KESİN
+Speech/ENG/Common/BETTY/Messages/RightEngineFire.ogg;Right Engine Fire;Sağ motor yangını!;Sağ motor yangını!;KESİN
+Speech/ENG/Common/BETTY/Messages/MaximumAngleOfAttack.ogg;Maximum Angle Of Attack, Maximum G;Azami hücum açısı!;Azami hücum açısı!;KESİN
+Speech/ENG/Common/BETTY/Messages/AngleOfAttackOverLimit.ogg;Angle Of Attack Over Limit;Hücum açısı sınırın üstünde!;Hücum açısı sınırın üstünde!;KESİN
+Speech/ENG/Common/BETTY/Messages/MaximumG.ogg;Maximum G;Azami G!;Azami G!;KESİN
+Speech/ENG/Common/BETTY/Messages/GearDown.ogg;Gear Down;İniş takımı aç!;İniş takımı aç!;KESİN
+Speech/ENG/Common/BETTY/Messages/GearUp.ogg;Gear Up;İniş takımı topla!;İniş takımı topla!;KESİN
+Speech/ENG/Common/BETTY/Messages/MaximumSpeed.ogg;Maximum Speed;Azami hız!;Azami hız!;KESİN
+Speech/ENG/Common/BETTY/Messages/MinimumSpeed.ogg;Minimum Speed;Asgari hız!;Asgari hız!;KESİN
+Speech/ENG/Common/BETTY/Messages/Missile3OClockLow.ogg;Missile 3 O'Clock Low;Füze, saat üç, alçakta!;Füze, saat üç, alçakta!;KESİN
+Speech/ENG/Common/BETTY/Messages/Missile3OClockHigh.ogg;Missile 3 O'Clock High;Füze, saat üç, yüksekte!;Füze, saat üç, yüksekte!;KESİN
+Speech/ENG/Common/BETTY/Messages/Missile6OClockLow.ogg;Missile 6 O'Clock Low;Füze, saat altı, alçakta!;Füze, saat altı, alçakta!;KESİN
+Speech/ENG/Common/BETTY/Messages/Missile6OClockHigh.ogg;Missile 6 O'Clock High;Füze, saat altı, yüksekte!;Füze, saat altı, yüksekte!;KESİN
+Speech/ENG/Common/BETTY/Messages/Missile9OClockLow.ogg;Missile 9 O' Clock Low;Füze, saat dokuz, alçakta!;Füze, saat dokuz, alçakta!;KESİN
+Speech/ENG/Common/BETTY/Messages/Missile9OClockHigh.ogg;Missile 9 O'Clock High;Füze, saat dokuz, yüksekte!;Füze, saat dokuz, yüksekte!;KESİN
+Speech/ENG/Common/BETTY/Messages/Missile12OClockLow.ogg;Missile 12 O'Clock Low;Füze, saat on iki, alçakta!;Füze, saat on iki, alçakta!;KESİN
+Speech/ENG/Common/BETTY/Messages/Missile12OClockHigh.ogg;Missile 12 O'Clock High;Füze, saat on iki, yüksekte!;Füze, saat on iki, yüksekte!;KESİN
+Speech/ENG/Common/BETTY/Messages/Bingo.ogg;Bingo;Yakıt kritik!;Yakıt kritik!;KESİN
+Speech/ENG/Common/BETTY/Messages/Attitude Indication Failure.ogg;Attitude Indication Failure;Durum göstergesi arızası!;Durum göstergesi arızası!;KESİN
+Speech/ENG/Common/BETTY/Messages/RadarFailure.ogg;Radar Failure;Radar arızası!;Radar arızası!;KESİN
+Speech/ENG/Common/BETTY/Messages/EOSFailure.ogg;EOS Failure;Elektro-optik sistem arızası!;Elektro-optik sistem arızası!;KESİN
+Speech/ENG/Common/BETTY/Messages/SystemsFailure.ogg;Systems Failure;Sistem arızası!;Sistem arızası!;KESİN
+Speech/ENG/Common/BETTY/Messages/TWSFailure.ogg;TWS Failure;Radar ikaz arızası!;Radar ikaz arızası!;KESİN
+Speech/ENG/Common/BETTY/Messages/MLWSFailure.ogg;MLWS Failure;Füze ikaz arızası!;Füze ikaz arızası!;KESİN
+Speech/ENG/Common/BETTY/Messages/ECMFailure.ogg;ECM Failure;Karıştırıcı arızası!;Karıştırıcı arızası!;KESİN
+Speech/ENG/Common/BETTY/Messages/NCSFailure.ogg;NCS Failure;Seyrüsefer sistemi arızası!;Seyrüsefer sistemi arızası!;KESİN
+Speech/ENG/Common/BETTY/Messages/A ci eS failure. Take manual control.ogg;ACS Failure;Otomatik kumanda arızası! Kumandayı al!;Otomatik kumanda arızası! Kumandayı al!;KESİN
+Speech/ENG/Common/BETTY/Messages/ThrottleBackLeftEngine.ogg;Throttle Back Left Engine;Sol motor gazını kes!;Sol motor gazını kes!;KESİN
+Speech/ENG/Common/BETTY/Messages/ThrottleBackRightEngine.ogg;Throttle Back Right Engine;Sağ motor gazını kes!;Sağ motor gazını kes!;KESİN
+Speech/ENG/Common/BETTY/Messages/Power.ogg;Power;Güç!;Güç!;KESİN
+Speech/ENG/Common/BETTY/Messages/HydrolicsFailure.ogg;Hydrolics Failure;Hidrolik arızası!;Hidrolik arızası!;KESİN
+Speech/ENG/Common/BETTY/Messages/Eject.ogg;Eject;Atla! Atla!;Atla! Atla!;KESİN
+Speech/ENG/Common/BETTY/Messages/GOverLimit.ogg;G Over Limit;G sınırı aşıldı!;G sınırı aşıldı!;KESİN
+Speech/ENG/Common/BETTY/Messages/Fuel1500.ogg;Fuel 1500;Yakıt bin beş yüz.;Yakıt bin beş yüz.;KESİN
+Speech/ENG/Common/BETTY/Messages/Fuel800.ogg;Fuel 800;Yakıt sekiz yüz.;Yakıt sekiz yüz.;KESİN
+Speech/ENG/Common/BETTY/Messages/Fuel500.ogg;Fuel 500;Yakıt beş yüz.;Yakıt beş yüz.;KESİN
+Speech/ENG/Common/BETTY/Messages/PullUp.ogg;Pull Up;Burnu kaldır!;Burnu kaldır!;KESİN
+Speech/ENG/Common/BETTY/Messages/LaunchAuthorised.ogg;Launch Authorised;Atış serbest.;Atış serbest.;KESİN
+Speech/ENG/Common/BETTY/Messages/MissileMissile.ogg;Missile Missile;Füze! Füze!;Füze! Füze!;KESİN
+Speech/ENG/Common/BETTY/Messages/ShootShoot.ogg;Shoot Shoot;Ateş! Ateş!;Ateş! Ateş!;KESİN
+Speech/ENG/Common/BETTY/Messages/FlightControls.ogg;Flight Controls;Uçuş kumandaları!;Uçuş kumandaları!;KESİN
+Speech/ENG/Common/BETTY/Messages/WarningWarning.ogg;Warning Warning;Uyarı! Uyarı!;Uyarı! Uyarı!;KESİN
+Speech/ENG/Common/BETTY/Messages/Upravlay vrutchnuiy.ogg;Take manual control;Kumandayı al!;Kumandayı al!;KESİN

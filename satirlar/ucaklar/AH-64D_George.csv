@@ -1,0 +1,491 @@
+﻿dcs_yolu;orijinal;turkce;okunus;guven
+Speech/ENG/AH-64D/George_Pilot/P-180.ogg;Break_180: P-180;Geri dönüyorum, yüz seksen.;Geri dönüyorum, yüz seksen.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Aligning.ogg;Aligining: P-Aligning;Hizalanıyorum.;Hizalanıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Break-Left.ogg;Break_Left: P-Break-Left;Sola kırıyorum!;Sola kırıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Break-Right.ogg;Break_Right: P-Break-Right;Sağa kırıyorum!;Sağa kırıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-CMWS-Armed.ogg;CMWS_Armed: P-CMWS-Armed;Füze ikaz kurulu.;Füze ikaz kurulu.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-CMWS-Auto.ogg;CMWS_Auto: P-CMWS-Auto;Füze ikaz otomatikte.;Füze ikaz otomatikte.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-CMWS-Bypass.ogg;CMWS_Bypass: P-CMWS-Bypass;Füze ikaz baypasta.;Füze ikaz baypasta.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-CMWS-Safed.ogg;CMWS_Safed: P-CMWS-Safed;Füze ikaz emniyette.;Füze ikaz emniyette.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Decreasing-Alt.ogg;Decreasing_Alt: P-Decreasing-Alt;İrtifa azaltıyorum.;İrtifa azaltıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Direct.ogg;Direct: P-Direct;Doğrudan gidiyorum.;Doğrudan gidiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Increase-Alt.ogg;Increase_Alt: P-Increase-Alt;İrtifa artırıyorum.;İrtifa artırıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Left.ogg;Left: P-Left;Sola doğru.;Sola doğru.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Location.ogg;Location: P-Location;Konuma gidiyorum.;Konuma gidiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Move-Back.ogg;Move_Back: P-Move-Back;Geri gidiyorum.;Geri gidiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Move-Forward.ogg;Move_Forward: P-Move-Forward;İleri gidiyorum.;İleri gidiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Right.ogg;Right: P-Right;Sağa doğru.;Sağa doğru.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Slide-Left.ogg;Slide_Left: P-Slide-Left;Sola kayıyorum.;Sola kayıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Slide-Right.ogg;Slide_Right: P-Slide-Right;Sağa kayıyorum.;Sağa kayıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Slow-Down.ogg;Slow_Down: P-Slow-Down;Yavaşlıyorum.;Yavaşlıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Speed-Up.ogg;Speed_Up: P-Speed-Up;Hızlanıyorum.;Hızlanıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Stopping.ogg;Stopping: P-Stopping;Duruyorum.;Duruyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Coming-Up.ogg;Coming_Up: P-Coming-Up;Yükseliyorum.;Yükseliyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-Coming-Down.ogg;Coming_Down: P-Coming-Down;Alçalıyorum.;Alçalıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested speed-1.ogg;At_Speed: At requested speed-1;İstenen hızdayım.;İstenen hızdayım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested speed-2.ogg;At_Speed: At requested speed-2;Hız tamam.;Hız tamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested speed-3.ogg;At_Speed: At requested speed-3;İstediğin hızdayız.;İstediğin hızdayız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested altitude-1.ogg;At_Alt: At requested altitude-1;İstenen irtifadayım.;İstenen irtifadayım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested altitude-2.ogg;At_Alt: At requested altitude-2;İrtifa tamam.;İrtifa tamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested altitude-3.ogg;At_Alt: At requested altitude-3;İstediğin irtifadayız.;İstediğin irtifadayız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested heading-1.ogg;At_Course: At requested heading-1;İstenen baştayım.;İstenen baştayım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested heading-2.ogg;At_Course: At requested heading-2;Baş tamam.;Baş tamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested heading-3.ogg;At_Course: At requested heading-3;İstediğin baştayız.;İstediğin baştayız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested heading-4.ogg;At_Course: At requested heading-4;Başa oturdum.;Başa oturdum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested heading slow-1.ogg;At_Course_Slow: At requested heading slow-1;Baş tamam, hız düşük.;Baş tamam, hız düşük.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested heading slow-2.ogg;At_Course_Slow: At requested heading slow-2;Baştayız, yavaş gidiyoruz.;Baştayız, yavaş gidiyoruz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/At requested heading slow-3.ogg;At_Course_Slow: At requested heading slow-3;İstenen baştayım, yavaşım.;İstenen baştayım, yavaşım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-no takeoff-1.ogg;No_Takeoff: P-no takeoff-1;Kalkamıyorum.;Kalkamıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-no takeoff-2.ogg;No_Takeoff: P-no takeoff-2;Kalkış mümkün değil.;Kalkış mümkün değil.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-no takeoff-3.ogg;No_Takeoff: P-no takeoff-3;Şu an kalkamayız.;Şu an kalkamayız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy takeoff-1.ogg;Heavy_Takeoff: P-heavy takeoff-1;Kalkış için çok ağırız.;Kalkış için çok ağırız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy takeoff-2.ogg;Heavy_Takeoff: P-heavy takeoff-2;Ağırlık fazla, kalkamıyoruz.;Ağırlık fazla, kalkamıyoruz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy takeoff-3.ogg;Heavy_Takeoff: P-heavy takeoff-3;Çok ağırız, kalkış olmaz.;Çok ağırız, kalkış olmaz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy takeoff-4.ogg;Heavy_Takeoff: P-heavy takeoff-4;Bu ağırlıkla kalkamayız.;Bu ağırlıkla kalkamayız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy climb IGE-1.ogg;Heavy_Climb_IGE: P-heavy climb IGE-1;Yer etkisinde tırmanmak için ağırız.;Yer etkisinde tırmanmak için ağırız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy climb IGE-2.ogg;Heavy_Climb_IGE: P-heavy climb IGE-2;Çok ağırız, yere yakın kalmalıyız.;Çok ağırız, yere yakın kalmalıyız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy climb IGE-3.ogg;Heavy_Climb_IGE: P-heavy climb IGE-3;Yer etkisinde tırmanamıyorum.;Yer etkisinde tırmanamıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy climb IGE-4.ogg;Heavy_Climb_IGE: P-heavy climb IGE-4;Ağırlık fazla, yer etkisinde kalıyorum.;Ağırlık fazla, yer etkisinde kalıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy climb OGE-1.ogg;Heavy_Climb_OGE: P-heavy climb OGE-1;Yer etkisi dışında tırmanmak için ağırız.;Yer etkisi dışında tırmanmak için ağırız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy climb OGE-2.ogg;Heavy_Climb_OGE: P-heavy climb OGE-2;Yer etkisi dışında askı yapamayız.;Yer etkisi dışında askı yapamayız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy climb OGE-3.ogg;Heavy_Climb_OGE: P-heavy climb OGE-3;Çok ağırız, daha fazla tırmanamam.;Çok ağırız, daha fazla tırmanamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-heavy climb OGE-4.ogg;Heavy_Climb_OGE: P-heavy climb OGE-4;Ağırlık fazla, yer etkisinden çıkamıyoruz.;Ağırlık fazla, yer etkisinden çıkamıyoruz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-speed VSSE-1.ogg;Speed_VSSE: P-speed VSSE-1;Tek motor emniyet hızının altındayız.;Tek motor emniyet hızının altındayız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-speed VSSE-2.ogg;Speed_VSSE: P-speed VSSE-2;Hız, tek motor sınırının altında.;Hız, tek motor sınırının altında.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-speed VSSE-3.ogg;Speed_VSSE: P-speed VSSE-3;Dikkat, tek motor emniyet hızı.;Dikkat, tek motor emniyet hızı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-speed VSSE-4.ogg;Speed_VSSE: P-speed VSSE-4;Tek motor hızının altına iniyoruz.;Tek motor hızının altına iniyoruz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-speed OGE-1.ogg;Speed_OGE: P-speed OGE-1;Yer etkisi dışı askı için hızı düşüremem.;Yer etkisi dışı askı için hızı düşüremem.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-speed OGE-2.ogg;Speed_OGE: P-speed OGE-2;Yavaşlarsak irtifa kaybederiz.;Yavaşlarsak irtifa kaybederiz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-speed OGE-3.ogg;Speed_OGE: P-speed OGE-3;Bu ağırlıkta daha yavaş uçamam.;Bu ağırlıkta daha yavaş uçamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-speed OGE-4.ogg;Speed_OGE: P-speed OGE-4;Askı gücümüz yetmiyor, hızı koruyorum.;Askı gücümüz yetmiyor, hızı koruyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-landed-1.ogg;Landed: P-landed-1;İndik.;İndik.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-landed-2.ogg;Landed: P-landed-2;Yerdeyiz.;Yerdeyiz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-landed-3.ogg;Landed: P-landed-3;İniş tamam.;İniş tamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-landed-4.ogg;Landed: P-landed-4;Tekerlekler yerde.;Tekerlekler yerde.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-cant do that-1.ogg;Cant_Do_That: P-cant do that-1;Bunu yapamam.;Bunu yapamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-cant do that-2.ogg;Cant_Do_That: P-cant do that-2;Yapamıyorum.;Yapamıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-unable-1.ogg;Cant_Do_That: P-unable-1;Olumsuz.;Olumsuz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-unable-2.ogg;Cant_Do_That: P-unable-2;Mümkün değil.;Mümkün değil.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-copy.ogg;Roger: P-copy;Alındı.;Alındı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-roger.ogg;Roger: P-roger;Anlaşıldı.;Anlaşıldı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-wilco.ogg;Roger: P-wilco;Uyguluyorum.;Uyguluyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-trees below-1.ogg;Trees: P-trees below-1;Altımızda ağaç var.;Altımızda ağaç var.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-trees below-2.ogg;Trees: P-trees below-2;Dikkat, altta ağaçlar.;Dikkat, altta ağaçlar.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-trees below-3.ogg;Trees: P-trees below-3;Aşağısı ağaçlık.;Aşağısı ağaçlık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-trees below-4.ogg;Trees: P-trees below-4;Ağaçların üstündeyiz.;Ağaçların üstündeyiz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-takeoff-1.ogg;Takeoff: P-takeoff-1;Kalkıyorum.;Kalkıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-takeoff-2.ogg;Takeoff: P-takeoff-2;Havalanıyoruz.;Havalanıyoruz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-takeoff-3.ogg;Takeoff: P-takeoff-3;Kalkış yapıyorum.;Kalkış yapıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-takeoff-4.ogg;Takeoff: P-takeoff-4;Yerden kesiliyoruz.;Yerden kesiliyoruz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/P-takeoff-5.ogg;Takeoff: P-takeoff-5;Kalkışa geçiyorum.;Kalkışa geçiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-battery on-1.ogg;Battery_On: P-battery on-1;Akü açık.;Akü açık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-battery on-2.ogg;Battery_On: P-battery on-2;Aküyü açıyorum.;Aküyü açıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-battery on-3.ogg;Battery_On: P-battery on-3;Akü devrede.;Akü devrede.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-battery off-1.ogg;Battery_Off: P-battery off-1;Akü kapalı.;Akü kapalı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-battery off-2.ogg;Battery_Off: P-battery off-2;Aküyü kapatıyorum.;Aküyü kapatıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-battery off-3.ogg;Battery_Off: P-battery off-3;Akü devre dışı.;Akü devre dışı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-first fire test-1.ogg;Fire_Test_1: P-first fire test-1;Birinci yangın testi.;Birinci yangın testi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-first fire test-2.ogg;Fire_Test_1: P-first fire test-2;Yangın testi bir.;Yangın testi bir.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-first fire test-3.ogg;Fire_Test_1: P-first fire test-3;İlk yangın testini yapıyorum.;İlk yangın testini yapıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-second fire test-1.ogg;Fire_Test_2: P-second fire test-1;İkinci yangın testi.;İkinci yangın testi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-second fire test-2.ogg;Fire_Test_2: P-second fire test-2;Yangın testi iki.;Yangın testi iki.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-second fire test-3.ogg;Fire_Test_2: P-second fire test-3;İkinci yangın testini yapıyorum.;İkinci yangın testini yapıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-APU start-1.ogg;APU_On: P-APU start-1;APU'yu çalıştırıyorum.;a pe u'yu çalıştırıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-APU start-2.ogg;APU_On: P-APU start-2;APU çalışıyor.;a pe u çalışıyor.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-APU start-3.ogg;APU_On: P-APU start-3;APU marşta.;a pe u marşta.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-APU start-4.ogg;APU_On: P-APU start-4;APU başlıyor.;a pe u başlıyor.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-APU off-1.ogg;APU_Off: P-APU off-1;APU kapalı.;a pe u kapalı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-APU off-2.ogg;APU_Off: P-APU off-2;APU'yu kapatıyorum.;a pe u'yu kapatıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-APU off-3.ogg;APU_Off: P-APU off-3;APU devre dışı.;a pe u devre dışı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-helmet boresight-1.ogg;Helmet_Boresight: P-helmet boresight-1;Kask hizalaması yapıyorum.;Kask hizalaması yapıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-helmet boresight-2.ogg;Helmet_Boresight: P-helmet boresight-2;Kaskı hizalıyorum.;Kaskı hizalıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-helmet boresight-3.ogg;Helmet_Boresight: P-helmet boresight-3;Kask hizalamada.;Kask hizalamada.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-helmet boresight-4.ogg;Helmet_Boresight: P-helmet boresight-4;Kask ayarı yapıyorum.;Kask ayarı yapıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-PNVS power-1.ogg;PNVS_Power: P-PNVS power-1;Gece görüş sistemini açıyorum.;Gece görüş sistemini açıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-PNVS power-2.ogg;PNVS_Power: P-PNVS power-2;Pilot gece görüşü açık.;Pilot gece görüşü açık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-PNVS power-3.ogg;PNVS_Power: P-PNVS power-3;Gece görüşe güç veriyorum.;Gece görüşe güç veriyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-PNVS power-4.ogg;PNVS_Power: P-PNVS power-4;Gece görüş devrede.;Gece görüş devrede.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-FCR power-1.ogg;FCR_Power: P-FCR power-1;Atış radarını açıyorum.;Atış radarını açıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-FCR power-2.ogg;FCR_Power: P-FCR power-2;Atış radarına güç veriyorum.;Atış radarına güç veriyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-FCR power-3.ogg;FCR_Power: P-FCR power-3;Atış radarı açık.;Atış radarı açık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-FCR power-4.ogg;FCR_Power: P-FCR power-4;Radarı başlatıyorum.;Radarı başlatıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-FCR ready-1.ogg;FCR_Ready: P-FCR ready-1;Atış radarı hazır.;Atış radarı hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-FCR ready-2.ogg;FCR_Ready: P-FCR ready-2;Radar hazır.;Radar hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-FCR ready-3.ogg;FCR_Ready: P-FCR ready-3;Atış radarı kullanıma hazır.;Atış radarı kullanıma hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-RLWR power-1.ogg;RLWR_Power: P-RLWR power-1;Radar ikazı açıyorum.;Radar ikazı açıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-RLWR power-2.ogg;RLWR_Power: P-RLWR power-2;Radar ikaz açık.;Radar ikaz açık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-RLWR power-3.ogg;RLWR_Power: P-RLWR power-3;Radar ikaza güç veriyorum.;Radar ikaza güç veriyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-RLWR power-4.ogg;RLWR_Power: P-RLWR power-4;Radar ikaz devrede.;Radar ikaz devrede.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-CMWS power-1.ogg;CMWS_Power: P-CMWS power-1;Füze ikazı açıyorum.;Füze ikazı açıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-CMWS power-2.ogg;CMWS_Power: P-CMWS power-2;Füze ikaz açık.;Füze ikaz açık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-CMWS power-3.ogg;CMWS_Power: P-CMWS power-3;Füze ikaza güç veriyorum.;Füze ikaza güç veriyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-CMWS power-4.ogg;CMWS_Power: P-CMWS power-4;Füze ikaz devrede.;Füze ikaz devrede.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-CMWS off.ogg;CMWS_Off: P-CMWS off;Füze ikaz kapalı.;Füze ikaz kapalı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-ready engine start-1.ogg;Engine_Start_Ready: P-ready engine start-1;Motor çalıştırmaya hazır.;Motor çalıştırmaya hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-ready engine start-2.ogg;Engine_Start_Ready: P-ready engine start-2;Motorlar için hazırız.;Motorlar için hazırız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-ready engine start-3.ogg;Engine_Start_Ready: P-ready engine start-3;Çalıştırmaya hazırım.;Çalıştırmaya hazırım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-first engine start-1.ogg;Engine_Start_1: P-first engine start-1;Birinci motoru çalıştırıyorum.;Birinci motoru çalıştırıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-first engine start-2.ogg;Engine_Start_1: P-first engine start-2;Bir numara marşta.;Bir numara marşta.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-second engine start-1.ogg;Engine_Start_2: P-second engine start-1;İkinci motoru çalıştırıyorum.;İkinci motoru çalıştırıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-second engine start-2.ogg;Engine_Start_2: P-second engine start-2;İki numara marşta.;İki numara marşta.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-second engine start-3.ogg;Engine_Start_2: P-second engine start-3;İkinci motor başlıyor.;İkinci motor başlıyor.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-engines fly-1.ogg;Engine_Power_FLY: P-engines fly-1;Motorlar uçuş konumunda.;Motorlar uçuş konumunda.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-engines fly-2.ogg;Engine_Power_FLY: P-engines fly-2;Gaz kolları uçuşta.;Gaz kolları uçuşta.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-engines fly-3.ogg;Engine_Power_FLY: P-engines fly-3;Motorları uçuşa alıyorum.;Motorları uçuşa alıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-engines idle-1.ogg;Engine_Power_IDLE: P-engines idle-1;Motorlar rölantide.;Motorlar rölantide.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-engines idle-2.ogg;Engine_Power_IDLE: P-engines idle-2;Gaz kolları rölantide.;Gaz kolları rölantide.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-engines idle-3.ogg;Engine_Power_IDLE: P-engines idle-3;Motorları rölantiye alıyorum.;Motorları rölantiye alıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-engines off-1.ogg;Engine_Power_OFF: P-engines off-1;Motorlar kapalı.;Motorlar kapalı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-engines off-2.ogg;Engine_Power_OFF: P-engines off-2;Motorları kapatıyorum.;Motorları kapatıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-engines off-3.ogg;Engine_Power_OFF: P-engines off-3;Gaz kolları kapalı.;Gaz kolları kapalı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-park brake on-1.ogg;Wheelbrakes_On: P-park brake on-1;Park freni çekili.;Park freni çekili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-park brake on-2.ogg;Wheelbrakes_On: P-park brake on-2;Park frenini çekiyorum.;Park frenini çekiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-park brake on-3.ogg;Wheelbrakes_On: P-park brake on-3;Park freni devrede.;Park freni devrede.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-park brake off-1.ogg;Wheelbrakes_Off: P-park brake off-1;Park freni serbest.;Park freni serbest.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-park brake off-2.ogg;Wheelbrakes_Off: P-park brake off-2;Park frenini bırakıyorum.;Park frenini bırakıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-park brake off-3.ogg;Wheelbrakes_Off: P-park brake off-3;Park freni açıldı.;Park freni açıldı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-rotor brake on-1.ogg;Rotorbrake_On: P-rotor brake on-1;Rotor freni devrede.;Rotor freni devrede.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-rotor brake on-2.ogg;Rotorbrake_On: P-rotor brake on-2;Rotor frenini çekiyorum.;Rotor frenini çekiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-rotor brake on-3.ogg;Rotorbrake_On: P-rotor brake on-3;Rotor freni çekili.;Rotor freni çekili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-rotor brake off-1.ogg;Rotorbrake_Off: P-rotor brake off-1;Rotor freni serbest.;Rotor freni serbest.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-rotor brake off-2.ogg;Rotorbrake_Off: P-rotor brake off-2;Rotor frenini bırakıyorum.;Rotor frenini bırakıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-rotor brake off-3.ogg;Rotorbrake_Off: P-rotor brake off-3;Rotor freni kapalı.;Rotor freni kapalı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-shutdown complete-1.ogg;Shutdown: P-shutdown complete-1;Kapatma tamam.;Kapatma tamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-shutdown complete-2.ogg;Shutdown: P-shutdown complete-2;Helikopter kapatıldı.;Helikopter kapatıldı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-ready takeoff-1.ogg;Ready_Takeoff: P-ready takeoff-1;Kalkışa hazırız.;Kalkışa hazırız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-ready takeoff-2.ogg;Ready_Takeoff: P-ready takeoff-2;Kalkışa hazırım.;Kalkışa hazırım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/startup/P-ready takeoff-3.ogg;Ready_Takeoff: P-ready takeoff-3;Kalkış için hazır.;Kalkış için hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights shutdown-1.ogg;Lights_Shutdown: P-lights shutdown-1;Işıklar kapatma konumunda.;Işıklar kapatma konumunda.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights shutdown-2.ogg;Lights_Shutdown: P-lights shutdown-2;Işıkları kapatma için ayarlıyorum.;Işıkları kapatma için ayarlıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights shutdown-3.ogg;Lights_Shutdown: P-lights shutdown-3;Kapatma ışıkları ayarlı.;Kapatma ışıkları ayarlı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights off-1.ogg;Lights_Off: P-lights off-1;Işıklar kapalı.;Işıklar kapalı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights off-2.ogg;Lights_Off: P-lights off-2;Işıkları söndürüyorum.;Işıkları söndürüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights off-3.ogg;Lights_Off: P-lights off-3;Işıklar söndü.;Işıklar söndü.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights off-4.ogg;Lights_Off: P-lights off-4;Işıkları kapattım.;Işıkları kapattım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights bright-1.ogg;Lights_Bright: P-lights bright-1;Işıklar parlak.;Işıklar parlak.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights bright-2.ogg;Lights_Bright: P-lights bright-2;Işıkları parlağa alıyorum.;Işıkları parlağa alıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights bright-3.ogg;Lights_Bright: P-lights bright-3;Işıklar tam güçte.;Işıklar tam güçte.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights dim-1.ogg;Lights_Dim: P-lights dim-1;Işıklar kısık.;Işıklar kısık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights dim-2.ogg;Lights_Dim: P-lights dim-2;Işıkları kısıyorum.;Işıkları kısıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights dim-3.ogg;Lights_Dim: P-lights dim-3;Işıkları kıstım.;Işıkları kıstım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights formation-1.ogg;Lights_Formation: P-lights formation-1;Kol ışıkları açık.;Kol ışıkları açık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights formation-2.ogg;Lights_Formation: P-lights formation-2;Kol ışıklarını açıyorum.;Kol ışıklarını açıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/lights/P-lights formation-3.ogg;Lights_Formation: P-lights formation-3;Kol ışıkları yanıyor.;Kol ışıkları yanıyor.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-incoming missle.ogg;incoming_missile: P-incoming missle;Füze geliyor!;Füze geliyor!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-missile.ogg;incoming_missile: P-missile;Füze!;Füze!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-missile launch.ogg;incoming_missile: P-missile launch;Füze atışı!;Füze atışı!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-missile on us.ogg;incoming_missile: P-missile on us;Füze bize geliyor!;Füze bize geliyor!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-incoming fire.ogg;incoming_gunfire: P-incoming fire;Bize ateş geliyor!;Bize ateş geliyor!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-taking fire.ogg;incoming_gunfire: P-taking fire;Ateş altındayız!;Ateş altındayız!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-shot at.ogg;incoming_gunfire: P-shot at;Bize ateş ediyorlar!;Bize ateş ediyorlar!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-ground fire.ogg;incoming_ground_fire: P-ground fire;Yerden ateş!;Yerden ateş!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-hostile ground fire.ogg;incoming_ground_fire: P-hostile ground fire;Düşman yer ateşi!;Düşman yer ateşi!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-8oclock.ogg;sector_8_oclock: P-8oclock;Saat sekiz.;Saat sekiz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-9oclock.ogg;sector_9_oclock: P-9oclock;Saat dokuz.;Saat dokuz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-10oclock.ogg;sector_10_oclock: P-10oclock;Saat on.;Saat on.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-11oclock.ogg;sector_11_oclock: P-11oclock;Saat on bir.;Saat on bir.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-12oclock.ogg;sector_12_oclock: P-12oclock;Saat on iki.;Saat on iki.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-straight ahead.ogg;sector_12_oclock: P-straight ahead;Tam önde.;Tam önde.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-1oclock.ogg;sector_1_oclock: P-1oclock;Saat bir.;Saat bir.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-2oclock.ogg;sector_2_oclock: P-2oclock;Saat iki.;Saat iki.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-3oclock.ogg;sector_3_oclock: P-3oclock;Saat üç.;Saat üç.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-4oclock.ogg;sector_4_oclock: P-4oclock;Saat dört.;Saat dört.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-in front.ogg;sector_in_front: P-in front;Önümüzde.;Önümüzde.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-left side.ogg;sector_left_side: P-left side;Sol tarafta.;Sol tarafta.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-right side.ogg;sector_right_side: P-right side;Sağ tarafta.;Sağ tarafta.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-weapon hits-1.ogg;taking_fire: P-weapon hits-1;İsabet aldık!;İsabet aldık!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-weapon hits-2.ogg;taking_fire: P-weapon hits-2;Vurulduk!;Vurulduk!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-weapon hits-3.ogg;taking_fire: P-weapon hits-3;İsabet alıyoruz!;İsabet alıyoruz!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-weapon hits-4.ogg;taking_fire: P-weapon hits-4;Helikopter isabet aldı!;Helikopter isabet aldı!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-weapon hits-5.ogg;taking_fire: P-weapon hits-5;Bizi vurdular!;Bizi vurdular!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-weapon hits-6.ogg;taking_fire: P-weapon hits-6;İsabet var!;İsabet var!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-orbit overhead-1.ogg;orbit_overhead: P-orbit overhead-1;Üstünde tur atıyorum.;Üstünde tur atıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-orbit overhead-2.ogg;orbit_overhead: P-orbit overhead-2;Tepesinde bekleme turundayım.;Tepesinde bekleme turundayım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-orbit overhead-3.ogg;orbit_overhead: P-orbit overhead-3;Hedefin üstünde dönüyorum.;Hedefin üstünde dönüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-orbit overhead-4.ogg;orbit_overhead: P-orbit overhead-4;Üzerinde dönüyoruz.;Üzerinde dönüyoruz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-orbit near-1.ogg;orbit_near: P-orbit near-1;Yakınında tur atıyorum.;Yakınında tur atıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-orbit near-2.ogg;orbit_near: P-orbit near-2;Yakın bekleme turundayım.;Yakın bekleme turundayım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-orbit near-3.ogg;orbit_near: P-orbit near-3;Yakından dönüyoruz.;Yakından dönüyoruz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-orbit far-1.ogg;orbit_far: P-orbit far-1;Uzağında tur atıyorum.;Uzağında tur atıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-orbit far-2.ogg;orbit_far: P-orbit far-2;Uzak bekleme turundayım.;Uzak bekleme turundayım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-orbit far-3.ogg;orbit_far: P-orbit far-3;Uzaktan dönüyoruz.;Uzaktan dönüyoruz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-add battle position-1.ogg;add_battle_pos: P-add battle position-1;Muharebe mevzii eklendi.;Muharebe mevzii eklendi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-add battle position-2.ogg;add_battle_pos: P-add battle position-2;Mevziyi kaydettim.;Mevziyi kaydettim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-add battle position-3.ogg;add_battle_pos: P-add battle position-3;Yeni mevzi işaretlendi.;Yeni mevzi işaretlendi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-delete battle position-1.ogg;del_battle_pos: P-delete battle position-1;Muharebe mevzii silindi.;Muharebe mevzii silindi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-delete battle position-2.ogg;del_battle_pos: P-delete battle position-2;Mevziyi sildim.;Mevziyi sildim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-delete battle position-3.ogg;del_battle_pos: P-delete battle position-3;Mevzi kaldırıldı.;Mevzi kaldırıldı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask-1.ogg;mask: P-mask-1;Gizleniyorum.;Gizleniyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask-2.ogg;mask: P-mask-2;Siper alıyorum.;Siper alıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask-3.ogg;mask: P-mask-3;Arazinin arkasına giriyorum.;Arazinin arkasına giriyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask at cruise-1.ogg;mask_at_cruise: P-mask at cruise-1;Seyirde gizleniyorum.;Seyirde gizleniyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask at cruise-2.ogg;mask_at_cruise: P-mask at cruise-2;Alçaktan gizli uçuyorum.;Alçaktan gizli uçuyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask at cruise-3.ogg;mask_at_cruise: P-mask at cruise-3;Seyir hızında siperdeyim.;Seyir hızında siperdeyim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask at cruise-4.ogg;mask_at_cruise: P-mask at cruise-4;Araziyi siper alıp gidiyorum.;Araziyi siper alıp gidiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask at hover-1.ogg;mask_at_hover: P-mask at hover-1;Askıda gizleniyorum.;Askıda gizleniyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask at hover-2.ogg;mask_at_hover: P-mask at hover-2;Siperde askıdayım.;Siperde askıdayım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask at hover-3.ogg;mask_at_hover: P-mask at hover-3;Askıda siper alıyorum.;Askıda siper alıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask at hover-4.ogg;mask_at_hover: P-mask at hover-4;Gizli askıya geçiyorum.;Gizli askıya geçiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask to battle position-1.ogg;mask_at_battle_pos: P-mask to battle position-1;Mevziye gizlenerek gidiyorum.;Mevziye gizlenerek gidiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask to battle position-2.ogg;mask_at_battle_pos: P-mask to battle position-2;Siperden mevziye geçiyorum.;Siperden mevziye geçiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask to battle position-3.ogg;mask_at_battle_pos: P-mask to battle position-3;Gizlice mevziye gidiyorum.;Gizlice mevziye gidiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-mask to battle position-4.ogg;mask_at_battle_pos: P-mask to battle position-4;Mevziye alçaktan gidiyorum.;Mevziye alçaktan gidiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-hold here-1.ogg;hold_here: P-hold here-1;Burada bekliyorum.;Burada bekliyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-hold here-2.ogg;hold_here: P-hold here-2;Yerimde kalıyorum.;Yerimde kalıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-hold here-3.ogg;hold_here: P-hold here-3;Burada tutuyorum.;Burada tutuyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-hold here-4.ogg;hold_here: P-hold here-4;Konumu koruyorum.;Konumu koruyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-return to battle position-1.ogg;return_to_battle_pos: P-return to battle position-1;Mevziye dönüyorum.;Mevziye dönüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-return to battle position-2.ogg;return_to_battle_pos: P-return to battle position-2;Muharebe mevziine dönüyorum.;Muharebe mevziine dönüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/pos/P-return to battle position-3.ogg;return_to_battle_pos: P-return to battle position-3;Mevziye geri gidiyorum.;Mevziye geri gidiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-taking gun-1.ogg;taking_gun: P-taking gun-1;Topu ben alıyorum.;Topu ben alıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-taking gun-2.ogg;taking_gun: P-taking gun-2;Top bende.;Top bende.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-taking gun-3.ogg;taking_gun: P-taking gun-3;Topu devralıyorum.;Topu devralıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-taking gun-4.ogg;taking_gun: P-taking gun-4;Top kontrolü bende.;Top kontrolü bende.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-WAS gun-1.ogg;was_gun: P-WAS gun-1;Top seçili.;Top seçili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-WAS gun-2.ogg;was_gun: P-WAS gun-2;Topu seçtim.;Topu seçtim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-WAS gun-3.ogg;was_gun: P-WAS gun-3;Top hazır.;Top hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-WAS gun-4.ogg;was_gun: P-WAS gun-4;Topa geçtim.;Topa geçtim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-deWAS gun-1.ogg;dewas_gun: P-deWAS gun-1;Top seçimi kaldırıldı.;Top seçimi kaldırıldı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-deWAS gun-2.ogg;dewas_gun: P-deWAS gun-2;Topu bıraktım.;Topu bıraktım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-deWAS gun-3.ogg;dewas_gun: P-deWAS gun-3;Top devre dışı.;Top devre dışı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/arms/P-deWAS gun-4.ogg;dewas_gun: P-deWAS gun-4;Topu kapattım.;Topu kapattım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading gunfire-1.ogg;evading_gunfire: P-evading gunfire-1;Ateşten kaçınıyorum!;Ateşten kaçınıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading gunfire-2.ogg;evading_gunfire: P-evading gunfire-2;Mermilerden kaçıyorum!;Mermilerden kaçıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading gunfire-3.ogg;evading_gunfire: P-evading gunfire-3;Kaçınma yapıyorum!;Kaçınma yapıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading missile-1.ogg;evading_missile: P-evading missile-1;Füzeden kaçınıyorum!;Füzeden kaçınıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading missile-2.ogg;evading_missile: P-evading missile-2;Füzeden kaçıyorum!;Füzeden kaçıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading missile-3.ogg;evading_missile: P-evading missile-3;Füze, kaçınma yapıyorum!;Füze, kaçınma yapıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading missile-4.ogg;evading_missile: P-evading missile-4;Füzeyi atlatıyorum!;Füzeyi atlatıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading gun radar-1.ogg;evading_gun_radar: P-evading gun radar-1;Top radarından kaçınıyorum!;Top radarından kaçınıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading gun radar-2.ogg;evading_gun_radar: P-evading gun radar-2;Top radarı, kaçıyorum!;Top radarı, kaçıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading gun radar-3.ogg;evading_gun_radar: P-evading gun radar-3;Uçaksavar radarından çıkıyorum!;Uçaksavar radarından çıkıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-evading gun radar-4.ogg;evading_gun_radar: P-evading gun radar-4;Radar kilidinden kaçıyorum!;Radar kilidinden kaçıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-chaff-1.ogg;dispensing_chaff: P-chaff-1;Çaf atıyorum!;Çaf atıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-chaff-2.ogg;dispensing_chaff: P-chaff-2;Çaf atıldı!;Çaf atıldı!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-chaff-3.ogg;dispensing_chaff: P-chaff-3;Çaf, çaf!;Çaf, çaf!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-flares-1.ogg;dispensing_flares: P-flares-1;Fişek atıyorum!;Fişek atıyorum!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-flares-2.ogg;dispensing_flares: P-flares-2;Fişek atıldı!;Fişek atıldı!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_Pilot/threat/P-flares-3.ogg;dispensing_flares: P-flares-3;Fişek, fişek!;Fişek, fişek!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/burst-10.ogg;burst_10: burst-10;Onluk atım.;Onluk atım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/burst-10-2.ogg;burst_10: burst-10-2;On mermi.;On mermi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/burst-20.ogg;burst_20: burst-20;Yirmilik atım.;Yirmilik atım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/burst-20-2.ogg;burst_20: burst-20-2;Yirmi mermi.;Yirmi mermi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/burst-50.ogg;burst_50: burst-50;Ellilik atım.;Ellilik atım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/burst-50-2.ogg;burst_50: burst-50-2;Elli mermi.;Elli mermi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/burst-100.ogg;burst_100: burst-100;Yüzlük atım.;Yüzlük atım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/burst-100-2.ogg;burst_100: burst-100-2;Yüz mermi.;Yüz mermi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/burst-all.ogg;burst_all: burst-all;Sınırsız atım.;Sınırsız atım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/burst-all-2.ogg;burst_all: burst-all-2;Bütün mermiler.;Bütün mermiler.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/cease-fire.ogg;cease_fire: cease-fire;Ateş kes.;Ateş kes.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/cease-fire-2.ogg;cease_fire: cease-fire-2;Ateşi kestim.;Ateşi kestim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/cease-fire-3.ogg;cease_fire: cease-fire-3;Ateşi durduruyorum.;Ateşi durduruyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/C-Range-1.ogg;out_of_range: C-Range-1;Menzil dışında.;Menzil dışında.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/C-Range-2.ogg;out_of_range: C-Range-2;Hedef menzil dışı.;Hedef menzil dışı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/C-Range-3.ogg;out_of_range: C-Range-3;Menzile girmemiz lazım.;Menzile girmemiz lazım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/deSlaving.ogg;deslaving: deSlaving;Bağlantı kesildi.;Bağlantı kesildi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/deSlaving-2.ogg;deslaving: deSlaving-2;Bağlantıyı kesiyorum.;Bağlantıyı kesiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/deSlaving-3.ogg;deslaving: deSlaving-3;Nişan bağlantısını bıraktım.;Nişan bağlantısını bıraktım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/direct.ogg;direct: direct;Doğrudan atış.;Doğrudan atış.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/direct-2.ogg;direct: direct-2;Doğrudan.;Doğrudan.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/direct-3.ogg;direct: direct-3;Doğrudan kip.;Doğrudan kip.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/engaging.ogg;engaging: engaging;Angaje oluyorum.;Angaje oluyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/engaging-2.ogg;engaging: engaging-2;Hedefe angajeyim.;Hedefe angajeyim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/engaging-3.ogg;engaging: engaging-3;Ateş ediyorum.;Ateş ediyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/engaging-4.ogg;engaging: engaging-4;Hedefe giriyorum.;Hedefe giriyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/target-destroyed.ogg;good_effects: target-destroyed;Hedef imha edildi.;Hedef imha edildi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/target-destroyed-2.ogg;good_effects: target-destroyed-2;Hedefi imha ettik.;Hedefi imha ettik.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/good-effects.ogg;good_effects: good-effects;İsabet iyi.;İsabet iyi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/good-effects-2.ogg;good_effects: good-effects-2;Güzel isabet.;Güzel isabet.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/good-effects-3.ogg;good_effects: good-effects-3;İyi atış.;İyi atış.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/high.ogg;high: high;Yüksek atış.;Yüksek atış.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/high-2.ogg;high: high-2;Yüksek.;Yüksek.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/high-3.ogg;high: high-3;Yüksek kip.;Yüksek kip.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/low.ogg;low: low;Alçak atış.;Alçak atış.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/low-2.ogg;low: low-2;Alçak.;Alçak.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/low-3.ogg;low: low-3;Alçak kip.;Alçak kip.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m151.ogg;m151: m151;Roket, M151.;Roket, em yüz elli bir.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m151-2.ogg;m151: m151-2;M151 seçili.;em yüz elli bir seçili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m156.ogg;m156: m156;Roket, M156.;Roket, em yüz elli altı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m156-2.ogg;m156: m156-2;M156 seçili.;em yüz elli altı seçili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m229.ogg;m229: m229;Roket, M229.;Roket, em iki yüz yirmi dokuz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m229-2.ogg;m229: m229-2;M229 seçili.;em iki yüz yirmi dokuz seçili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m255.ogg;m255: m255;Roket, M255.;Roket, em iki yüz elli beş.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m255-2.ogg;m255: m255-2;M255 seçili.;em iki yüz elli beş seçili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m257.ogg;m257: m257;Roket, M257.;Roket, em iki yüz elli yedi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m262.ogg;m262: m262;Roket, M262.;Roket, em iki yüz altmış iki.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m274.ogg;m274: m274;Roket, M274.;Roket, em iki yüz yetmiş dört.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m278.ogg;m278: m278;Roket, M278.;Roket, em iki yüz yetmiş sekiz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/m282.ogg;m282: m282;Roket, M282.;Roket, em iki yüz seksen iki.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-1.ogg;quant_1: quant-1;Tek roket.;Tek roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-1-2.ogg;quant_1: quant-1-2;Bir roket.;Bir roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-1-2-3.ogg;quant_1: quant-1-2-3;Teker teker.;Teker teker.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-2.ogg;quant_2: quant-2;İki roket.;İki roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-2-2.ogg;quant_2: quant-2-2;İkişer roket.;İkişer roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-4.ogg;quant_4: quant-4;Dört roket.;Dört roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-4-2.ogg;quant_4: quant-4-2;Dörder roket.;Dörder roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-8.ogg;quant_8: quant-8;Sekiz roket.;Sekiz roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-8-2.ogg;quant_8: quant-8-2;Sekizer roket.;Sekizer roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-12.ogg;quant_12: quant-12;On iki roket.;On iki roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-12-2.ogg;quant_12: quant-12-2;On ikişer roket.;On ikişer roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-24.ogg;quant_24: quant-24;Yirmi dört roket.;Yirmi dört roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-24-2.ogg;quant_24: quant-24-2;Yirmi dörder roket.;Yirmi dörder roket.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-all.ogg;quant_all: quant-all;Bütün roketler.;Bütün roketler.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/quant-all-2.ogg;quant_all: quant-all-2;Roketlerin hepsi.;Roketlerin hepsi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/Slaving.ogg;slaving: Slaving;Bağlanıyorum.;Bağlanıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/Slaving-2.ogg;slaving: Slaving-2;Nişanı bağlıyorum.;Nişanı bağlıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/Slaving-3.ogg;slaving: Slaving-3;Hedefe bağlandım.;Hedefe bağlandım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/Target-Stored.ogg;target_stored: Target-Stored;Hedef kaydedildi.;Hedef kaydedildi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/Target-Stored-2.ogg;target_stored: Target-Stored-2;Hedefi kaydettim.;Hedefi kaydettim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/Target-Stored-3.ogg;target_stored: Target-Stored-3;Hedef hafızada.;Hedef hafızada.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/WAS-Gun.ogg;was_gun: WAS-Gun;Top seçili.;Top seçili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/WAS-Gun-2.ogg;was_gun: WAS-Gun-2;Topu seçtim.;Topu seçtim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/WAS-Hellfire.ogg;was_hellfire: WAS-Hellfire;Hellfire seçili.;Hellfire seçili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/WAS-Hellfire-2.ogg;was_hellfire: WAS-Hellfire-2;Hellfire'ı seçtim.;Hellfire'ı seçtim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/WAS-Rockets.ogg;was_rockets: WAS-Rockets;Roket seçili.;Roket seçili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/WAS-Rockets-2.ogg;was_rockets: WAS-Rockets-2;Roketleri seçtim.;Roketleri seçtim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/LOBL.ogg;lobl: LOBL;Atış öncesi kilit.;Atış öncesi kilit.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/LOBL-2.ogg;lobl: LOBL-2;Kilitleyip atacağım.;Kilitleyip atacağım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/LOAL.ogg;loal: LOAL;Atış sonrası kilit.;Atış sonrası kilit.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/LOAL-2.ogg;loal: LOAL-2;Attıktan sonra kilitlenecek.;Attıktan sonra kilitlenecek.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/SAL select-1.ogg;msl_sal: SAL select-1;Lazer güdümlü füze.;Lazer güdümlü füze.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/SAL select-2.ogg;msl_sal: SAL select-2;Lazer güdümlü seçili.;Lazer güdümlü seçili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/RF select-1.ogg;msl_rf: RF select-1;Radar güdümlü füze.;Radar güdümlü füze.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/RF select-2.ogg;msl_rf: RF select-2;Radar güdümlü seçili.;Radar güdümlü seçili.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/Laser-on.ogg;laser_on: Laser-on;Lazer açık.;Lazer açık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/Laser-on-2.ogg;laser_on: Laser-on-2;Lazeri açtım.;Lazeri açtım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/Laser-off.ogg;laser_off: Laser-off;Lazer kapalı.;Lazer kapalı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/acquired.ogg;tracking_target: acquired;Hedefi yakaladım.;Hedefi yakaladım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/tracking target.ogg;tracking_target: tracking target;Hedefi takip ediyorum.;Hedefi takip ediyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/lost.ogg;target_lost: lost;Hedef kayıp.;Hedef kayıp.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/lost sight.ogg;target_lost: lost sight;Hedefi gözden kaybettim.;Hedefi gözden kaybettim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/idk where.ogg;target_lost: idk where;Nerede, bilmiyorum.;Nerede, bilmiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/in range.ogg;target_in_range: in range;Menzilde.;Menzilde.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/tgt in range.ogg;target_in_range: tgt in range;Hedef menzilde.;Hedef menzilde.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/in range ready to launch.ogg;in_range_ready_launch: in range ready to launch;Menzilde, füze atışına hazır.;Menzilde, füze atışına hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/in range ready to fire.ogg;in_range_ready_shoot: in range ready to fire;Menzilde, ateşe hazır.;Menzilde, ateşe hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/match and shoot.ogg;match_and_shoot: match and shoot;Ayarla ve at.;Ayarla ve at.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/match and shoot 2.ogg;match_and_shoot: match and shoot 2;Ayarla, ateş et.;Ayarla, ateş et.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/dewased.ogg;de_wased: dewased;Silah seçimi kaldırıldı.;Silah seçimi kaldırıldı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/acft armed.ogg;armed: acft armed;Silahlar kurulu.;Silahlar kurulu.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/acft safed.ogg;safed: acft safed;Silahlar emniyette.;Silahlar emniyette.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/aaaand safed.ogg;safed: aaaand safed;Ve emniyette.;Ve emniyette.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/scanning with TADS.ogg;searching: scanning with TADS;Nişan sistemiyle tarıyorum.;Nişan sistemiyle tarıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/scanning.ogg;searching: scanning;Tarıyorum.;Tarıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/searching for targets.ogg;searching: searching for targets;Hedef arıyorum.;Hedef arıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/searching.ogg;searching: searching;Arıyorum.;Arıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/no intervisibility.ogg;cant_see: no intervisibility;Görüş hattı yok.;Görüş hattı yok.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/cant see target.ogg;cant_see: cant see target;Hedefi göremiyorum.;Hedefi göremiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/in sight.ogg;in_sight: in sight;Görüyorum.;Görüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/i got the target.ogg;in_sight: i got the target;Hedef bende.;Hedef bende.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/copy.ogg;copy_roger: copy;Alındı.;Alındı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/roger.ogg;copy_roger: roger;Anlaşıldı.;Anlaşıldı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/unable-1.ogg;cant_do_that: unable-1;Yapamıyorum.;Yapamıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/unable-2.ogg;cant_do_that: unable-2;Olumsuz.;Olumsuz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/cant do that-1.ogg;cant_do_that: cant do that-1;Bunu yapamam.;Bunu yapamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/cant do that-2.ogg;cant_do_that: cant do that-2;Mümkün değil.;Mümkün değil.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/waiting FCR scan-1.ogg;waiting_fcr: waiting FCR scan-1;Radar taramasını bekliyorum.;Radar taramasını bekliyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/waiting FCR scan-2.ogg;waiting_fcr: waiting FCR scan-2;Radarı bekliyorum.;Radarı bekliyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/waiting FCR scan-3.ogg;waiting_fcr: waiting FCR scan-3;Radar taraması sürüyor.;Radar taraması sürüyor.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/waiting FCR scan-4.ogg;waiting_fcr: waiting FCR scan-4;Tarama bitsin, bekliyorum.;Tarama bitsin, bekliyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/waiting FCR scan-5.ogg;waiting_fcr: waiting FCR scan-5;Radar sonucunu bekliyorum.;Radar sonucunu bekliyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/i got the TADS.ogg;taking_tads: i got the TADS;Nişan sistemi bende.;Nişan sistemi bende.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/I have TADS.ogg;taking_tads: I have TADS;Nişan sistemini aldım.;Nişan sistemini aldım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/taking TADS.ogg;taking_tads: taking TADS;Nişan sistemini alıyorum.;Nişan sistemini alıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/moving to next.ogg;next_target: moving to next;Sonrakine geçiyorum.;Sonrakine geçiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/next tgt.ogg;next_target: next tgt;Sonraki hedef.;Sonraki hedef.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/slewing to next.ogg;next_target: slewing to next;Sonraki hedefe dönüyorum.;Sonraki hedefe dönüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/targets detected-1.ogg;targets_detected: targets detected-1;Hedefler tespit edildi.;Hedefler tespit edildi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/targets detected-2.ogg;targets_detected: targets detected-2;Hedef tespit ettim.;Hedef tespit ettim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/targets detected-3.ogg;targets_detected: targets detected-3;Hedefler var.;Hedefler var.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/targets detected-4.ogg;targets_detected: targets detected-4;Hedefleri görüyorum.;Hedefleri görüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/aircraft detected-1.ogg;aircraft_detected: aircraft detected-1;Hava aracı tespit edildi.;Hava aracı tespit edildi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/aircraft detected-2.ogg;aircraft_detected: aircraft detected-2;Hava aracı görüyorum.;Hava aracı görüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/aircraft detected-3.ogg;aircraft_detected: aircraft detected-3;Hava teması.;Hava teması.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/aircraft detected-4.ogg;aircraft_detected: aircraft detected-4;Havada hedef var.;Havada hedef var.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/aircraft detected-5.ogg;aircraft_detected: aircraft detected-5;Uçan hedef tespit ettim.;Uçan hedef tespit ettim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/fast mover detected-1.ogg;fast_mover_detected: fast mover detected-1;Savaş uçağı tespit edildi.;Savaş uçağı tespit edildi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/fast mover detected-2.ogg;fast_mover_detected: fast mover detected-2;Hızlı uçak görüyorum.;Hızlı uçak görüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/fast mover detected-3.ogg;fast_mover_detected: fast mover detected-3;Jet tespit ettim.;Jet tespit ettim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/fast mover detected-4.ogg;fast_mover_detected: fast mover detected-4;Havada jet var.;Havada jet var.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/helicopter detected-1.ogg;helicopter_detected: helicopter detected-1;Helikopter tespit edildi.;Helikopter tespit edildi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/helicopter detected-2.ogg;helicopter_detected: helicopter detected-2;Helikopter görüyorum.;Helikopter görüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/helicopter detected-3.ogg;helicopter_detected: helicopter detected-3;Helikopter teması.;Helikopter teması.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/helicopter detected-4.ogg;helicopter_detected: helicopter detected-4;Havada helikopter var.;Havada helikopter var.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/helicopter detected-5.ogg;helicopter_detected: helicopter detected-5;Helikopter tespit ettim.;Helikopter tespit ettim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/ground detected-1.ogg;ground_detected: ground detected-1;Yer hedefi tespit edildi.;Yer hedefi tespit edildi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/ground detected-2.ogg;ground_detected: ground detected-2;Yer hedefi görüyorum.;Yer hedefi görüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/ground detected-3.ogg;ground_detected: ground detected-3;Yerde hedef var.;Yerde hedef var.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/ground detected-4.ogg;ground_detected: ground detected-4;Yer teması.;Yer teması.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/ground detected-5.ogg;ground_detected: ground detected-5;Yer hedefi tespit ettim.;Yer hedefi tespit ettim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/naval detected-1.ogg;naval_detected: naval detected-1;Deniz hedefi tespit edildi.;Deniz hedefi tespit edildi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/naval detected-2.ogg;naval_detected: naval detected-2;Gemi görüyorum.;Gemi görüyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/naval detected-3.ogg;naval_detected: naval detected-3;Denizde hedef var.;Denizde hedef var.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/naval detected-4.ogg;naval_detected: naval detected-4;Deniz teması.;Deniz teması.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/targets/naval detected-5.ogg;naval_detected: naval detected-5;Gemi tespit ettim.;Gemi tespit ettim.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/TADS power-1.ogg;tads_power: TADS power-1;Nişan sistemini açıyorum.;Nişan sistemini açıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/TADS power-2.ogg;tads_power: TADS power-2;Nişan sistemi açık.;Nişan sistemi açık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/TADS power-3.ogg;tads_power: TADS power-3;Nişan sistemine güç veriyorum.;Nişan sistemine güç veriyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/TADS power-4.ogg;tads_power: TADS power-4;Nişan sistemi devrede.;Nişan sistemi devrede.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/helmet boresight-1.ogg;helmet_boresight: helmet boresight-1;Kask hizalaması yapıyorum.;Kask hizalaması yapıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/helmet boresight-2.ogg;helmet_boresight: helmet boresight-2;Kaskı hizalıyorum.;Kaskı hizalıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/helmet boresight-3.ogg;helmet_boresight: helmet boresight-3;Kask hizalamada.;Kask hizalamada.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/helmet boresight-4.ogg;helmet_boresight: helmet boresight-4;Kask ayarı yapıyorum.;Kask ayarı yapıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/FCR power-1.ogg;fcr_power: FCR power-1;Atış radarını açıyorum.;Atış radarını açıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/FCR power-2.ogg;fcr_power: FCR power-2;Atış radarına güç veriyorum.;Atış radarına güç veriyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/FCR power-3.ogg;fcr_power: FCR power-3;Atış radarı açık.;Atış radarı açık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/FCR power-4.ogg;fcr_power: FCR power-4;Radarı başlatıyorum.;Radarı başlatıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/RLWR power-1.ogg;rlwr_power: RLWR power-1;Radar ikazı açıyorum.;Radar ikazı açıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/RLWR power-2.ogg;rlwr_power: RLWR power-2;Radar ikaz açık.;Radar ikaz açık.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/RLWR power-3.ogg;rlwr_power: RLWR power-3;Radar ikaza güç veriyorum.;Radar ikaza güç veriyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/RLWR power-4.ogg;rlwr_power: RLWR power-4;Radar ikaz devrede.;Radar ikaz devrede.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/start-up complete.ogg;startup_complete: start-up complete;Çalıştırma tamam.;Çalıştırma tamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/FCR ready-1.ogg;fcr_ready: FCR ready-1;Atış radarı hazır.;Atış radarı hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/FCR ready-2.ogg;fcr_ready: FCR ready-2;Radar hazır.;Radar hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/FCR ready-3.ogg;fcr_ready: FCR ready-3;Atış radarı kullanıma hazır.;Atış radarı kullanıma hazır.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/shutdown begin-1.ogg;shutdown_begin: shutdown begin-1;Kapatmaya başlıyorum.;Kapatmaya başlıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/shutdown begin-2.ogg;shutdown_begin: shutdown begin-2;Kapatma işlemi başladı.;Kapatma işlemi başladı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/shutdown complete-1.ogg;shutdown_complete: shutdown complete-1;Kapatma tamam.;Kapatma tamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/startup/shutdown complete-2.ogg;shutdown_complete: shutdown complete-2;Her şey kapalı.;Her şey kapalı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/TADS unavailable-1.ogg;tads_unavailable: TADS unavailable-1;Nişan sistemi kullanılamıyor.;Nişan sistemi kullanılamıyor.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/TADS unavailable-2.ogg;tads_unavailable: TADS unavailable-2;Nişan sistemi yok.;Nişan sistemi yok.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/TADS unavailable-3.ogg;tads_unavailable: TADS unavailable-3;Nişan sistemi devre dışı.;Nişan sistemi devre dışı.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/cant engage yet-1.ogg;cant_engage: cant engage yet-1;Henüz angaje olamam.;Henüz angaje olamam.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/cant engage yet-2.ogg;cant_engage: cant engage yet-2;Daha ateş edemem.;Daha ateş edemem.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/cant engage yet-3.ogg;cant_engage: cant engage yet-3;Şu an angaje olamıyorum.;Şu an angaje olamıyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/standby.ogg;standby: standby;Bekle.;Bekle.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/constraints-1.ogg;constraints: constraints-1;Atış sınırları dışında.;Atış sınırları dışında.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/constraints-2.ogg;constraints: constraints-2;Sınırlar dışındayız.;Sınırlar dışındayız.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/constraints-3.ogg;constraints: constraints-3;Atış koşulları uygun değil.;Atış koşulları uygun değil.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/constraints-4.ogg;constraints: constraints-4;Önce sınırlara girmeliyiz.;Önce sınırlara girmeliyiz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/No targets detected-1.ogg;no_targets: No targets detected-1;Hedef tespit edilmedi.;Hedef tespit edilmedi.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/No targets detected-2.ogg;no_targets: No targets detected-2;Hedef yok.;Hedef yok.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/No targets detected-3.ogg;no_targets: No targets detected-3;Hedef göremiyorum.;Hedef göremiyorum.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/No targets detected-4.ogg;no_targets: No targets detected-4;Hiç hedef bulamadım.;Hiç hedef bulamadım.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/incoming missile.ogg;incoming_missile: incoming missile;Füze geliyor!;Füze geliyor!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/missile launch.ogg;incoming_missile: missile launch;Füze atışı!;Füze atışı!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/missile on us.ogg;incoming_missile: missile on us;Füze bize geliyor!;Füze bize geliyor!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/missile.ogg;incoming_missile: missile;Füze!;Füze!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/incoming fire.ogg;incoming_gunfire: incoming fire;Bize ateş geliyor!;Bize ateş geliyor!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/taking fire.ogg;incoming_gunfire: taking fire;Ateş altındayız!;Ateş altındayız!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/shot at.ogg;incoming_gunfire: shot at;Bize ateş ediyorlar!;Bize ateş ediyorlar!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/ground fire.ogg;incoming_ground_fire: ground fire;Yerden ateş!;Yerden ateş!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/hostile ground fire.ogg;incoming_ground_fire: hostile ground fire;Düşman yer ateşi!;Düşman yer ateşi!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/8oclock.ogg;sector_8_oclock: 8oclock;Saat sekiz.;Saat sekiz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/9oclock.ogg;sector_9_oclock: 9oclock;Saat dokuz.;Saat dokuz.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/10oclock.ogg;sector_10_oclock: 10oclock;Saat on.;Saat on.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/11oclock.ogg;sector_11_oclock: 11oclock;Saat on bir.;Saat on bir.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/12oclock.ogg;sector_12_oclock: 12oclock;Saat on iki.;Saat on iki.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/straight ahead.ogg;sector_12_oclock: straight ahead;Tam önde.;Tam önde.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/1oclock.ogg;sector_1_oclock: 1oclock;Saat bir.;Saat bir.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/2oclock.ogg;sector_2_oclock: 2oclock;Saat iki.;Saat iki.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/3oclock.ogg;sector_3_oclock: 3oclock;Saat üç.;Saat üç.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/4oclock.ogg;sector_4_oclock: 4oclock;Saat dört.;Saat dört.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/in front.ogg;sector_in_front: in front;Önümüzde.;Önümüzde.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/left side.ogg;sector_left_side: left side;Sol tarafta.;Sol tarafta.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/right side.ogg;sector_right_side: right side;Sağ tarafta.;Sağ tarafta.;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/weapon hits-1.ogg;taking_fire: weapon hits-1;İsabet aldık!;İsabet aldık!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/weapon hits-2.ogg;taking_fire: weapon hits-2;Vurulduk!;Vurulduk!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/weapon hits-3.ogg;taking_fire: weapon hits-3;İsabet alıyoruz!;İsabet alıyoruz!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/weapon hits-4.ogg;taking_fire: weapon hits-4;Helikopter isabet aldı!;Helikopter isabet aldı!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/weapon hits-5.ogg;taking_fire: weapon hits-5;Bizi vurdular!;Bizi vurdular!;KESİN-ANLAM
+Speech/ENG/AH-64D/George_CPG/threat/weapon hits-6.ogg;taking_fire: weapon hits-6;İsabet var!;İsabet var!;KESİN-ANLAM
