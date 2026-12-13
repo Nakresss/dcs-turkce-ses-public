@@ -51,9 +51,14 @@ plugin_done()
 """
 
 
+# Paralel üretimde ffmpeg, XTTS'in işlemci payını yemesin (Windows: normalin altında öncelik)
+ONCELIK = getattr(subprocess, "BELOW_NORMAL_PRIORITY_CLASS", 0)
+
+
 def ffmpeg(*args):
-    cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *args]
-    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *args[:-1], "-threads", "1", args[-1]]
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       creationflags=ONCELIK)
     if r.returncode != 0:
         raise RuntimeError(f"ffmpeg hatası: {' '.join(cmd)}\n{r.stderr}")
 
@@ -163,7 +168,8 @@ def lufs_olc(yol):
     """
     cmd = ["ffmpeg", "-hide_banner", "-nostats", "-stream_loop", "19", "-i", str(yol),
            "-af", "ebur128", "-f", "null", "-"]
-    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       creationflags=ONCELIK)
     olcum = re.findall(r"^\s*I:\s*(-?[\d.]+|-inf) LUFS", r.stderr, re.M)
     if r.returncode != 0 or not olcum or olcum[-1] == "-inf" or float(olcum[-1]) <= -69.9:
         raise RuntimeError(f"LUFS ölçülemedi: {yol}\n{r.stderr[-500:]}")

@@ -50,6 +50,12 @@ CAGRI_ADLARI = [
     ("Hammer", "Çekiç", "JTAC"), ("Jaguar", "Jaguar", "JTAC"), ("Deathstar", "Azrail", "JTAC"),
     ("Anvil", "Örs", "JTAC"), ("Firefly", "Ateşböceği", "JTAC"), ("Mantis", "Avcı", "JTAC"),
     ("Badger", "Porsuk", "JTAC"),
+    # gemi (Supercarrier) ve gemi rolleri
+    ("Old Salt", "Deniz Kurdu", "gemi"), ("Ike", "Komutan", "gemi"), ("Gold Eagle", "Altın Pençe", "gemi"),
+    ("Rough Rider", "Yaman Süvari", "gemi"), ("Union", "Birlik", "gemi"), ("Warfighter", "Cengâver", "gemi"),
+    ("Courage", "Cesaret", "gemi"), ("Lone Warrior", "Yalnız Er", "gemi"), ("Freedom", "Özgürlük", "gemi"),
+    ("Avenger", "İntikam", "gemi"), ("Marshal", "Marşal", "gemi rolü"), ("Tower", "Kule", "gemi rolü"),
+    ("Approach", "Yaklaşma", "gemi rolü"), ("Mother", "Gemi", "gemi rolü"),
 ]
 CAGRI = {e: t for e, t, _ in CAGRI_ADLARI}
 

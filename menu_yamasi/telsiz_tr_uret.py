@@ -57,6 +57,33 @@ def baska_kullanim(dcs, msgidler):
     return kul
 
 
+def gemi_altyazi(dcs):
+    """Supercarrier konuşma altyazıları: betiklerdeki {_('metin'), 'dosya'} çiftleri, dosyanın Türkçe metniyle
+    eşlenir. ED'nin İngilizce speeches.mo dosyasında bu msgid'ler yoktur; yama onları yeni kayıt olarak ekler.
+    Baştaki/sondaki boşluk ve virgül korunur (cümleler parçalardan birleşir)."""
+    tr = {}
+    for s in csv.DictReader(open(KOK / "satirlar/ucaklar/Supercarrier.csv", encoding="utf-8-sig"), delimiter=";"):
+        if "/Messages/" in s["dcs_yolu"]:
+            rol, ad = s["dcs_yolu"].split("/")[3], s["dcs_yolu"].rsplit("/", 1)[1][:-4]
+            tr.setdefault(ad.lower(), {})[rol] = s["turkce"]
+    out, cakisan = {}, set()
+    for f in ("common.lua", "common_events.lua", "NATO.lua"):
+        for satir in open(f"{dcs}/Scripts/Speech/{f}", encoding="utf-8", errors="replace"):
+            if satir.lstrip().startswith("--"):
+                continue
+            for m in re.finditer(r"\{\s*_\('((?:[^'\\]|\\.)*)'\)\s*,\s*'([^']*)'", satir):
+                msgid, ad = m.group(1).replace("\\'", "'"), m.group(2).lower()
+                metinler = sorted(set(tr.get(ad, {}).values()))
+                if not metinler or not msgid.strip():
+                    continue
+                cekirdek = msgid.strip(" ,.")
+                bas, son = msgid[: msgid.index(cekirdek)], msgid[msgid.index(cekirdek) + len(cekirdek):]
+                yeni = bas + metinler[0].rstrip(".,") + son
+                if out.setdefault(msgid, yeni) != yeni:
+                    cakisan.add(msgid)
+    return {k: v for k, v in out.items() if k not in cakisan}
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--dcs", default="C:/Program Files/Eagle Dynamics/DCS World")
@@ -66,6 +93,10 @@ def main():
 
     menu = menu_ceviri()
     alt = altyazi_ceviri()
+    gemi = {k: v for k, v in gemi_altyazi(dcs).items() if k not in alt and k not in menu}
+    ortak = baska_kullanim(dcs, set(gemi))  # arayüzde de geçen kısa sözcükler İngilizce kalır
+    alt.update({k: v for k, v in gemi.items() if k not in ortak})
+    print(f"gemi altyazısı: {len(gemi) - len(ortak)} eklendi; arayüzle ortak olduğu için çıkarılan: {sorted(ortak)}")
     kul = baska_kullanim(dcs, set(menu))
     dcs_cikan = sorted(kul)
     moduller = [os.path.basename(os.path.dirname(f)) for f in sorted(glob.glob(dcs + "/Mods/aircraft/*/comm.lua"))]

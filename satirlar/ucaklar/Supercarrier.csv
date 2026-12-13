@@ -1,0 +1,429 @@
+﻿dcs_yolu;orijinal;turkce;okunus;guven
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_1.ogg;mother's weather is visibility 1 miles;Gemide görüş bir mil;Gemide görüş bir mil,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_2.ogg;mother's weather is visibility 2 miles;Gemide görüş iki mil;Gemide görüş iki mil,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_3.ogg;mother's weather is visibility 3 miles;Gemide görüş üç mil;Gemide görüş üç mil,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_4.ogg;mother's weather is visibility 4 miles;Gemide görüş dört mil;Gemide görüş dört mil,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_5.ogg;mother's weather is visibility 5 miles;Gemide görüş beş mil;Gemide görüş beş mil,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_6.ogg;mother's weather is visibility 6 miles;Gemide görüş altı mil;Gemide görüş altı mil,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_7.ogg;mother's weather is visibility 7 miles;Gemide görüş yedi mil;Gemide görüş yedi mil,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_8.ogg;mother's weather is visibility 8 miles;Gemide görüş sekiz mil;Gemide görüş sekiz mil,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_9.ogg;mother's weather is visibility 9 miles;Gemide görüş dokuz mil;Gemide görüş dokuz mil,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_10.ogg;mother's weather is visibility 10 miles;Gemide görüş on mil;Gemide görüş on mil,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/visibility_is_11.ogg;mother's weather is visibility ten plus miles;Gemide görüş on milden fazla;Gemide görüş on milden fazla,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL1K.ogg;1 thousand, altimeter is;bin feet, altimetre;bin fit, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL2K.ogg;2 thousand, altimeter is;iki bin feet, altimetre;iki bin fit, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL3K.ogg;3 thousand, altimeter is;üç bin feet, altimetre;üç bin fit, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL4K.ogg;4 thousand, altimeter is;dört bin feet, altimetre;dört bin fit, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL5K.ogg;5 thousand, altimeter is;beş bin feet, altimetre;beş bin fit, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL6K.ogg;6 thousand, altimeter is;altı bin feet, altimetre;altı bin fit, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL7K.ogg;7 thousand, altimeter is;yedi bin feet, altimetre;yedi bin fit, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL8K.ogg;8 thousand, altimeter is;sekiz bin feet, altimetre;sekiz bin fit, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL9K.ogg;9 thousand, altimeter is;dokuz bin feet, altimetre;dokuz bin fit, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL10K.ogg;10 thousand, altimeter is;on bin feet, altimetre;on bin fit, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL10K+.ogg;ten thousand plus, altimeter is;on bin feet üzerinde, altimetre;on bin fit üzerinde, altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/clear.ogg;clear;Hava açık;Hava açık,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/altimeter_is.ogg;altimeter is;altimetre;altimetre,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/clouds_scattered.ogg;scattered clouds at;Parçalı bulut;Parçalı bulut,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/solid_layer.ogg;solid layer at;Kapalı bulut;Kapalı bulut,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/case_I_recovery_expected_BRC.ogg;CASE one recovery, expected BRC;Birinci usul iniş, beklenen gemi rotası;Birinci usul iniş, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-68-CASE2.ogg;Old Salt marshal, CASE two recovery, CV-1 approach, expected BRC;Deniz Kurdu Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası;Deniz Kurdu Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-68-CASE3.ogg;Old Salt marshal, CASE three recovery, CV-1 approach;Deniz Kurdu Marşal, üçüncü usul iniş, birinci yaklaşma;Deniz Kurdu Marşal, üçüncü usul iniş, birinci yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-69-CASE2.ogg;Ike marshal, CASE two recovery, CV-1 approach, expected BRC;Komutan Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası;Komutan Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-69-CASE3.ogg;Ike marshal, CASE three recovery, CV-1 approach;Komutan Marşal, üçüncü usul iniş, birinci yaklaşma;Komutan Marşal, üçüncü usul iniş, birinci yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-70-CASE2.ogg;Gold Eagle marshal, CASE two recovery, CV-1 approach, expected BRC;Altın Pençe Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası;Altın Pençe Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-70-CASE3.ogg;Gold Eagle marshal, CASE three recovery, CV-1 approach;Altın Pençe Marşal, üçüncü usul iniş, birinci yaklaşma;Altın Pençe Marşal, üçüncü usul iniş, birinci yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-71-CASE2.ogg;Rough Rider marshal, CASE two recovery, CV-1 approach, expected BRC;Yaman Süvari Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası;Yaman Süvari Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-71-CASE3.ogg;Rough Rider marshal, CASE three recovery, CV-1 approach;Yaman Süvari Marşal, üçüncü usul iniş, birinci yaklaşma;Yaman Süvari Marşal, üçüncü usul iniş, birinci yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-72-CASE2.ogg;Union marshal, CASE two recovery, CV-1 approach, expected BRC;Birlik Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası;Birlik Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-72-CASE3.ogg;Union marshal, CASE three recovery, CV-1 approach;Birlik Marşal, üçüncü usul iniş, birinci yaklaşma;Birlik Marşal, üçüncü usul iniş, birinci yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-73-CASE2.ogg;Warfighter marshal, CASE two recovery, CV-1 approach, expected BRC;Cengâver Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası;Cengâver Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-73-CASE3.ogg;Warfighter marshal, CASE three recovery, CV-1 approach;Cengâver Marşal, üçüncü usul iniş, birinci yaklaşma;Cengâver Marşal, üçüncü usul iniş, birinci yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-74-CASE2.ogg;Courage marshal, CASE two recovery, CV-1 approach, expected BRC;Cesaret Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası;Cesaret Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-74-CASE3.ogg;Courage marshal, CASE three recovery, CV-1 approach;Cesaret Marşal, üçüncü usul iniş, birinci yaklaşma;Cesaret Marşal, üçüncü usul iniş, birinci yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-75-CASE2.ogg;Lone Warrior marshal, CASE two recovery, CV-1 approach, expected BRC;Yalnız Er Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası;Yalnız Er Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-75-CASE3.ogg;Lone Warrior marshal, CASE three recovery, CV-1 approach;Yalnız Er Marşal, üçüncü usul iniş, birinci yaklaşma;Yalnız Er Marşal, üçüncü usul iniş, birinci yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-76-CASE2.ogg;Freedom marshal, CASE two recovery, CV-1 approach, expected BRC;Özgürlük Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası;Özgürlük Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-76-CASE3.ogg;Freedom marshal, CASE three recovery, CV-1 approach;Özgürlük Marşal, üçüncü usul iniş, birinci yaklaşma;Özgürlük Marşal, üçüncü usul iniş, birinci yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-77-CASE2.ogg;Avenger marshal, CASE two recovery, CV-1 approach, expected BRC;İntikam Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası;İntikam Marşal, ikinci usul iniş, birinci yaklaşma, beklenen gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-77-CASE3.ogg;Avenger marshal, CASE three recovery, CV-1 approach;İntikam Marşal, üçüncü usul iniş, birinci yaklaşma;İntikam Marşal, üçüncü usul iniş, birinci yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-MOTHERS.ogg;Marshal mother's;Bekleme noktası, gemiden;Bekleme noktası, gemiden,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/RADIAL.ogg;radial;radyal;radyal,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/DME_angels.ogg;DME, angels;mil, bin feet olarak irtifa;mil, bin fit olarak irtifa,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/EAT_TIME.ogg;Expected approach time is;Beklenen yaklaşma saati;Beklenen yaklaşma saati,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-15.ogg;Approach button is 15;Yaklaşma kanalı on beş.;Yaklaşma kanalı on beş.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/expect_fb.ogg;expected final bearing;beklenen son yaklaşma yönü;beklenen son yaklaşma yönü,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/report_see_me_at_10.ogg;report see me at 10.;On milde gemiyi görünce bildir.;On milde gemiyi görünce bildir.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/SWITCH_TOWER.ogg;update state, switch tower;Yakıtını bildir, Kule'ye geç.;Yakıtını bildir, Kule'ye geç.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/READBACK.ogg;readback correct.;Tekrar doğru.;Tekrar doğru.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/ROGER_STATE.ogg;roger, state;Anlaşıldı, yakıt;Anlaşıldı, yakıt,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/RADAR.ogg;radar contact;radar teması;radar teması,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/MARSHAL-FINAL.ogg;miles, expected final bearing;mil, beklenen son yaklaşma yönü;mil, beklenen son yaklaşma yönü,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Messages/SWITCH_APP.ogg;switch approach.;Yaklaşma'ya geç.;Yaklaşma'ya geç.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/0-begin.ogg;zero;sıfır;sıfır,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/0-continue.ogg;zero;sıfır;sıfır,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/0-end.ogg;zero;sıfır;sıfır.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/1-begin.ogg;one;bir;bir,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/1-continue.ogg;one;bir;bir,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/1-end.ogg;one;bir;bir.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/2-begin.ogg;two;iki;iki,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/2-continue.ogg;two;iki;iki,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/2-end.ogg;two;iki;iki.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/3-begin.ogg;three;üç;üç,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/3-continue.ogg;three;üç;üç,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/3-end.ogg;three;üç;üç.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/4-begin.ogg;four;dört;dört,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/4-continue.ogg;four;dört;dört,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/4-end.ogg;four;dört;dört.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/5-begin.ogg;five;beş;beş,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/5-continue.ogg;five;beş;beş,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/5-end.ogg;five;beş;beş.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/6-begin.ogg;six;altı;altı,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/6-continue.ogg;six;altı;altı,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/6-end.ogg;six;altı;altı.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/7-begin.ogg;seven;yedi;yedi,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/7-continue.ogg;seven;yedi;yedi,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/7-end.ogg;seven;yedi;yedi.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/8-begin.ogg;eight;sekiz;sekiz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/8-continue.ogg;eight;sekiz;sekiz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/8-end.ogg;eight;sekiz;sekiz.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/9-begin.ogg;nine;dokuz;dokuz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/9-continue.ogg;nine;dokuz;dokuz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/9-end.ogg;nine;dokuz;dokuz.;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/point-begin.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/point-continue.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/ATC_NAVY_Marshal/Digits/point-end.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/tower_roger.ogg;Tower, Roger.;Kule, anlaşıldı.;Kule, anlaşıldı.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/case.ogg;case;iniş usulü;iniş usulü,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/in effect.ogg;in effect;geçerli.;geçerli.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/BRC.ogg;BRC is;gemi rotası;gemi rotası,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/tower_CHARLIE.ogg;signal is Charlie;İşaret Çarli, inişe gel.;İşaret Çarli, inişe gel.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/FINAL.ogg;final bearing;son yaklaşma yönü;son yaklaşma yönü,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/approach.ogg;approach;yaklaşma;yaklaşma,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/RADAR_CONTACT.ogg;final radar contact;son yaklaşmada radar teması;son yaklaşmada radar teması,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/miles.ogg;miles;mil kala;mil kala,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/ACLS.ogg;ACLS lock on;Otomatik iniş kilidi;Otomatik iniş kilidi,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/SAY_NEEDLES.ogg;say needles.;İbreleri bildir.;İbreleri bildir.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/CALL_THE_BALL.ogg;three quarter mile, call the ball.;Topu bildir.;Topu bildir.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/BELOW_GP.ogg;below glidepath;Süzülüşün altındasın;Süzülüşün altındasın,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/ON_GP.ogg;on glidepath;Süzülüş tamam;Süzülüş tamam,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/ABOVE_GP.ogg;above glidepath;Süzülüşün üstündesin;Süzülüşün üstündesin,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/LEFT_OF_CRS.ogg;left of course;hattın solundasın;hattın solundasın,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/ON_CRS.ogg;on course;hat tamam;hat tamam,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/RIGHT_OF_CRS.ogg;right of course;hattın sağındasın;hattın sağındasın,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/ROGER.ogg;roger;Anlaşıldı.;Anlaşıldı.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/FLY_THE_BULL.ogg;fly bullseye.;Bulzay ibresini takip et.;Bulzay ibresini takip et.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/CONCUR.ogg;Concur, Fly Mode 2.;Doğru, ikinci modda uç.;Doğru, ikinci modda uç.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Messages/APPROACH_GLIDEPATH.ogg;approaching glidepath.;Süzülüşe yaklaşıyorsun.;Süzülüşe yaklaşıyorsun.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/0-begin.ogg;zero;sıfır;sıfır,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/0-continue.ogg;zero;sıfır;sıfır,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/0-end.ogg;zero;sıfır;sıfır.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/1-begin.ogg;one;bir;bir,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/1-continue.ogg;one;bir;bir,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/1-end.ogg;one;bir;bir.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/2-begin.ogg;two;iki;iki,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/2-continue.ogg;two;iki;iki,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/2-end.ogg;two;iki;iki.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/3-begin.ogg;three;üç;üç,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/3-continue.ogg;three;üç;üç,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/3-end.ogg;three;üç;üç.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/4-begin.ogg;four;dört;dört,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/4-continue.ogg;four;dört;dört,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/4-end.ogg;four;dört;dört.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/5-begin.ogg;five;beş;beş,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/5-continue.ogg;five;beş;beş,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/5-end.ogg;five;beş;beş.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/6-begin.ogg;six;altı;altı,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/6-continue.ogg;six;altı;altı,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/6-end.ogg;six;altı;altı.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/7-begin.ogg;seven;yedi;yedi,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/7-continue.ogg;seven;yedi;yedi,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/7-end.ogg;seven;yedi;yedi.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/8-begin.ogg;eight;sekiz;sekiz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/8-continue.ogg;eight;sekiz;sekiz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/8-end.ogg;eight;sekiz;sekiz.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/9-begin.ogg;nine;dokuz;dokuz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/9-continue.ogg;nine;dokuz;dokuz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/9-end.ogg;nine;dokuz;dokuz.;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/point-begin.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/point-continue.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/ATC_NAVY_Approach_Tower/Digits/point-end.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Messages/DEPARTURE-REPORT.ogg;radar contact, altimeter 29.92.;Radar teması, altimetre yirmi dokuz doksan iki.;Radar teması, altimetre yirmi dokuz doksan iki.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Messages/SWITCH.ogg;cleared to switch.;Frekans değiştirebilirsin.;Frekans değiştirebilirsin.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/0-begin.ogg;zero;sıfır;sıfır,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/0-continue.ogg;zero;sıfır;sıfır,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/0-end.ogg;zero;sıfır;sıfır.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/1-begin.ogg;one;bir;bir,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/1-continue.ogg;one;bir;bir,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/1-end.ogg;one;bir;bir.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/2-begin.ogg;two;iki;iki,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/2-continue.ogg;two;iki;iki,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/2-end.ogg;two;iki;iki.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/3-begin.ogg;three;üç;üç,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/3-continue.ogg;three;üç;üç,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/3-end.ogg;three;üç;üç.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/4-begin.ogg;four;dört;dört,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/4-continue.ogg;four;dört;dört,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/4-end.ogg;four;dört;dört.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/5-begin.ogg;five;beş;beş,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/5-continue.ogg;five;beş;beş,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/5-end.ogg;five;beş;beş.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/6-begin.ogg;six;altı;altı,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/6-continue.ogg;six;altı;altı,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/6-end.ogg;six;altı;altı.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/7-begin.ogg;seven;yedi;yedi,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/7-continue.ogg;seven;yedi;yedi,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/7-end.ogg;seven;yedi;yedi.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/8-begin.ogg;eight;sekiz;sekiz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/8-continue.ogg;eight;sekiz;sekiz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/8-end.ogg;eight;sekiz;sekiz.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/9-begin.ogg;nine;dokuz;dokuz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/9-continue.ogg;nine;dokuz;dokuz,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/9-end.ogg;nine;dokuz;dokuz.;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/point-begin.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/point-continue.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/ATC_NAVY_Departure/Digits/point-end.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGER-BALL.ogg;Roger ball;Top tamam.;Top tamam.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-21.ogg;Roger ball, 21 knots;Top tamam, yirmi bir not.;Top tamam, yirmi bir not.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-21-ANGLE.ogg;Roger ball, 21 knots, down the angle;Top tamam, yirmi bir not, açıdan.;Top tamam, yirmi bir not, açıdan.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-22.ogg;Roger ball, 22 knots;Top tamam, yirmi iki not.;Top tamam, yirmi iki not.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-22-ANGLE.ogg;Roger ball, 22 knots, down the angle;Top tamam, yirmi iki not, açıdan.;Top tamam, yirmi iki not, açıdan.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-23.ogg;Roger ball, 23 knots;Top tamam, yirmi üç not.;Top tamam, yirmi üç not.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-23-ANGLE.ogg;Roger ball, 23 knots, down the angle;Top tamam, yirmi üç not, açıdan.;Top tamam, yirmi üç not, açıdan.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-24.ogg;Roger ball, 24 knots;Top tamam, yirmi dört not.;Top tamam, yirmi dört not.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-24-ANGLE.ogg;Roger ball, 24 knots, down the angle;Top tamam, yirmi dört not, açıdan.;Top tamam, yirmi dört not, açıdan.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-25.ogg;Roger ball, 25 knots;Top tamam, yirmi beş not.;Top tamam, yirmi beş not.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-25-ANGLE.ogg;Roger ball, 25 knots, down the angle;Top tamam, yirmi beş not, açıdan.;Top tamam, yirmi beş not, açıdan.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-26.ogg;Roger ball, 26 knots;Top tamam, yirmi altı not.;Top tamam, yirmi altı not.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-26-ANGLE.ogg;Roger ball, 26 knots, down the angle;Top tamam, yirmi altı not, açıdan.;Top tamam, yirmi altı not, açıdan.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-27.ogg;Roger ball, 27 knots;Top tamam, yirmi yedi not.;Top tamam, yirmi yedi not.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-27-ANGLE.ogg;Roger ball, 27 knots, down the angle;Top tamam, yirmi yedi not, açıdan.;Top tamam, yirmi yedi not, açıdan.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-28.ogg;Roger ball, 28 knots;Top tamam, yirmi sekiz not.;Top tamam, yirmi sekiz not.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-28-ANGLE.ogg;Roger ball, 28 knots, down the angle;Top tamam, yirmi sekiz not, açıdan.;Top tamam, yirmi sekiz not, açıdan.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-29.ogg;Roger ball, 29 knots;Top tamam, yirmi dokuz not.;Top tamam, yirmi dokuz not.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-29-ANGLE.ogg;Roger ball, 29 knots, down the angle;Top tamam, yirmi dokuz not, açıdan.;Top tamam, yirmi dokuz not, açıdan.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-30.ogg;Roger ball, 30 knots;Top tamam, otuz not.;Top tamam, otuz not.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ROGERBALL-30-ANGLE.ogg;Roger ball, 30 knots, down the angle;Top tamam, otuz not, açıdan.;Top tamam, otuz not, açıdan.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-LOW.ogg;you are low;Alçaksın!;Alçaksın!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-LITTLE-LOW.ogg;you are little low;Biraz alçak!;Biraz alçak!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-ON-GLIDESLOPE.ogg;you are on glideslope;Süzülüş tamam.;Süzülüş tamam.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-LITTLE-HIGH.ogg;you are little high;Biraz yüksek!;Biraz yüksek!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-HIGH.ogg;you are high;Yüksektesin!;Yüksektesin!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-LINED-UP-RIGHT.ogg;you are lined up right;Sağdasın!;Sağdasın!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-LITTLE-COME-LEFT.ogg;little come left;Hafif sola!;Hafif sola!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-CENTER.ogg;you are on centerline;Hat tamam.;Hat tamam.;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-LITTLE-RIGHT.ogg;little right for line up;Hafif sağa!;Hafif sağa!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-LINED-UP-LEFT.ogg;you are lined up left;Soldasın!;Soldasın!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-FLY-THE-BALL.ogg;fly the ball;Topu takip et!;Topu takip et!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/wave off, gear.ogg;wave off, gear;Pas geç, iniş takımı!;Pas geç, iniş takımı!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/wave off, flaps.ogg;wave off, flaps;Pas geç, flaplar!;Pas geç, flaplar!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-WAVE-OFF.ogg;Wave off, wave off, wave off;Pas geç! Pas geç!;Pas geç! Pas geç!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-GOING-HIGH.ogg;You are going high;Yükseliyorsun!;Yükseliyorsun!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-GOING-LOW.ogg;You are going low;Alçalıyorsun!;Alçalıyorsun!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-DRIFTING-LEFT.ogg;You drifting left;Sola kayıyorsun!;Sola kayıyorsun!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-DRIFTING-RIGHT.ogg;You drifting right;Sağa kayıyorsun!;Sağa kayıyorsun!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-FAST.ogg;You are fast;Hızlısın!;Hızlısın!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-SLOW.ogg;You are slow;Yavaşsın!;Yavaşsın!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/Easy with the nose.ogg;Easy with the nose;Burnu yumuşat!;Burnu yumuşat!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-EASY-WINGS.ogg;Easy with your wings;Kanatları yumuşat!;Kanatları yumuşat!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-EASY.ogg;Easy with it;Yumuşak!;Yumuşak!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-POWER.ogg;Power;Güç!;Güç!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-POWER-.ogg;power, Power;Güç! Güç!;Güç! Güç!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-POWER-POWER-POWER.ogg;power, Power, POWER;Güç! Güç! Güç!;Güç! Güç! Güç!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-RIGHT-LINEUP.ogg;Right for lineup;Hizaya sağ!;Hizaya sağ!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/COME_LEFT.ogg;Come left;Hizaya sol!;Hizaya sol!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-WAVE-OFF-FOUL.ogg;Wave off, wave off, wave off, foul deck;Pas geç! Güverte dolu!;Pas geç! Güverte dolu!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/LSO-BOLTER.ogg;Bolter! Bolter! Bolter!;Tutmadı! Tam güç!;Tutmadı! Tam güç!;KESİN
+Speech/ENG/Common/ATC_NAVY_LSO/Messages/NOTAUTHORIZED.ogg;You are not authorized to land;İnişe yetkin yok.;İnişe yetkin yok.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/marshal.ogg;Marshal;Marşal;Marşal,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/mom.ogg;Marking mom's;Gemiye göre yerim;Gemiye göre yerim,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/angels.ogg;angels;bin feet olarak irtifa;bin fit olarak irtifa,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/PLAYER-ANGELS.ogg;angels;bin feet olarak irtifa;bin fit olarak irtifa,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/flight_of_1.ogg;flight of one;bir uçak;bir uçak,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/flight_of_2.ogg;flight of two;iki uçaklık kol;iki uçaklık kol,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/flight_of_3.ogg;flight of three;üç uçaklık kol;üç uçaklık kol,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/flight_of_4.ogg;flight of four;dört uçaklık kol;dört uçaklık kol,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/low_state.ogg;low state;en düşük yakıt;en düşük yakıt,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/state.ogg;state;yakıt;yakıt,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/hands.ogg;holding hands with;kolda benimle;kolda benimle,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/SEE_YOU.ogg;see you at 10.;On milde gemi görüldü.;On milde gemi görüldü.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/TOWER.ogg;Tower;Kule;Kule,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/OVERHEAD.ogg;overhead, angels;gemi üstündeyim, bin feet olarak irtifa;gemi üstündeyim, bin fit olarak irtifa,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/airborn.ogg;airborne;havalandım.;havalandım.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/PASSING_25.ogg;passing two point five, Kilo.;iki bin beş yüz feet geçiliyor, Kilo.;iki bin beş yüz fit geçiliyor, Kilo.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/marshal_on.ogg;marshal on the;bekleme noktası;bekleme noktası,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/dme.ogg;DME, angels;mil, bin feet olarak irtifa;mil, bin fit olarak irtifa,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/EAT_TIME_IS.ogg;expected approach time is;beklenen yaklaşma saati;beklenen yaklaşma saati,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/approach_button.ogg;approach button is 15.;yaklaşma kanalı on beş.;yaklaşma kanalı on beş.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/established.ogg;established angels;yerleştim, bin feet olarak irtifa;yerleştim, bin fit olarak irtifa,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/commence.ogg;commencing;yaklaşmaya başlıyorum;yaklaşmaya başlıyorum,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/altimeter.ogg;altimeter;altimetre;altimetre,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/checking_in.ogg;checking in;giriş bildiriyorum;giriş bildiriyorum,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/miles.ogg;miles;mil.;mil.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/PLATFORM.ogg;platform;Platform.;Platform.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/Kiss_off.ogg;Kiss Off;Koldan ayrıl.;Koldan ayrıl.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/clara.ogg;Clara;Clara, top görünmüyor.;Klara, top görünmüyor.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/ball.ogg;Ball;Top;Top,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/needles.ogg;needles;ibreler;ibreler,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/down_left.ogg;down and left;aşağıda ve solda.;aşağıda ve solda.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/down_on.ogg;down and on;aşağıda ve ortada.;aşağıda ve ortada.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/down_right.ogg;down and right;aşağıda ve sağda.;aşağıda ve sağda.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/ON_LEFT.ogg;on and left;ortada ve solda.;ortada ve solda.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/ON_ON.ogg;on and on;ikisi de ortada.;ikisi de ortada.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/ON_RIGHT.ogg;on and right;ortada ve sağda.;ortada ve sağda.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/UP_LEFT.ogg;up and left;yukarıda ve solda.;yukarıda ve solda.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/UP_ON.ogg;up and on;yukarıda ve ortada.;yukarıda ve ortada.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/UP_RIGHT.ogg;up and right;yukarıda ve sağda.;yukarıda ve sağda.;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/h_b.ogg;hornet ball;Hornet, top;Hornet, top,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/t_b.ogg;tomcat ball;Tomcat, top;Tomket, top,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/ha_b.ogg;hawkeye ball;Hawkeye, top;Hokay, top,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/v_b.ogg;viking ball;Viking, top;Viking, top,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/p_b.ogg;phantom ball;Phantom, top;Fantom, top,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/g_b.ogg;greyhound ball;Greyhound, top;Greyhaund, top,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/l_b.ogg;lightning ball;Lightning, top;Laytning, top,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/pr_b.ogg;prowler ball;Prowler, top;Pravlır, top,;KESİN
+Speech/ENG/Common/NAVY_Player/Messages/s_b.ogg;skyhawk ball;Skyhawk, top;Skayhok, top,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/0-begin.ogg;zero;sıfır;sıfır,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/0-continue.ogg;zero;sıfır;sıfır,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/0-end.ogg;zero;sıfır;sıfır.;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/1-begin.ogg;one;bir;bir,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/1-continue.ogg;one;bir;bir,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/1-end.ogg;one;bir;bir.;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/2-begin.ogg;two;iki;iki,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/2-continue.ogg;two;iki;iki,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/2-end.ogg;two;iki;iki.;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/3-begin.ogg;three;üç;üç,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/3-continue.ogg;three;üç;üç,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/3-end.ogg;three;üç;üç.;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/4-begin.ogg;four;dört;dört,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/4-continue.ogg;four;dört;dört,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/4-end.ogg;four;dört;dört.;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/5-begin.ogg;five;beş;beş,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/5-continue.ogg;five;beş;beş,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/5-end.ogg;five;beş;beş.;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/6-begin.ogg;six;altı;altı,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/6-continue.ogg;six;altı;altı,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/6-end.ogg;six;altı;altı.;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/7-begin.ogg;seven;yedi;yedi,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/7-continue.ogg;seven;yedi;yedi,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/7-end.ogg;seven;yedi;yedi.;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/8-begin.ogg;eight;sekiz;sekiz,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/8-continue.ogg;eight;sekiz;sekiz,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/8-end.ogg;eight;sekiz;sekiz.;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/9-begin.ogg;nine;dokuz;dokuz,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/9-continue.ogg;nine;dokuz;dokuz,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/9-end.ogg;nine;dokuz;dokuz.;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/point-begin.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/point-continue.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/NAVY_Player/Digits/point-end.ogg;point;virgül;virgül,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/10-begin.ogg;10;on;on,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/10-continue.ogg;10;on;on,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/10-end.ogg;10;on;on.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/11-begin.ogg;11;on bir;on bir,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/11-continue.ogg;11;on bir;on bir,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/11-end.ogg;11;on bir;on bir.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/12-begin.ogg;12;on iki;on iki,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/12-continue.ogg;12;on iki;on iki,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/12-end.ogg;12;on iki;on iki.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/13-begin.ogg;13;on üç;on üç,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/13-continue.ogg;13;on üç;on üç,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/13-end.ogg;13;on üç;on üç.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/14-begin.ogg;14;on dört;on dört,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/14-continue.ogg;14;on dört;on dört,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/14-end.ogg;14;on dört;on dört.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/15-begin.ogg;15;on beş;on beş,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/15-continue.ogg;15;on beş;on beş,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/15-end.ogg;15;on beş;on beş.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/16-begin.ogg;16;on altı;on altı,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/16-continue.ogg;16;on altı;on altı,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/16-end.ogg;16;on altı;on altı.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/17-begin.ogg;17;on yedi;on yedi,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/17-continue.ogg;17;on yedi;on yedi,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/17-end.ogg;17;on yedi;on yedi.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/18-begin.ogg;18;on sekiz;on sekiz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/18-continue.ogg;18;on sekiz;on sekiz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/18-end.ogg;18;on sekiz;on sekiz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/19-begin.ogg;19;on dokuz;on dokuz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/19-continue.ogg;19;on dokuz;on dokuz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/19-end.ogg;19;on dokuz;on dokuz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/20-begin.ogg;20;yirmi;yirmi,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/20-continue.ogg;20;yirmi;yirmi,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/20-end.ogg;20;yirmi;yirmi.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/30-begin.ogg;30;otuz;otuz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/30-continue.ogg;30;otuz;otuz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/30-end.ogg;30;otuz;otuz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/40-begin.ogg;40;kırk;kırk,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/40-continue.ogg;40;kırk;kırk,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/40-end.ogg;40;kırk;kırk.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/50-begin.ogg;50;elli;elli,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/50-continue.ogg;50;elli;elli,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/50-end.ogg;50;elli;elli.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/60-begin.ogg;60;altmış;altmış,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/60-continue.ogg;60;altmış;altmış,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/60-end.ogg;60;altmış;altmış.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/70-begin.ogg;70;yetmiş;yetmiş,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/70-continue.ogg;70;yetmiş;yetmiş,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/70-end.ogg;70;yetmiş;yetmiş.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/80-begin.ogg;80;seksen;seksen,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/80-continue.ogg;80;seksen;seksen,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/80-end.ogg;80;seksen;seksen.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/90-begin.ogg;90;doksan;doksan,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/90-continue.ogg;90;doksan;doksan,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/90-end.ogg;90;doksan;doksan.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/100-begin.ogg;100;yüz;yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/100-continue.ogg;100;yüz;yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/100-end.ogg;100;yüz;yüz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/200-begin.ogg;200;iki yüz;iki yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/200-continue.ogg;200;iki yüz;iki yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/200-end.ogg;200;iki yüz;iki yüz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/300-begin.ogg;300;üç yüz;üç yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/300-continue.ogg;300;üç yüz;üç yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/300-end.ogg;300;üç yüz;üç yüz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/400-begin.ogg;400;dört yüz;dört yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/400-continue.ogg;400;dört yüz;dört yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/400-end.ogg;400;dört yüz;dört yüz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/500-begin.ogg;500;beş yüz;beş yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/500-continue.ogg;500;beş yüz;beş yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/500-end.ogg;500;beş yüz;beş yüz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/600-begin.ogg;600;altı yüz;altı yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/600-continue.ogg;600;altı yüz;altı yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/600-end.ogg;600;altı yüz;altı yüz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/700-begin.ogg;700;yedi yüz;yedi yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/700-continue.ogg;700;yedi yüz;yedi yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/700-end.ogg;700;yedi yüz;yedi yüz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/800-begin.ogg;800;sekiz yüz;sekiz yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/800-continue.ogg;800;sekiz yüz;sekiz yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/800-end.ogg;800;sekiz yüz;sekiz yüz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/900-begin.ogg;900;dokuz yüz;dokuz yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/900-continue.ogg;900;dokuz yüz;dokuz yüz,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/900-end.ogg;900;dokuz yüz;dokuz yüz.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/1000-begin.ogg;1000;bin;bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/1000-continue.ogg;1000;bin;bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/1000-end.ogg;1000;bin;bin.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/2000-begin.ogg;2000;iki bin;iki bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/2000-continue.ogg;2000;iki bin;iki bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/2000-end.ogg;2000;iki bin;iki bin.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/3000-begin.ogg;3000;üç bin;üç bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/3000-continue.ogg;3000;üç bin;üç bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/3000-end.ogg;3000;üç bin;üç bin.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/4000-begin.ogg;4000;dört bin;dört bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/4000-continue.ogg;4000;dört bin;dört bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/4000-end.ogg;4000;dört bin;dört bin.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/5000-begin.ogg;5000;beş bin;beş bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/5000-continue.ogg;5000;beş bin;beş bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/5000-end.ogg;5000;beş bin;beş bin.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/6000-begin.ogg;6000;altı bin;altı bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/6000-continue.ogg;6000;altı bin;altı bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/6000-end.ogg;6000;altı bin;altı bin.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/7000-begin.ogg;7000;yedi bin;yedi bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/7000-continue.ogg;7000;yedi bin;yedi bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/7000-end.ogg;7000;yedi bin;yedi bin.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/8000-begin.ogg;8000;sekiz bin;sekiz bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/8000-continue.ogg;8000;sekiz bin;sekiz bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/8000-end.ogg;8000;sekiz bin;sekiz bin.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/9000-begin.ogg;9000;dokuz bin;dokuz bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/9000-continue.ogg;9000;dokuz bin;dokuz bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/9000-end.ogg;9000;dokuz bin;dokuz bin.;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/1000s-begin.ogg;thousand;bin;bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/1000s-continue.ogg;thousand;bin;bin,;KESİN
+Speech/ENG/Common/NAVY_Player/Numbers/1000s-end.ogg;thousand;bin;bin.;KESİN
+Speech/ENG/Common/NAVY_Player/for.ogg;for;mesafe;mesafe;KESİN

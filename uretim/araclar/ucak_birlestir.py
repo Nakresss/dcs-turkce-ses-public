@@ -22,22 +22,25 @@ CIK = u.KOK / "cikti"
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--surum", default="1.1.0-beta")
+    p.add_argument("--surum", default="1.1.0-beta2")
     p.add_argument("--kur", action="store_true")
     p.add_argument("--yalniz-kur", action="store_true")
+    p.add_argument("--mod", action="append", help="yalnızca bu mod(lar)ı yeniden kur; diğerlerine dokunma")
     a = p.parse_args()
     if not a.yalniz_kur:
-        birlestir(a.surum)
+        birlestir(a.surum, a.mod or list(u.MODLAR))
     if a.kur or a.yalniz_kur:
         kur()
 
 
-def birlestir(surum):
-    ham, son, sesler, eksik = CIK / "modlar_ucak_ham", CIK / "modlar_ucak", u.sesler(), []
+def birlestir(surum, modlar):
+    """Kısmi kurulum ayrı klasörde yapılır, bitince ana klasörlere taşınır."""
+    ana_ham, ana_son, sesler, eksik = CIK / "modlar_ucak_ham", CIK / "modlar_ucak", u.sesler(), []
+    ham, son, seviye = CIK / "_yeni_ham", CIK / "_yeni", CIK / "seviye_yeni.json"
     for k in (ham, son):
         shutil.rmtree(k, ignore_errors=True)
-    for mod, rs in u.tum_satirlar().items():
-        for r in rs:
+    for mod in modlar:
+        for r in u.satirlar(mod):
             src = u.ONBELLEK / f"{u.anahtar(u.ses_tanimi(sesler, r), r['okunus'])}.ogg"
             if not src.is_file():
                 eksik.append((mod, r["dcs_yolu"]))
@@ -49,14 +52,23 @@ def birlestir(surum):
     if eksik:
         sys.exit(f"HATA: {len(eksik)} dosyanın sesi önbellekte yok, ör. {eksik[:5]}")
     subprocess.run([sys.executable, str(Path(__file__).with_name("yukseklik_azami.py")), str(ham), str(son),
-                    "--olcum", str(CIK / "seviye_ucak.json")], check=True)
+                    "--olcum", str(seviye)], check=True)
     subprocess.run([sys.executable, str(Path(__file__).with_name("seviye_uyarla.py")), str(ham), str(son),
-                    str(CIK / "seviye_ucak.json")], check=True)
-    for mod, (_, gorunen, _, _) in u.MODLAR.items():
+                    str(seviye)], check=True)
+    puan = CIK / "puan_yeni.json"
+    puan.unlink(missing_ok=True)
+    subprocess.run([sys.executable, str(Path(__file__).with_name("anlasilir_duzelt.py")), str(ham), str(son),
+                    str(seviye), str(puan)], check=True)
+    for mod in modlar:
+        gorunen = u.MODLAR[mod][1]
         (son / mod / "entry.lua").write_text(d.ENTRY_LUA_RESOURCE.format(
             ad=mod, gorunen=gorunen, surum=surum, gelistirici="dcs-turkce-ses",
             bilgi="Türkçe ses modu - XTTS-v2"), encoding="utf-8")
         print(f"{mod}: {sum(1 for _ in (son / mod).rglob('*.ogg'))} .ogg")
+        for k, ana in ((ham, ana_ham), (son, ana_son)):
+            shutil.rmtree(ana / mod, ignore_errors=True)
+            ana.mkdir(exist_ok=True)
+            shutil.move(str(k / mod), ana / mod)
 
 
 def kur():

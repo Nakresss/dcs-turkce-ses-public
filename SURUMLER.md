@@ -1,5 +1,12 @@
 # Sürümler
 
+## v1.1.0-beta2 (ön sürüm)
+- **Supercarrier:** Marşal, Yaklaşma ve Kule, Kalkış, LSO ve pilotun gemi çağrıları (428 dosya), 5 ayrı ses, gemi çağrı adları ve altyazılar. Oyunda henüz test edilmedi.
+- **Combined Arms:** tank komutanı, nişancı ve doldurucu (94 dosya), interkom filtresi. Oyunda henüz test edilmedi.
+- **Anlaşılırlık:** ses yükseltmesinden sonra Whisper puanı düşen 752 ses daha hafif yükseltmeyle yeniden işlendi.
+- **Yama aracı 1.1.1:** 198 gemi altyazısı eklendi.
+- **Üretim hattı:** Whisper large-v3-turbo, XTTS/Whisper/ffmpeg paralel, yarım kalan denemeden devam (50 dosyalık testte dosya başına 5,3 sn yerine 2,0 sn; kabul kararını yine large-v3 verir).
+
 ## v1.1.0-beta (ön sürüm)
 - **20 yeni uçağın sesleri**, 15 ayrı mod: F/A-18C, AH-64D (uyarılar ve George), MiG-29A, FC uçakları (F-15C, Su-25, Su-25T, Su-27, Su-33, MiG-29), A-10A/C/C II, Ka-50/Ka-50 III, Mi-8 (uyarılar ve mürettebat). Deneysel: Mi-24P, CH-47F, OH-58D, C-130J, F-15E. Oyunda henüz test edilmedi.
 - **Daha yüksek ses:** bütün sesler (v1.0 modları dahil) bozulma olmadan çıkılabilen en yüksek seviyeye yükseltildi; ortalama -7,8 LUFS (önceki -11), tepe en çok -0,5 dBTP. v1.0 sesleri yeniden üretilmedi, sözleri aynı.

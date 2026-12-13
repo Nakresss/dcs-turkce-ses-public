@@ -26,6 +26,21 @@ A3;Ayışığı;Ay, ışığı.
 A3;Gudauta;Gu da u ta.
 A3;ka elli;Ka, elli.
 A3;İğne;İine.
+AH64;Rapiyer;Rapi, yer.
+AH64;Sağda.;Sağ, da.
+AH64;sam on;Sam, on.
+CH47;Reypiyır;Reypiyer.
+CH47;sam beş;Sam, beş.
+F15E;Aşırı G!;Aşırı ge!
+GEMI_MARSAL;Gemide görüş altı mil,;Gemide görüş, altı mil,
+GEMI_PILOT;altı yüz,;Altı, yüz,
+GEMI_PILOT;altı yüz.;Altı, yüz.
+GEMI_PILOT;kırk,;Kırrk,
+GEMI_PILOT;kırk.;Kırrk.
+GEMI_PILOT;on altı,;Onaltı,
+GEMI_PILOT;on altı.;Onaltı.
+GEMI_PILOT;üç yüz,;Üçyüz,
+GEMI_PILOT;üç yüz.;Üçyüz.
 JTAC;Ayışığı;Ay, ışığı.
 JTAC;Ceysov a;Cey sov a.
 JTAC;Gudauta;Gu da u ta.
@@ -39,12 +54,22 @@ JTAC;ka elli;Ka, elli.
 JTAC;mark bir;Mark biir.
 JTAC;mi sekiz;Mi sekiz!
 JTAC;u te se;U, te, se.
+MI24;Iki;İki.
+MI8;Sıfır;Sı, fır.
+MIG29;Kırk;Kıırk.
+MIG29;Sıfır;Sı, fır.
+MURETTEBAT;Hız kırk.;Hızı, kırk.
+MURETTEBAT;Hız otuz.;Hızı, otuz.
+MURETTEBAT;Hız yüz on not.;Hızı, yüz on not.
+MURETTEBAT;Sağa;Saağa.
+MURETTEBAT;Sağa.;Saağa.
 TANKER;Gudauta;Gu da u ta.
 TANKER;Tılsım;Tıl sım.
 TANKER;altı yüz,;Altı, yüz,
 TANKER;ka elli;Ka, elli.
 TANKER;mesafe;Mesafe!
 TANKER;İğne;İine.
+TANK_NISANCI;Deldi!;Delldi!
 W1;bulls'a göre;Bul sa göre.
 W1;dalış;Dalışş.
 W1;fab yüz;Fab, yüz.
@@ -63,18 +88,3 @@ W3;fab yüz;Fab, yüz!
 W3;ka elli;Ka, elli.
 W3;pist;Pist!
 W3;Şrayk a;Şirayk a.
-AH64;sam on;Sam, on.
-AH64;Sağda.;Sağ, da.
-CH47;Reypiyır;Reypiyer.
-CH47;sam beş;Sam, beş.
-F15E;Aşırı G!;Aşırı ge!
-MI24;Iki;İki.
-MI8;Sıfır;Sı, fır.
-MIG29;Sıfır;Sı, fır.
-MIG29;Kırk;Kıırk.
-MURETTEBAT;Sağa.;Saağa.
-MURETTEBAT;Sağa;Saağa.
-MURETTEBAT;Hız kırk.;Hızı, kırk.
-MURETTEBAT;Hız otuz.;Hızı, otuz.
-MURETTEBAT;Hız yüz on not.;Hızı, yüz on not.
-AH64;Rapiyer;Rapi, yer.

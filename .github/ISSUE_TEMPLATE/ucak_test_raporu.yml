@@ -38,6 +38,8 @@ body:
         - Su-25T
         - Su-27
         - Su-33
+        - Supercarrier
+        - Combined Arms
         - Diğer / Other
     validations:
       required: true
@@ -52,7 +54,7 @@ body:
     id: mod
     attributes:
       label: Mod sürümü / Mod version
-      placeholder: v1.1.0-beta
+      placeholder: v1.1.0-beta2
     validations:
       required: true
   - type: textarea

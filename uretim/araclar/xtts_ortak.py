@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rol_sozluk import sayi_oku  # noqa: E402
 
 XTTS_SR = 24000
+MODELLER = Path(__file__).resolve().parents[1] / "cikti" / "_modeller"
 _TR_KUCUK = str.maketrans({"I": "ı", "İ": "i"})
 
 
@@ -40,7 +41,8 @@ def normalize(metin, hepsi=False):
     """Karşılaştırma için: kısaltmalar harf adıyla, küçük harf (Türkçe), rakamlar yazıyla, noktalama yok.
     hepsi=True: 2-5 harfli tüm büyük harf sözcükleri kısaltma say (GBU -> ge be u)."""
     m = _harfle(metin, hepsi).translate(_TR_KUCUK).lower()
-    m = re.sub(r"\d+", lambda x: " " + sayi_oku(x.group()) + " " if len(x.group()) <= 4 else x.group(), m)
+    m = re.sub(r"(?<=\d)\.(?=\d{3}\b)", "", m)  # binlik ayırıcı: 10.000
+    m = re.sub(r"\d+", lambda x: " " + sayi_oku(x.group()) + " " if len(x.group()) <= 5 else x.group(), m)
     m = m.replace("â", "a").replace("î", "i").replace("û", "u")
     m = re.sub(r"[^\w\s]", " ", m)
     return re.sub(r"\s+", " ", m).strip()
@@ -96,12 +98,15 @@ class Xtts:
         self.tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         self.model = self.tts.synthesizer.tts_model
         self.konusmacilar = sorted(self.model.speaker_manager.speakers.keys())
+        self._kosul = {}  # konuşmacı -> (gpt_cond_latent, speaker_embedding), GPU'da, bir kez
 
     def uret(self, metin, konusmaci, seed=0, **kw):
         torch.manual_seed(seed)
         np.random.seed(seed)
-        sp = self.model.speaker_manager.speakers[konusmaci]
-        out = self.model.inference(metin, "tr", sp["gpt_cond_latent"], sp["speaker_embedding"],
+        if konusmaci not in self._kosul:
+            sp = self.model.speaker_manager.speakers[konusmaci]
+            self._kosul[konusmaci] = tuple(sp[a].to(self.model.device) for a in ("gpt_cond_latent", "speaker_embedding"))
+        out = self.model.inference(metin, "tr", *self._kosul[konusmaci],
                                    **{"enable_text_splitting": False, **kw})
         return np.asarray(out["wav"], dtype=np.float32)
 
@@ -113,12 +118,19 @@ class Xtts:
 
 
 class Whisper:
-    """Whisper large-v3 (faster-whisper / CTranslate2, float16, GPU), language="tr"."""
+    """Whisper (faster-whisper / CTranslate2, GPU), language="tr". Boş VRAM azsa int8_float16.
 
-    def __init__(self, model="large-v3"):
+    Kabul kararını large-v3 verir: turbo, bozuk okunmuş kısa sayıları ("üç", "otuz") ipucuyla geçerli sayabiliyor
+    (50 dosyalık testte 5 hata). Turbo yalnızca kelime zamanları için kullanılır."""
+
+    def __init__(self, model="large-v3", tur=None):
         os.add_dll_directory(os.path.join(os.path.dirname(torch.__file__), "lib"))  # cuBLAS/cuDNN
         from faster_whisper import WhisperModel
-        self.m = WhisperModel(model, device="cuda", compute_type="float16")
+        yerel = MODELLER / f"whisper-{model}"
+        if tur is None:
+            tur = "float16" if torch.cuda.mem_get_info()[0] > 4 * 2 ** 30 else "int8_float16"
+        self.tur = tur
+        self.m = WhisperModel(str(yerel) if yerel.is_dir() else model, device="cuda", compute_type=tur)
 
     def yaz(self, wav, sr, kelime_zamani=False, ipucu=None):
         """-> (metin, [(kelime, bitiş_sn), ...] | None). ipucu: Whisper initial_prompt (hedef metin)."""
@@ -141,6 +153,53 @@ class Whisper:
         y, _ = librosa.load(str(yol), sr=16000)
         z = np.zeros(int(bosluk * 16000), np.float32)
         return self.yaz(np.concatenate([z, y, z]), 16000, ipucu=ipucu)[0]
+
+
+def _whisper_sureci(boru):
+    """Ayrı süreç: kelime zamanları turbo, kabul kararı large-v3 (ikisi de int8_float16; VRAM 8 GB'ı aşmasın)."""
+    try:
+        w = {"zaman": Whisper("large-v3-turbo", "int8_float16"), "karar": Whisper("large-v3", "int8_float16")}
+        boru.send(("hazir", None))
+        while (istek := boru.recv()) is not None:
+            hangi, yontem, args, kw = istek
+            boru.send(("tamam", getattr(w[hangi], yontem)(*args, **kw)))
+    except EOFError:  # ana süreç kapandı
+        pass
+    except Exception as e:  # noqa: BLE001 - ana sürece iletilir ve orada yükseltilir
+        boru.send(("hata", repr(e)))
+
+
+class WhisperSureci:
+    """Whisper'ı ayrı süreçte çalıştırır. Aynı süreçte Python kilidi (GIL) XTTS'i 3,5 kat yavaşlatıyordu
+    (üretim başına 2,4 -> 8,2 sn; ayrı süreçte 2,8 sn)."""
+
+    def __init__(self):
+        import multiprocessing as mp
+        self.boru, uc = mp.get_context("spawn").Pipe()
+        self.p = mp.get_context("spawn").Process(target=_whisper_sureci, args=(uc,), daemon=True)
+        self.p.start()
+        uc.close()
+        self._al()
+
+    def _al(self):
+        durum, deger = self.boru.recv()
+        if durum == "hata":
+            raise RuntimeError(f"Whisper süreci: {deger}")
+        return deger
+
+    def _iste(self, *istek):
+        self.boru.send(istek)
+        return self._al()
+
+    def yaz(self, *args, **kw):
+        return self._iste("zaman", "yaz", args, kw)
+
+    def dosya_yaz(self, *args, **kw):
+        return self._iste("karar", "dosya_yaz", args, kw)
+
+    def kapat(self):
+        self.boru.send(None)
+        self.p.join(30)
 
 
 def en_iyi_onek(hedefler, kelimeler, olcut=None):

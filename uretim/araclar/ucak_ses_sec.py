@@ -19,7 +19,12 @@ ROLLER = [("MURETTEBAT", "E", "Uçak mürettebatı (George, Mi-8, OH-58D)"), ("F
           ("FA18", "K", "F/A-18C uyarı"), ("AH64", "K", "AH-64D uyarı"), ("MIG29", "K", "MiG-29A uyarı (RITA)"),
           ("A10", "K", "A-10 uyarı (VMU)"), ("KA50", "K", "Ka-50 uyarı (ALMAZ)"), ("MI8", "K", "Mi-8 uyarı (RI-65)"),
           ("MI24", "K", "Mi-24P uyarı (RI-65)"), ("CH47", "K", "CH-47F uyarı"), ("OH58", "K", "OH-58D uyarı"),
-          ("C130", "K", "C-130J uyarı"), ("F15E", "K", "F-15E uyarı")]
+          ("C130", "K", "C-130J uyarı"), ("F15E", "K", "F-15E uyarı"),
+          ("GEMI_MARSAL", "E", "Gemi: Marshal"), ("GEMI_KULE", "K", "Gemi: Yaklaşma ve Kule"),
+          ("GEMI_KALKIS", "K", "Gemi: Kalkış"), ("GEMI_LSO", "E", "Gemi: LSO"),
+          ("GEMI_PILOT", "E", "Gemiyle konuşan oyuncu pilotu"), ("TANK_KOMUTAN1", "E", "Tank komutanı 1"),
+          ("TANK_KOMUTAN2", "E", "Tank komutanı 2"), ("TANK_NISANCI", "E", "Tank nişancısı"),
+          ("TANK_DOLDURUCU", "E", "Tank doldurucusu")]
 
 
 def main():
@@ -29,7 +34,12 @@ def main():
     kullanilan = [t["konusmaci"] for t in o.sesler().values() if isinstance(t, dict) and t.get("tip") == "xtts"]
     secim, cikti = [], {"_aciklama": "Uçak sesleri (XTTS-v2 hazır konuşmacı). telsiz: false = filtre yok, "
                                     "interkom = hafif bant sınırlama (cızırtı yok)."}
+    if u.SESLER_UCAK.is_file():  # seçilmiş sesler değişmez; yalnızca yeni roller seçilir
+        cikti = u.sesler()
+        secim = [t["konusmaci"] for t in cikti.values() if isinstance(t, dict)]
     for rol, cins, aciklama in ROLLER:
+        if rol in cikti:
+            continue
         aday = [k for k in olc if olc[k]["cinsiyet"] == cins and olc[k]["benzerlik"] >= 0.94
                 and k not in kullanilan + secim]
         karsi = [emb[k] for k in kullanilan + secim]
@@ -40,7 +50,7 @@ def main():
         print(f"{rol}: {en}  en yakın uzaklık {uzaklik(en):.3f}  {olc[en]}", flush=True)
         secim.append(en)
         cikti[rol] = {"tip": "xtts", "konusmaci": en, "cinsiyet": cins, "aciklama": aciklama,
-                      "telsiz": "interkom" if rol == "MURETTEBAT" else False}
+                      "telsiz": "interkom" if rol == "MURETTEBAT" or rol.startswith("TANK_") else rol.startswith("GEMI_")}
     u.SESLER_UCAK.write_text(json.dumps(cikti, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

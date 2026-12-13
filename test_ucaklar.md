@@ -107,6 +107,34 @@ Rus uçaklarında **kokpit dili** seçeneği yerel dil iken oyun Rusça klasör�
 | "Mürettebat, APU çalıştırma öncesi listeyi okuyorum." | Mürettebat kontrol listesini başlatın |
 | "Sola doğru", "Beş", "Yük bağlandı." | Dış yük alırken yönlendirme (bu 41 dosya diğer helikopterlerde de ortaktır) |
 
+## Supercarrier — `TurkceSesModu_Supercarrier`
+
+Görev: 25 mil uzakta, havada başlayan bir F/A-18C (ya da F-14) ve Supercarrier gemisi (CVN-71…75). Geminin telsiz frekansını ayarlayın. Bütün gemi rolleri aynı frekansı kullanır. CASE I için açık hava ve gündüz; CASE III için gece ya da alçak bulut seçin.
+
+| Adım | Ne yapın | Ne duymalısınız |
+|---|---|---|
+| 1. Marşal'a giriş | Gemiye 50 milden yakınken telsiz menüsü → Kule → gemi → **Gemiye Yaklaşıyorum** | Siz: "Marşal, … Gemiye göre yerim…". Marşal: "Gemide görüş on milden fazla… Birinci usul iniş, beklenen gemi rotası…" |
+| 2. Gemiyi görme (CASE I) | 10 mil içinde **Saat 10'da Görüşürüz** | Siz: "On milde gemi görüldü." Marşal: "Yakıtını bildir, Kule'ye geç." |
+| 3. Gemi üstü | 3 mil içine, 800 feet'te girin (çağrı otomatiktir) | Kule: "Kule, anlaşıldı." … "İşaret Çarli, inişe gel." |
+| 4. Ayrılış | **Kol Ayrılışı** | "Koldan ayrıl." |
+| 5. Yaklaşma (CASE II/III) | **YERLEŞTİM**, **BAŞLIYORUM**, **GİRİŞ BİLDİR**, **Platform** | Marşal: "Anlaşıldı, yakıt…", "Yaklaşma'ya geç." Yaklaşma: "son yaklaşma yönü…", "Otomatik iniş kilidi…", "Topu bildir." |
+| 6. LSO | 3/4 milde **Hornet, Top** | "Top tamam, yirmi beş not." |
+| 7. LSO düzeltmeleri | Bilerek alçak, yüksek, sağda, solda ve hızlı uçun | "Güç!", "Alçaksın!", "Hizaya sağ!", "Hizaya sol!", "Hızlısın!" |
+| 8. Pas geçme | Takım kapalı yaklaşın; başka bir denemede iniş alanına uçak koyun | "Pas geç, iniş takımı!", "Pas geç! Güverte dolu!" |
+| 9. Bolter | Kancayı indirmeden güverteye değin | "Tutmadı! Tam güç!" |
+| 10. Kalkış | Katapulttan kalkıp CASE III düzeninde uzaklaşın | Siz: "havalandım.", "iki bin beş yüz feet geçiliyor, Kilo." Kalkış: "Radar teması…", "Frekans değiştirebilirsin." |
+
+Güverte ekibi konuşmaz; yalnızca el işaretleri vardır. Altyazılar yalnızca menü yaması 1.1.1 kuruluysa Türkçe olur. Altyazının Türkçe görünüp görünmediğini de yazın: bu metinler oyunun dil dosyasında hiç yoktu, yama onları yeni ekler.
+
+## Combined Arms — `TurkceSesModu_CombinedArms`
+
+| Konuşma | Nasıl tetiklenir |
+|---|---|
+| "Nişancı, zırh delici, tank!" | Bir M1A2'yi yönetirken farklı hedefler seçip mühimmat değiştirin |
+| "Hazır!" / "Top hazır!" | Atıştan sonra yeniden doldurmayı bekleyin |
+| "İsabet, tekrar ateş!", "Hedef imha, ateş kes!" | Hedefi vurun / yok edin |
+| "Zırh delindi!", "Delmedi!", "Vurulduk!" | Bir Rus tankıyla (T-72B, T-90) atış yapın ve isabet alın |
+
 ## Deneysel uçaklar (`4_Ucaklar_Deneysel`)
 
 Bu uçakların metni dosya adlarından çevrildi; dosya yolu ya da anlam yanlış olabilir. **En çok bu uçaklarda rapora ihtiyaç var.**

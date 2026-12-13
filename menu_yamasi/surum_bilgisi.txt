@@ -1,8 +1,8 @@
 # PyInstaller --version-file: TurkceMenuYamasi.exe sürüm bilgisi kaynağı
 VSVersionInfo(
   ffi=FixedFileInfo(
-    filevers=(1, 1, 0, 0),
-    prodvers=(1, 1, 0, 0),
+    filevers=(1, 1, 1, 0),
+    prodvers=(1, 1, 1, 0),
     mask=0x3f,
     flags=0x0,
     OS=0x40004,
@@ -16,12 +16,12 @@ VSVersionInfo(
         '041F04B0',
         [StringStruct('CompanyName', 'Nakresss'),
          StringStruct('FileDescription', 'DCS Türkçe Telsiz Menüsü Yaması'),
-         StringStruct('FileVersion', '1.1.0'),
+         StringStruct('FileVersion', '1.1.1'),
          StringStruct('InternalName', 'TurkceMenuYamasi'),
          StringStruct('LegalCopyright', 'Serkan Acar (Nakresss) 2026'),
          StringStruct('OriginalFilename', 'TurkceMenuYamasi.exe'),
          StringStruct('ProductName', 'TurkceMenuYamasi'),
-         StringStruct('ProductVersion', '1.1.0')])
+         StringStruct('ProductVersion', '1.1.1')])
     ]),
     VarFileInfo([VarStruct('Translation', [0x041F, 1200])])
   ]

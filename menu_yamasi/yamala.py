@@ -29,7 +29,7 @@ import sys
 import time
 from pathlib import Path
 
-SURUM = "1.1.0"
+SURUM = "1.1.1"
 GOREV_ADI = "TurkceMenuYamasi_Otomatik"
 BEKLE_ARALIK = int(os.environ.get("TURKCEMENUYAMASI_BEKLE_ARALIK", "60"))     # DCS açıkken denetim aralığı (sn)
 BEKLE_SINIR = int(os.environ.get("TURKCEMENUYAMASI_BEKLE_SINIR", str(50 * 60)))  # en çok bekleme (sn)

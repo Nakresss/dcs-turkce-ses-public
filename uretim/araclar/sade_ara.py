@@ -3,7 +3,7 @@
 Her (konuşmacı, okunuş) için aday yazımlar (elle yazılmış ADAYLAR + genel varyantlar) 2 seed ile
 üretilir; Whisper (hedef metin ipucuyla) ve xtts_uret.puan ile ORİJİNAL okunuşa göre puanlanır.
 Mevcut en iyi puanı geçen en iyi aday satirlar/sade_okunus.csv'ye yazılır; xtts_uret --yeniden dusuk
-bu adayla 5 deneme daha yapar. Aday ses dosyası kaydedilmez (yalnız yazım seçilir).
+bu adayla en çok 3 deneme daha yapar. Aday ses dosyası kaydedilmez (yalnız yazım seçilir).
 """
 import csv
 import json
@@ -61,6 +61,13 @@ ADAYLAR = {
     "bulsay'e göre": ["Bulsaye göre", "Bul sa ye göre"],
     "Foks iki": ["Foks, iki", "Fooks iki"],
     "Foks üç": ["Foks, üç", "Fooks üç"],
+    "üç yüz": ["Üçyüz", "Üç, yüz", "Üç yüüz"],
+    "on altı": ["Onaltı", "On, altı", "On altıı"],
+    "mil": ["Miil", "Mill", "Mil!"],
+    "tek uçak": ["Tek, uçak", "Teek uçak", "Tekuçak"],
+    "Deldi": ["Delldi", "Del di", "Deeldi"],
+    "Gemide görüş altı mil": ["Gemide görüş, altı mil", "Gemide görüş altı, mil", "Gemide görüş: altı mil."],
+    "Tomket, top": ["Tom ket, top", "Tomkeet, top"],
     "Üsse dön": ["Üsse, dön", "Üsse dönn"],
 }
 
@@ -81,7 +88,8 @@ def main():
     import xtts_ortak as x
     cfg = json.loads((o.KOK / "config.json").read_text(encoding="utf-8"))
     os.environ["PATH"] = cfg["ffmpeg_dir"] + os.pathsep + os.environ["PATH"]
-    sesler = o.sesler()
+    import ucak_ortak
+    sesler = {**ucak_ortak.sesler(), **o.sesler()}
     olcum = json.loads((o.ONBELLEK / "_olcum.json").read_text(encoding="utf-8"))
     isler = {}
     for v in olcum.values():

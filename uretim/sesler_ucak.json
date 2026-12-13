@@ -90,5 +90,68 @@
   "cinsiyet": "K",
   "aciklama": "F-15E uyarı",
   "telsiz": false
+ },
+ "GEMI_MARSAL": {
+  "tip": "xtts",
+  "konusmaci": "Ludvig Milivoj",
+  "cinsiyet": "E",
+  "aciklama": "Gemi: Marshal",
+  "telsiz": true
+ },
+ "GEMI_KULE": {
+  "tip": "xtts",
+  "konusmaci": "Gitta Nikolina",
+  "cinsiyet": "K",
+  "aciklama": "Gemi: Yaklaşma ve Kule",
+  "telsiz": true
+ },
+ "GEMI_KALKIS": {
+  "tip": "xtts",
+  "konusmaci": "Narelle Moon",
+  "cinsiyet": "K",
+  "aciklama": "Gemi: Kalkış",
+  "telsiz": true
+ },
+ "GEMI_LSO": {
+  "tip": "xtts",
+  "konusmaci": "Adde Michal",
+  "cinsiyet": "E",
+  "aciklama": "Gemi: LSO",
+  "telsiz": true
+ },
+ "GEMI_PILOT": {
+  "tip": "xtts",
+  "konusmaci": "Ige Behringer",
+  "cinsiyet": "E",
+  "aciklama": "Gemiyle konuşan oyuncu pilotu",
+  "telsiz": true
+ },
+ "TANK_KOMUTAN1": {
+  "tip": "xtts",
+  "konusmaci": "Aaron Dreschner",
+  "cinsiyet": "E",
+  "aciklama": "Tank komutanı 1",
+  "telsiz": "interkom"
+ },
+ "TANK_KOMUTAN2": {
+  "tip": "xtts",
+  "konusmaci": "Royston Min",
+  "cinsiyet": "E",
+  "aciklama": "Tank komutanı 2",
+  "telsiz": "interkom"
+ },
+ "TANK_NISANCI": {
+  "tip": "xtts",
+  "konusmaci": "Xavier Hayasaka",
+  "cinsiyet": "E",
+  "aciklama": "Tank nişancısı",
+  "telsiz": "interkom"
+ },
+ "TANK_DOLDURUCU": {
+  "tip": "xtts",
+  "konusmaci": "Marcos Rudaski",
+  "cinsiyet": "E",
+  "aciklama": "Tank doldurucusu",
+  "telsiz": "interkom"
  }
 }
