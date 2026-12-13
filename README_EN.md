@@ -320,6 +320,7 @@ The same table is in the source repository as [`satirlar/cagri_adlari.csv`](http
   - Radio speech is not played through `.sdef`. `Scripts\Speech\common.lua` builds the file path directly (`result.directory = 'Speech/'` + language/role/voice folder) and the game plays those files in sequence.
   - Adding variants would require editing the game's Lua files; this mod does not modify game files.
   - Places where the game's Lua already picks randomly (`PhraseRandom`) use different wording.
+- **Pilot calls to the carrier and tower** are played by message type; AI pilots may use the same voices.
 
 ## License
 

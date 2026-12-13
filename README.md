@@ -333,6 +333,7 @@ Aynı tablo `telsiz_tr.csv` ile birlikte kaynak depoda [`satirlar/cagri_adlari.c
   - Bu yüzden yeni varyasyon eklemek oyunun Lua dosyalarını değiştirmeyi gerektirir; bu mod oyun dosyası değiştirmez.
   - Oyunun Lua'da kendisi rastgele seçtiği yerler (`PhraseRandom`) farklı ifadelerle seslendirildi.
 - Acil ton yalnızca XTTS rollerinde (kanat adamı, uçuş üyeleri, tanker, JTAC, yer ekibi) uygulanır. Kule ve AWACS'ta yalnızca konuşma hızı artar. Oyuncu pilotu ve Betty'de acil ton yoktur.
+- Gemi ve kuledeki pilot çağrıları mesaj türüne göre çalınır; yapay zekâ pilotları da aynı sesleri kullanabilir.
 
 ## Lisans
 
