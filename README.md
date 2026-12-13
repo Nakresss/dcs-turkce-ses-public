@@ -176,6 +176,12 @@ Her işlem `C:\ProgramData\TurkceMenuYamasi\otomatik.log` dosyasına kaydedilir.
 - **Geri al** da görevi siler.
 - Elle silmek için: Görev Zamanlayıcısı → `TurkceMenuYamasi_Otomatik` → Sil.
 
+## Telsiz Rusça veya başka dilde kalıyorsa
+
+- DCS telsiz dilini birimin ülkesine göre seçer; bu mod İngilizce konuşma setini Türkçeleştirir.
+- Rusya ve İngilizce kullanmayan diğer ülkelere ait uçaklarda (ör. Su-33, Su-25) telsiz orijinal dilde kalır.
+- **Çözüm:** Görev editöründe uçağın ülkesini "Combined Joint Task Forces" (veya İngilizce kullanan başka bir ülke) yapın.
+
 ## Antivirüs uyarısı
 
 `TurkceMenuYamasi.exe` PyInstaller ile paketlendiği, yönetici izni istediği ve oyun dosyalarını değiştirdiği için bazı yapay zekâ tabanlı antivirüs motorları yanlış alarm verebilir.

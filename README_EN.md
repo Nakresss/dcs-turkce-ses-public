@@ -169,6 +169,12 @@ Every run is logged to `C:\ProgramData\TurkceMenuYamasi\otomatik.log`.
 - **Geri al** (Restore) also deletes the task.
 - Manually: Task Scheduler → `TurkceMenuYamasi_Otomatik` → Delete.
 
+## If the radio stays in Russian or another language
+
+- DCS picks the radio language from the unit's country; this mod replaces the English speech set with Turkish.
+- Aircraft that belong to Russia or other countries that do not use English (e.g. Su-33, Su-25) keep their original radio language.
+- **Fix:** in the Mission Editor, set the aircraft's country to "Combined Joint Task Forces" (or another country that uses English).
+
 ## Antivirus warning
 
 `TurkceMenuYamasi.exe` is packaged with PyInstaller, asks for administrator rights and modifies game files, so some AI-based antivirus engines may raise a false alarm.
